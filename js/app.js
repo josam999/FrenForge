@@ -83,13 +83,30 @@ function loadAudioIndex() {
 const player = new Audio();
 let playingBtn = null;
 function audioPath(text) { return AUDIO[text] || null; }
-function play(text, btn) {
+// some recordings ship as base64 text (.b64) because that is the upload route that works;
+// decode once and reuse the blob URL.
+const b64urls = {};
+async function resolveSrc(p) {
+  if (!/\.b64$/.test(p)) return p;
+  if (b64urls[p]) return b64urls[p];
+  const r = await fetch(p, { cache: 'force-cache' });
+  if (!r.ok) throw new Error(p + ' ' + r.status);
+  const raw = atob((await r.text()).trim());
+  const u = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) u[i] = raw.charCodeAt(i);
+  const url = URL.createObjectURL(new Blob([u], { type: 'audio/mpeg' }));
+  b64urls[p] = url;
+  return url;
+}
+async function play(text, btn) {
   const p = audioPath(text);
   if (!p) { toast('التسجيل مش متاح'); return; }
+  let src;
+  try { src = await resolveSrc(p); } catch (e) { toast('مش عارف أشغل التسجيل'); return; }
   if (playingBtn) playingBtn.classList.remove('on');
   playingBtn = btn || null;
   if (playingBtn) playingBtn.classList.add('on');
-  player.src = p; player.playbackRate = S.settings.rate || 1;
+  player.src = src; player.playbackRate = S.settings.rate || 1;
   player.play().catch(() => toast('مش عارف أشغل التسجيل'));
 }
 player.addEventListener('ended', () => { if (playingBtn) { playingBtn.classList.remove('on'); playingBtn = null; } });
