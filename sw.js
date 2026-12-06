@@ -1,16 +1,30 @@
-const CACHE = 'frenforge-v8';
-const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'content/levels.json', 'audio/index.json'];
+const CACHE = 'frenforge-v9';
+const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'content/levels.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
+// audio index files must never be served stale: a stale manifest points at old paths.
+function isAudioIndex(pathname) { return /\/audio\/index(\.json$|\/)/.test(pathname); }
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const pathname = new URL(req.url).pathname;
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
+    if (isAudioIndex(pathname)) {
+      try {
+        const res = await fetch(req, { cache: 'no-store' });
+        if (res && res.ok) { cache.put(req, res.clone()); return res; }
+        return res;
+      } catch (err) {
+        const hit = await cache.match(req, { ignoreSearch: true });
+        if (hit) return hit;
+        throw err;
+      }
+    }
     const hit = await cache.match(req, { ignoreSearch: true });
     if (hit) return hit;
     try {
