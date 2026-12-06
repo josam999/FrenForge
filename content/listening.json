@@ -1,0 +1,148 @@
+{
+ "items": [
+  {
+   "audio": "Bonjour, madame.",
+   "q": "إيه الجملة اللي سمعتها؟",
+   "options": [
+    "Bonjour, madame.",
+    "Bonsoir, madame.",
+    "Bonne journée, madame.",
+    "Au revoir, madame."
+   ],
+   "a": 0,
+   "ex": "bonjour تحية النهار من الصبح للمغرب."
+  },
+  {
+   "audio": "Bonsoir, monsieur.",
+   "q": "إيه الجملة اللي سمعتها؟",
+   "options": [
+    "Bonjour, monsieur.",
+    "Bonsoir, monsieur.",
+    "Bonne nuit, monsieur.",
+    "Salut, monsieur."
+   ],
+   "a": 1,
+   "ex": "bonsoir بعد المغرب، و bonne nuit قبل النوم بس."
+  },
+  {
+   "audio": "Je voudrais un café, s'il vous plaît.",
+   "q": "هو بيطلب إيه؟",
+   "options": [
+    "Un café",
+    "Un thé",
+    "Une eau",
+    "L'addition"
+   ],
+   "a": 0,
+   "ex": "un café قهوة، و thé شاي."
+  },
+  {
+   "audio": "L'addition, s'il vous plaît.",
+   "q": "هو بيطلب إيه؟",
+   "options": [
+    "La carte",
+    "L'addition",
+    "Un menu",
+    "Une table"
+   ],
+   "a": 1,
+   "ex": "l'addition هي الفاتورة اللي بتطلبها آخر الأكل."
+  },
+  {
+   "audio": "Le train part à neuf heures.",
+   "q": "القطر بيقوم الساعة كام؟",
+   "options": [
+    "Neuf heures",
+    "Dix heures",
+    "Onze heures",
+    "Huit heures"
+   ],
+   "a": 0,
+   "ex": "neuf = تسعة، و dix = عشرة."
+  },
+  {
+   "audio": "J'ai perdu mon portefeuille dans le bus.",
+   "q": "إيه اللي حصل؟",
+   "options": [
+    "Il a oublié son sac.",
+    "Il a perdu son portefeuille.",
+    "On lui a volé son téléphone.",
+    "Il a trouvé un portefeuille."
+   ],
+   "a": 1,
+   "ex": "j'ai perdu = ضيّعت، مش اتسرق."
+  },
+  {
+   "audio": "Mon vol a été annulé à cause de la météo.",
+   "q": "إيه سبب المشكلة؟",
+   "options": [
+    "Une grève",
+    "La météo",
+    "Un retard technique",
+    "Une erreur de réservation"
+   ],
+   "a": 1,
+   "ex": "à cause de la météo = بسبب الجو."
+  },
+  {
+   "audio": "Je cherche un appartement de deux pièces.",
+   "q": "هو بيدور على إيه؟",
+   "options": [
+    "Un studio",
+    "Un appartement de deux pièces",
+    "Une maison",
+    "Une chambre chez l'habitant"
+   ],
+   "a": 1,
+   "ex": "deux pièces = شقة غرفتين."
+  },
+  {
+   "audio": "Il faut que tu sois prêt à huit heures.",
+   "q": "إيه المطلوب؟",
+   "options": [
+    "Être prêt à huit heures",
+    "Partir à huit heures",
+    "Appeler à huit heures",
+    "Attendre jusqu'à huit heures"
+   ],
+   "a": 0,
+   "ex": "sois prêt = خليك جاهز، و partir = تمشي."
+  },
+  {
+   "audio": "Bien qu'il soit tard, il est sorti.",
+   "q": "إيه اللي فهمته؟",
+   "options": [
+    "Il est resté chez lui.",
+    "Il est sorti malgré l'heure tardive.",
+    "Il est sorti parce qu'il était tôt.",
+    "Il est rentré tard."
+   ],
+   "a": 1,
+   "ex": "bien que = رغم إن، فالجملة معناها خرج رغم إن الوقت اتأخر."
+  },
+  {
+   "audio": "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite.",
+   "q": "إيه رأيه الحقيقي؟",
+   "options": [
+    "C'est une réussite.",
+    "Ce n'est pas une réussite.",
+    "C'est un échec total et définitif.",
+    "Il ne veut pas donner d'avis."
+   ],
+   "a": 1,
+   "ex": "التقليل المقصود هنا معناه إنه شايفها فشل، مش نجاح."
+  },
+  {
+   "audio": "Nous devons agir, non par précipitation, mais par devoir.",
+   "q": "إيه سبب التحرك المطلوب؟",
+   "options": [
+    "Par précipitation",
+    "Par devoir",
+    "Par peur",
+    "Par habitude"
+   ],
+   "a": 1,
+   "ex": "non par… mais par… = مش بسبب… لكن بسبب. هنا السبب هو الواجب."
+  }
+ ]
+}
