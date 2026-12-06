@@ -1,0 +1,2100 @@
+{
+ "level": "a1",
+ "units": [
+  {
+   "id": "a1-01",
+   "n": 1,
+   "titleAr": "في المطار",
+   "titleFr": "À l'aéroport",
+   "goal": "تعمل check-in، تسلّم شنطتك، وتلاقي بوابة الطيارة.",
+   "situation": {
+    "ar": [
+     "في المطار أول حاجة بتعملها إنك تسجّل الشنطة (enregistrer) وتاخد بطاقة الصعود (carte d'embarquement).",
+     "الأسئلة اللي هتسمعها كتير: هل الطيارة في ميعادها؟ البوابة كام؟ والشنطة هتوصل فين؟"
+    ],
+    "fr": [
+     {
+      "fr": "Bonjour, je voudrais enregistrer ma valise.",
+      "ar": "صباح الخير، عايز أسجّل شنطتي."
+     },
+     {
+      "fr": "Voici mon passeport et mon billet.",
+      "ar": "اتفضل جواز سفري وتذكرتي."
+     },
+     {
+      "fr": "Le vol est à quelle heure ?",
+      "ar": "الطيارة الساعة كام؟"
+     },
+     {
+      "fr": "La porte d'embarquement est la B12.",
+      "ar": "بوابة الصعود B12."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un aéroport",
+     "ar": "مطار",
+     "ex": "l'aéroport du Caire"
+    },
+    {
+     "fr": "un billet",
+     "ar": "تذكرة",
+     "ex": "un billet d'avion"
+    },
+    {
+     "fr": "un passeport",
+     "ar": "جواز سفر",
+     "ex": "Voici mon passeport."
+    },
+    {
+     "fr": "une valise",
+     "ar": "شنطة سفر",
+     "ex": "une valise lourde"
+    },
+    {
+     "fr": "un vol",
+     "ar": "رحلة جوية",
+     "ex": "le vol de 15 heures"
+    },
+    {
+     "fr": "la porte d'embarquement",
+     "ar": "بوابة الصعود",
+     "ex": "porte B12"
+    },
+    {
+     "fr": "enregistrer",
+     "ar": "يسجّل (الشنطة)",
+     "ex": "enregistrer une valise"
+    },
+    {
+     "fr": "un retard",
+     "ar": "تأخير",
+     "ex": "Le vol a du retard."
+    }
+   ],
+   "grammar": {
+    "titleAr": "السؤال بـ est-ce que",
+    "titleFr": "Poser une question avec est-ce que",
+    "bodyAr": "أسهل طريقة تسأل بيها في الفرنساوي: est-ce que + جملة عادية، والنغمة بترتفع. بتحط كلمة السؤال في الأول: Où (فين)، Quand (امتى)، Comment (إزاي)، Pourquoi (ليه)، Combien (كام).",
+    "table": [
+     [
+      "السؤال",
+      "المعنى"
+     ],
+     [
+      "Où est la porte ?",
+      "فين البوابة؟"
+     ],
+     [
+      "Quand part le vol ?",
+      "الطيارة بتقوم امتى؟"
+     ],
+     [
+      "Comment aller au centre-ville ?",
+      "أروح وسط البلد إزاي؟"
+     ],
+     [
+      "Combien coûte le billet ?",
+      "التذكرة بكام؟"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Est-ce que le vol est à l'heure ?",
+      "ar": "الطيارة في ميعادها؟"
+     },
+     {
+      "fr": "Où est la porte B12 ?",
+      "ar": "فين بوابة B12؟"
+     },
+     {
+      "fr": "Quand part l'avion ?",
+      "ar": "الطيارة بتقوم امتى؟"
+     },
+     {
+      "fr": "Comment aller au centre-ville ?",
+      "ar": "أروح وسط البلد إزاي؟"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-01-q1",
+     "q": "عايز تسجّل شنطتك، تقول:",
+     "options": [
+      "Je voudrais enregistrer ma valise.",
+      "Je voudrais manger ma valise.",
+      "Je voudrais payer ma valise.",
+      "Je voudrais laver ma valise."
+     ],
+     "a": 0,
+     "ex": "enregistrer = يسجّل الشنطة.",
+     "ltr": true
+    },
+    {
+     "id": "a1-01-q2",
+     "q": "«الطيارة الساعة كام؟» = ",
+     "options": [
+      "Où est le vol ?",
+      "Le vol est à quelle heure ?",
+      "Comment est le vol ?",
+      "Qui est le vol ?"
+     ],
+     "a": 1,
+     "ex": "à quelle heure = الساعة كام.",
+     "ltr": true
+    },
+    {
+     "id": "a1-01-q3",
+     "q": "البوابة اسمها porte، وعايز تعرف مكانها:",
+     "options": [
+      "Où est la porte ?",
+      "Quand est la porte ?",
+      "Qui est la porte ?",
+      "Combien est la porte ?"
+     ],
+     "a": 0,
+     "ex": "où = فين.",
+     "ltr": true
+    },
+    {
+     "id": "a1-01-q4",
+     "q": "الطيارة اتأخرت، تقول:",
+     "options": [
+      "Le vol est à l'heure.",
+      "Le vol a du retard.",
+      "Le vol est libre.",
+      "Le vol est fermé."
+     ],
+     "a": 1,
+     "ex": "avoir du retard = عنده تأخير.",
+     "ltr": true
+    },
+    {
+     "id": "a1-01-q5",
+     "q": "تسلّم جوازك للموظف:",
+     "options": [
+      "Voici mon passeport.",
+      "Voici ma valise.",
+      "Voici mon billet de train.",
+      "Voici ma clé."
+     ],
+     "a": 0,
+     "ex": "voici = اتفضل / ده.",
+     "ltr": true
+    },
+    {
+     "id": "a1-01-q6",
+     "q": "اختار السؤال الصح: ___ coûte le billet ?",
+     "options": [
+      "Où",
+      "Combien",
+      "Quand",
+      "Qui"
+     ],
+     "a": 1,
+     "ex": "combien coûte = بكام.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٣ جمل في المطار: تسجّل شنطة، تسأل عن البوابة، وتسأل عن ميعاد الطيارة.",
+    "hint": "Je voudrais … · Où est … ? · à quelle heure … ?",
+    "sample": "Bonjour, je voudrais enregistrer ma valise. Voici mon passeport. Où est la porte d'embarquement ? Le vol est à quelle heure ?",
+    "sampleAr": "صباح الخير، عايز أسجّل شنطتي. اتفضل جوازي. فين بوابة الصعود؟ الطيارة الساعة كام؟"
+   }
+  },
+  {
+   "id": "a1-02",
+   "n": 2,
+   "titleAr": "في الفندق",
+   "titleFr": "À l'hôtel",
+   "goal": "تحجز أوضة، تسأل عن الخدمات، وتقول اللي مش عاجبك.",
+   "situation": {
+    "ar": [
+     "الفندق فيه كلمات ثابتة: réservation (حجز)، clé (مفتاح)، petit-déjeuner (فطار)، nuit (ليلة).",
+     "ولو مفيش حجز أو الأوضة مش فاضية، لازم تعرف تقول «لأ» صح باستخدام النفي ne … pas."
+    ],
+    "fr": [
+     {
+      "fr": "J'ai une réservation au nom de Samy.",
+      "ar": "عندي حجز باسم سامي."
+     },
+     {
+      "fr": "Est-ce que la chambre est libre ?",
+      "ar": "الأوضة فاضية؟"
+     },
+     {
+      "fr": "Le petit-déjeuner est à quelle heure ?",
+      "ar": "الفطار الساعة كام؟"
+     },
+     {
+      "fr": "Je n'ai pas de réservation.",
+      "ar": "معنديش حجز."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une chambre",
+     "ar": "أوضة",
+     "ex": "une chambre double"
+    },
+    {
+     "fr": "une réservation",
+     "ar": "حجز",
+     "ex": "une réservation pour deux nuits"
+    },
+    {
+     "fr": "la clé",
+     "ar": "المفتاح",
+     "ex": "Voici la clé."
+    },
+    {
+     "fr": "le petit-déjeuner",
+     "ar": "الفطار",
+     "ex": "Le petit-déjeuner est inclus."
+    },
+    {
+     "fr": "une nuit",
+     "ar": "ليلة",
+     "ex": "deux nuits"
+    },
+    {
+     "fr": "le lit",
+     "ar": "السرير",
+     "ex": "un grand lit"
+    },
+    {
+     "fr": "la réception",
+     "ar": "الاستقبال",
+     "ex": "à la réception"
+    },
+    {
+     "fr": "libre",
+     "ar": "فاضي",
+     "ex": "La chambre est libre."
+    }
+   ],
+   "grammar": {
+    "titleAr": "النفي ne … pas",
+    "titleFr": "La négation ne … pas",
+    "bodyAr": "عشان تنفي، بتحط ne قبل الفعل و pas بعده. لو الفعل بيبدأ بحرف متحرك، ne بتبقى n'. ومع المية أو الشنط بنقول pas de بدل pas un/une.",
+    "table": [
+     [
+      "مثبت",
+      "منفي"
+     ],
+     [
+      "J'ai une réservation.",
+      "Je n'ai pas de réservation."
+     ],
+     [
+      "La chambre est libre.",
+      "La chambre n'est pas libre."
+     ],
+     [
+      "Je comprends.",
+      "Je ne comprends pas."
+     ],
+     [
+      "Il y a du café.",
+      "Il n'y a pas de café."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je n'ai pas de réservation.",
+      "ar": "معنديش حجز."
+     },
+     {
+      "fr": "La chambre n'est pas libre.",
+      "ar": "الأوضة مش فاضية."
+     },
+     {
+      "fr": "Je ne comprends pas.",
+      "ar": "أنا مش فاهم."
+     },
+     {
+      "fr": "Il n'y a pas de petit-déjeuner.",
+      "ar": "مفيش فطار."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-02-q1",
+     "q": "«معنديش حجز» = ",
+     "options": [
+      "Je n'ai pas de réservation.",
+      "Je n'ai pas une réservation.",
+      "Je ai pas réservation.",
+      "Je ne ai une réservation pas."
+     ],
+     "a": 0,
+     "ex": "بعد النفي بنقول pas de.",
+     "ltr": true
+    },
+    {
+     "id": "a1-02-q2",
+     "q": "«الأوضة مش فاضية» = ",
+     "options": [
+      "La chambre est pas libre.",
+      "La chambre n'est pas libre.",
+      "La chambre ne est libre.",
+      "La chambre n'est libre pas."
+     ],
+     "a": 1,
+     "ex": "ne + est ← n'est، و pas بعد الفعل.",
+     "ltr": true
+    },
+    {
+     "id": "a1-02-q3",
+     "q": "تسأل إذا كانت الأوضة فاضية:",
+     "options": [
+      "La chambre est où ?",
+      "Est-ce que la chambre est libre ?",
+      "Combien la chambre ?",
+      "Qui est la chambre ?"
+     ],
+     "a": 1,
+     "ex": "est-ce que + جملة = سؤال.",
+     "ltr": true
+    },
+    {
+     "id": "a1-02-q4",
+     "q": "اختار النفي الصح: Je comprends.",
+     "options": [
+      "Je ne comprends pas.",
+      "Je comprends pas ne.",
+      "Je n'comprends pas.",
+      "Ne je comprends pas."
+     ],
+     "a": 0,
+     "ex": "ne قبل الفعل و pas بعده.",
+     "ltr": true
+    },
+    {
+     "id": "a1-02-q5",
+     "q": "عايز تقول «حجز لمدة ليلتين»:",
+     "options": [
+      "une réservation pour deux nuits",
+      "une réservation de deux nuits",
+      "deux réservation nuit",
+      "une nuit de réservation"
+     ],
+     "a": 0,
+     "ex": "pour + المدة.",
+     "ltr": true
+    },
+    {
+     "id": "a1-02-q6",
+     "q": "مفتاح الأوضة اسمه:",
+     "options": [
+      "la clé",
+      "le lit",
+      "la nuit",
+      "le billet"
+     ],
+     "a": 0,
+     "ex": "clé = مفتاح.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٣ جمل في الاستقبال: عندك حجز، تسأل عن الفطار، وتقول إن الأوضة مش فاضية.",
+    "hint": "J'ai une réservation… · Le petit-déjeuner… ? · La chambre n'est pas…",
+    "sample": "Bonjour, j'ai une réservation au nom de Samy, pour deux nuits. Le petit-déjeuner est à quelle heure ? Je suis désolé, la chambre n'est pas libre.",
+    "sampleAr": "صباح الخير، عندي حجز باسم سامي لمدة ليلتين. الفطار الساعة كام؟ آسف، الأوضة مش فاضية."
+   }
+  },
+  {
+   "id": "a1-03",
+   "n": 3,
+   "titleAr": "في المطعم",
+   "titleFr": "Au restaurant",
+   "goal": "تقرأ المنيو، تطلب أكل، وتطلب الحساب.",
+   "situation": {
+    "ar": [
+     "المطعم الفرنساوي فيه ترتيب: entrée (مقبلات)، plat (الطبق الأساسي)، dessert (حلو)، boisson (مشروب).",
+     "الويتر بيسأل «Vous avez choisi ?» يعني «اخترت؟»، والرد بيبدأ بـ je prends أو je vais prendre."
+    ],
+    "fr": [
+     {
+      "fr": "Je prends la soupe en entrée.",
+      "ar": "هاخد الشوربة مقبلات."
+     },
+     {
+      "fr": "Comme plat, je choisis le poulet.",
+      "ar": "كطبق أساسي، هختار الفراخ."
+     },
+     {
+      "fr": "Qu'est-ce que vous me conseillez ?",
+      "ar": "تنصحني بإيه؟"
+     },
+     {
+      "fr": "L'addition, s'il vous plaît.",
+      "ar": "الحساب لو سمحت."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le menu",
+     "ar": "المنيو / العرض",
+     "ex": "le menu du jour"
+    },
+    {
+     "fr": "une entrée",
+     "ar": "مقبلات",
+     "ex": "une entrée légère"
+    },
+    {
+     "fr": "un plat",
+     "ar": "طبق أساسي",
+     "ex": "le plat du jour"
+    },
+    {
+     "fr": "un dessert",
+     "ar": "حلو",
+     "ex": "un dessert au chocolat"
+    },
+    {
+     "fr": "une boisson",
+     "ar": "مشروب",
+     "ex": "une boisson chaude"
+    },
+    {
+     "fr": "commander",
+     "ar": "يطلب",
+     "ex": "commander le repas"
+    },
+    {
+     "fr": "la carte",
+     "ar": "قائمة الطعام",
+     "ex": "la carte des vins"
+    },
+    {
+     "fr": "l'addition",
+     "ar": "الحساب",
+     "ex": "L'addition, s'il vous plaît."
+    }
+   ],
+   "grammar": {
+    "titleAr": "أفعال -ir و -re",
+    "titleFr": "Les verbes en -ir et -re",
+    "bodyAr": "فيه مجموعتين تانيين من الأفعال. -ir زي choisir و finir: je choisis, nous choisissons. و -re زي prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent.",
+    "table": [
+     [
+      "الضمير",
+      "choisir",
+      "prendre"
+     ],
+     [
+      "je",
+      "choisis",
+      "prends"
+     ],
+     [
+      "tu",
+      "choisis",
+      "prends"
+     ],
+     [
+      "il/elle",
+      "choisit",
+      "prend"
+     ],
+     [
+      "nous",
+      "choisissons",
+      "prenons"
+     ],
+     [
+      "vous",
+      "choisissez",
+      "prenez"
+     ],
+     [
+      "ils/elles",
+      "choisissent",
+      "prennent"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je choisis le poulet.",
+      "ar": "هختار الفراخ."
+     },
+     {
+      "fr": "Nous finissons le repas.",
+      "ar": "خلصنا الأكل."
+     },
+     {
+      "fr": "Je prends une entrée.",
+      "ar": "هاخد مقبلات."
+     },
+     {
+      "fr": "Vous prenez un dessert ?",
+      "ar": "هتاخد حلو؟"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-03-q1",
+     "q": "اختار: Je ___ le poulet.",
+     "options": [
+      "choisis",
+      "choisit",
+      "choisissons",
+      "choisissez"
+     ],
+     "a": 0,
+     "ex": "مع je: choisis.",
+     "ltr": true
+    },
+    {
+     "id": "a1-03-q2",
+     "q": "اختار: Nous ___ le repas.",
+     "options": [
+      "finit",
+      "finissons",
+      "finissez",
+      "finissent"
+     ],
+     "a": 1,
+     "ex": "مع nous: finissons.",
+     "ltr": true
+    },
+    {
+     "id": "a1-03-q3",
+     "q": "اختار: Ils ___ un dessert.",
+     "options": [
+      "prend",
+      "prends",
+      "prennent",
+      "prenons"
+     ],
+     "a": 2,
+     "ex": "مع ils: prennent.",
+     "ltr": true
+    },
+    {
+     "id": "a1-03-q4",
+     "q": "«تنصحني بإيه؟» = ",
+     "options": [
+      "Qu'est-ce que vous me conseillez ?",
+      "Qu'est-ce que vous mangez ?",
+      "Où est la carte ?",
+      "Combien ça coûte ?"
+     ],
+     "a": 0,
+     "ex": "conseiller = ينصح.",
+     "ltr": true
+    },
+    {
+     "id": "a1-03-q5",
+     "q": "ترتيب الأكل في فرنسا:",
+     "options": [
+      "plat – entrée – dessert",
+      "entrée – plat – dessert",
+      "dessert – plat – entrée",
+      "entrée – dessert – plat"
+     ],
+     "a": 1,
+     "ex": "مقبلات، بعدها الطبق الأساسي، بعدها الحلو.",
+     "ltr": true
+    },
+    {
+     "id": "a1-03-q6",
+     "q": "«الحساب لو سمحت» = ",
+     "options": [
+      "Le menu, s'il vous plaît.",
+      "L'addition, s'il vous plaît.",
+      "La carte, s'il vous plaît.",
+      "Le plat, s'il vous plaît."
+     ],
+     "a": 1,
+     "ex": "l'addition = الحساب.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اطلب وجبة كاملة: مقبلات، طبق أساسي، ومشروب، وفي الآخر الحساب.",
+    "hint": "Comme entrée… · Comme plat… · Et une boisson… · L'addition…",
+    "sample": "Comme entrée, je prends la soupe. Comme plat, je choisis le poisson. Et une boisson, s'il vous plaît. L'addition, s'il vous plaît.",
+    "sampleAr": "مقبلات هاخد شوربة. طبق أساسي هختار سمك. ومشروب لو سمحت. الحساب لو سمحت."
+   }
+  },
+  {
+   "id": "a1-04",
+   "n": 4,
+   "titleAr": "التسوق",
+   "titleFr": "Faire les courses",
+   "goal": "تشتري من السوبر ماركت وتفهم السعر وتدفع.",
+   "situation": {
+    "ar": [
+     "في السوبر ماركت الفرنساوي: panier (سلة)، caisse (الكاشير)، promotion (عرض)، monnaie (الفكة).",
+     "والكميات بتتقال بـ un paquet de (باكت)، une bouteille de (إزازة)، un kilo de (كيلو)."
+    ],
+    "fr": [
+     {
+      "fr": "Je voudrais une bouteille d'eau.",
+      "ar": "عايز إزازة مية."
+     },
+     {
+      "fr": "Un paquet de riz, s'il vous plaît.",
+      "ar": "باكت رز لو سمحت."
+     },
+     {
+      "fr": "Ça fait trente-cinq euros.",
+      "ar": "ده ٣٥ يورو."
+     },
+     {
+      "fr": "Vous payez par carte ?",
+      "ar": "هتدفع بالكارت؟"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un supermarché",
+     "ar": "سوبر ماركت",
+     "ex": "au supermarché"
+    },
+    {
+     "fr": "un panier",
+     "ar": "سلة",
+     "ex": "un panier plein"
+    },
+    {
+     "fr": "une bouteille",
+     "ar": "إزازة",
+     "ex": "une bouteille de vin"
+    },
+    {
+     "fr": "un paquet",
+     "ar": "باكت / علبة",
+     "ex": "un paquet de riz"
+    },
+    {
+     "fr": "la caisse",
+     "ar": "الكاشير",
+     "ex": "à la caisse"
+    },
+    {
+     "fr": "une promotion",
+     "ar": "عرض / تخفيض",
+     "ex": "en promotion"
+    },
+    {
+     "fr": "payer",
+     "ar": "يدفع",
+     "ex": "payer par carte"
+    },
+    {
+     "fr": "la monnaie",
+     "ar": "الفكة",
+     "ex": "Vous avez la monnaie ?"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الأرقام من ٢٠ لـ ١٠٠ والكميات",
+    "titleFr": "Les nombres et les quantités",
+    "bodyAr": "من ٢٠ لـ ٦٩ النظام سهل: vingt et un (٢١)، trente (٣٠)، quarante (٤٠)، cinquante (٥٠)، soixante (٦٠). ومن ٧٠ لـ ٩٩ بيبقى حساب: soixante-dix (٦٠+١٠)، quatre-vingts (٤×٢٠)، quatre-vingt-dix (٤×٢٠+١٠).",
+    "table": [
+     [
+      "الرقم",
+      "بالفرنساوي"
+     ],
+     [
+      "٢١",
+      "vingt et un"
+     ],
+     [
+      "٣٠",
+      "trente"
+     ],
+     [
+      "٤٠",
+      "quarante"
+     ],
+     [
+      "٥٠",
+      "cinquante"
+     ],
+     [
+      "٧٠",
+      "soixante-dix"
+     ],
+     [
+      "٨٠",
+      "quatre-vingts"
+     ],
+     [
+      "٩٠",
+      "quatre-vingt-dix"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Ça fait trente-cinq euros.",
+      "ar": "ده ٣٥ يورو."
+     },
+     {
+      "fr": "Un paquet de riz, s'il vous plaît.",
+      "ar": "باكت رز لو سمحت."
+     },
+     {
+      "fr": "Une bouteille d'eau, s'il vous plaît.",
+      "ar": "إزازة مية لو سمحت."
+     },
+     {
+      "fr": "Vous avez la monnaie ?",
+      "ar": "معاك فكة؟"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-04-q1",
+     "q": "رقم ٧٠ بالفرنساوي:",
+     "options": [
+      "septante",
+      "soixante-dix",
+      "sept dix",
+      "soixante-dixième"
+     ],
+     "a": 1,
+     "ex": "٧٠ = soixante-dix (٦٠+١٠).",
+     "ltr": true
+    },
+    {
+     "id": "a1-04-q2",
+     "q": "رقم ٨٠:",
+     "options": [
+      "quatre-vingts",
+      "huitante",
+      "octante",
+      "quatre-dix"
+     ],
+     "a": 0,
+     "ex": "٨٠ = quatre-vingts (٤×٢٠).",
+     "ltr": true
+    },
+    {
+     "id": "a1-04-q3",
+     "q": "«إزازة مية» = ",
+     "options": [
+      "un paquet d'eau",
+      "une bouteille d'eau",
+      "un kilo d'eau",
+      "une boîte d'eau"
+     ],
+     "a": 1,
+     "ex": "bouteille = إزازة.",
+     "ltr": true
+    },
+    {
+     "id": "a1-04-q4",
+     "q": "«هتدفع بالكارت؟» = ",
+     "options": [
+      "Vous payez par carte ?",
+      "Vous payez la carte ?",
+      "Vous payez en carte ?",
+      "Vous payez à carte ?"
+     ],
+     "a": 0,
+     "ex": "par carte = بالكارت.",
+     "ltr": true
+    },
+    {
+     "id": "a1-04-q5",
+     "q": "الكاشير في السوبر ماركت اسمه:",
+     "options": [
+      "le panier",
+      "la caisse",
+      "la monnaie",
+      "la promotion"
+     ],
+     "a": 1,
+     "ex": "caisse = الكاشير.",
+     "ltr": true
+    },
+    {
+     "id": "a1-04-q6",
+     "q": "«معاك فكة؟» = ",
+     "options": [
+      "Vous avez la monnaie ?",
+      "Vous avez le panier ?",
+      "Vous avez la caisse ?",
+      "Vous avez la carte ?"
+     ],
+     "a": 0,
+     "ex": "monnaie = فكة.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب طلب شرا: ٣ حاجات بكميات، والسعر، والدفع بالكارت.",
+    "hint": "Je voudrais … de … · Ça fait … euros · par carte",
+    "sample": "Je voudrais une bouteille d'eau, un paquet de riz et un kilo de pommes, s'il vous plaît. Ça fait douze euros. Je paye par carte.",
+    "sampleAr": "عايز إزازة مية وباكت رز وكيلو تفاح لو سمحت. ده ١٢ يورو. هدفع بالكارت."
+   }
+  },
+  {
+   "id": "a1-05",
+   "n": 5,
+   "titleAr": "في المدينة والمواصلات",
+   "titleFr": "Dans la ville",
+   "goal": "تاخد مترو أو باص وتفهم التغيير والاتجاه.",
+   "situation": {
+    "ar": [
+     "المترو في باريس اسمه le métro، والتذكرة un ticket، والخط la ligne. لو محتاج تغيّر خط بتسمع «changez».",
+     "أوامر الاتجاه بتتقال بصيغة الأمر: prenez (خد)، descendez (انزل)، tournez (خُد يمين/شمال)."
+    ],
+    "fr": [
+     {
+      "fr": "Prenez la ligne 2, direction Nation.",
+      "ar": "خد الخط ٢ اتجاه ناسيون."
+     },
+     {
+      "fr": "Descendez à la station République.",
+      "ar": "انزل في محطة ريبوبليك."
+     },
+     {
+      "fr": "Changez à Châtelet.",
+      "ar": "غيّر في شاتليه."
+     },
+     {
+      "fr": "Où est l'arrêt de bus ?",
+      "ar": "فين محطة الباص؟"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le métro",
+     "ar": "المترو",
+     "ex": "prendre le métro"
+    },
+    {
+     "fr": "un ticket",
+     "ar": "تذكرة",
+     "ex": "un ticket de métro"
+    },
+    {
+     "fr": "la ligne",
+     "ar": "الخط",
+     "ex": "la ligne 2"
+    },
+    {
+     "fr": "un arrêt",
+     "ar": "محطة (باص)",
+     "ex": "l'arrêt de bus"
+    },
+    {
+     "fr": "le bus",
+     "ar": "الباص",
+     "ex": "le bus 38"
+    },
+    {
+     "fr": "le centre-ville",
+     "ar": "وسط البلد",
+     "ex": "au centre-ville"
+    },
+    {
+     "fr": "changer",
+     "ar": "يغيّر",
+     "ex": "changer de ligne"
+    },
+    {
+     "fr": "descendre",
+     "ar": "ينزل",
+     "ex": "descendre à la gare"
+    }
+   ],
+   "grammar": {
+    "titleAr": "صيغة الأمر",
+    "titleFr": "L'impératif",
+    "bodyAr": "لما تعطي أمر أو نصيحة، بتشيل الضمير: Prenez (خد)، Descendez (انزل)، Tournez (خُد). مع tu بتبقى: prends, descends, tourne. وفي النفي: Ne descendez pas.",
+    "table": [
+     [
+      "vous (رسمي/جمع)",
+      "tu (صاحبك)",
+      "المعنى"
+     ],
+     [
+      "Prenez",
+      "Prends",
+      "خد"
+     ],
+     [
+      "Descendez",
+      "Descends",
+      "انزل"
+     ],
+     [
+      "Tournez",
+      "Tourne",
+      "خُد (يمين/شمال)"
+     ],
+     [
+      "Ne changez pas",
+      "Ne change pas",
+      "ماتغيّرش"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Prenez la ligne 2.",
+      "ar": "خد الخط ٢."
+     },
+     {
+      "fr": "Descendez à la station République.",
+      "ar": "انزل في محطة ريبوبليك."
+     },
+     {
+      "fr": "Tournez à droite.",
+      "ar": "خُد يمين."
+     },
+     {
+      "fr": "Ne descendez pas ici.",
+      "ar": "ماتنزلش هنا."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-05-q1",
+     "q": "«خد الخط ٢» = ",
+     "options": [
+      "Prenez la ligne 2.",
+      "Prends la ligne 2.",
+      "Descendez la ligne 2.",
+      "Changez la ligne 2."
+     ],
+     "a": 0,
+     "ex": "prendre la ligne = ياخد الخط.",
+     "ltr": true
+    },
+    {
+     "id": "a1-05-q2",
+     "q": "«انزل في المحطة» = ",
+     "options": [
+      "Tournez à la station.",
+      "Descendez à la station.",
+      "Prenez à la station.",
+      "Changez à la station."
+     ],
+     "a": 1,
+     "ex": "descendre = ينزل.",
+     "ltr": true
+    },
+    {
+     "id": "a1-05-q3",
+     "q": "«غيّر في شاتليه» = ",
+     "options": [
+      "Changez à Châtelet.",
+      "Descendez à Châtelet.",
+      "Prenez à Châtelet.",
+      "Tournez à Châtelet."
+     ],
+     "a": 0,
+     "ex": "changer = يغيّر.",
+     "ltr": true
+    },
+    {
+     "id": "a1-05-q4",
+     "q": "تذكرة المترو اسمها:",
+     "options": [
+      "un ticket",
+      "un arrêt",
+      "une ligne",
+      "un bus"
+     ],
+     "a": 0,
+     "ex": "ticket = تذكرة.",
+     "ltr": true
+    },
+    {
+     "id": "a1-05-q5",
+     "q": "النفي الصح: ماتنزلش هنا.",
+     "options": [
+      "Ne descendez pas ici.",
+      "Ne descendez ici pas.",
+      "Descendez ne pas ici.",
+      "Pas descendez ici."
+     ],
+     "a": 0,
+     "ex": "ne + فعل + pas.",
+     "ltr": true
+    },
+    {
+     "id": "a1-05-q6",
+     "q": "محطة الباص اسمها:",
+     "options": [
+      "l'arrêt de bus",
+      "la ligne de bus",
+      "le ticket de bus",
+      "la station de bus"
+     ],
+     "a": 0,
+     "ex": "arrêt = محطة باص.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب إرشادات لحد عايز يروح وسط البلد بالمترو: خط، محطة نزول، وتغيير.",
+    "hint": "Prenez la ligne… · Changez à… · Descendez à…",
+    "sample": "Prenez la ligne 4 direction Bagneux. Changez à Châtelet. Descendez à la station Cité. Le centre-ville est près d'ici.",
+    "sampleAr": "خد الخط ٤ اتجاه بانيو. غيّر في شاتليه. انزل في محطة سيتيه. وسط البلد قريب من هنا."
+   }
+  },
+  {
+   "id": "a1-06",
+   "n": 6,
+   "titleAr": "الجو والفصول",
+   "titleFr": "Le temps qu'il fait",
+   "goal": "تتكلم عن الجو النهاردة وبكرة وتخطط لطلعات.",
+   "situation": {
+    "ar": [
+     "الكلام عن الجو بيبدأ بـ il fait: il fait beau (الجو حلو)، il fait froid (برد)، il pleut (بتمطر)، il neige (بتثلج).",
+     "ولما تخطط لحاجة بكرة، بتستخدم futur proche: aller + الفعل في المصدر."
+    ],
+    "fr": [
+     {
+      "fr": "Il fait froid aujourd'hui.",
+      "ar": "الجو برد النهاردة."
+     },
+     {
+      "fr": "Il va pleuvoir demain.",
+      "ar": "هتمطر بكرة."
+     },
+     {
+      "fr": "Je vais prendre un parapluie.",
+      "ar": "هاخد شمسية."
+     },
+     {
+      "fr": "En été, il fait chaud au Caire.",
+      "ar": "في الصيف الجو حر في القاهرة."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "il fait beau",
+     "ar": "الجو حلو",
+     "ex": "Il fait beau ce matin."
+    },
+    {
+     "fr": "il pleut",
+     "ar": "بتمطر",
+     "ex": "Il pleut beaucoup."
+    },
+    {
+     "fr": "il neige",
+     "ar": "بتثلج",
+     "ex": "Il neige en janvier."
+    },
+    {
+     "fr": "le soleil",
+     "ar": "الشمس",
+     "ex": "Il y a du soleil."
+    },
+    {
+     "fr": "le vent",
+     "ar": "الهوا",
+     "ex": "Il y a du vent."
+    },
+    {
+     "fr": "une saison",
+     "ar": "فصل",
+     "ex": "quatre saisons"
+    },
+    {
+     "fr": "chaud",
+     "ar": "حر",
+     "ex": "Il fait chaud."
+    },
+    {
+     "fr": "froid",
+     "ar": "برد",
+     "ex": "Il fait froid."
+    }
+   ],
+   "grammar": {
+    "titleAr": "المستقبل القريب",
+    "titleFr": "Le futur proche",
+    "bodyAr": "aller في المضارع + الفعل في المصدر = هعمل كذا. je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+    "table": [
+     [
+      "الضمير",
+      "aller + فعل"
+     ],
+     [
+      "je",
+      "vais partir"
+     ],
+     [
+      "tu",
+      "vas manger"
+     ],
+     [
+      "il/elle",
+      "va pleuvoir"
+     ],
+     [
+      "nous",
+      "allons sortir"
+     ],
+     [
+      "vous",
+      "allez voir"
+     ],
+     [
+      "ils",
+      "vont venir"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je vais prendre un parapluie.",
+      "ar": "هاخد شمسية."
+     },
+     {
+      "fr": "Il va pleuvoir demain.",
+      "ar": "هتمطر بكرة."
+     },
+     {
+      "fr": "Nous allons sortir ce soir.",
+      "ar": "هنخرج الليلة."
+     },
+     {
+      "fr": "Ils vont visiter le musée.",
+      "ar": "هيزوروا المتحف."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-06-q1",
+     "q": "«هتمطر بكرة» = ",
+     "options": [
+      "Il pleut demain.",
+      "Il va pleuvoir demain.",
+      "Il a plu demain.",
+      "Il pleuvra demain."
+     ],
+     "a": 1,
+     "ex": "futur proche: va + pleuvoir.",
+     "ltr": true
+    },
+    {
+     "id": "a1-06-q2",
+     "q": "«الجو حر» = ",
+     "options": [
+      "Il fait chaud.",
+      "Il fait froid.",
+      "Il pleut.",
+      "Il neige."
+     ],
+     "a": 0,
+     "ex": "il fait chaud = الجو حر.",
+     "ltr": true
+    },
+    {
+     "id": "a1-06-q3",
+     "q": "اختار: Nous ___ sortir ce soir.",
+     "options": [
+      "vais",
+      "vas",
+      "allons",
+      "vont"
+     ],
+     "a": 2,
+     "ex": "مع nous: allons.",
+     "ltr": true
+    },
+    {
+     "id": "a1-06-q4",
+     "q": "«هاخد شمسية» = ",
+     "options": [
+      "Je prends un parapluie.",
+      "Je vais prendre un parapluie.",
+      "J'ai pris un parapluie.",
+      "Je prendrai un parapluie."
+     ],
+     "a": 1,
+     "ex": "aller + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "a1-06-q5",
+     "q": "فصول السنة بتتقال saison، وعددهم:",
+     "options": [
+      "deux",
+      "trois",
+      "quatre",
+      "cinq"
+     ],
+     "a": 2,
+     "ex": "أربع فصول: printemps, été, automne, hiver.",
+     "ltr": true
+    },
+    {
+     "id": "a1-06-q6",
+     "q": "اختار: Il ___ neiger en janvier.",
+     "options": [
+      "va",
+      "vais",
+      "allez",
+      "vont"
+     ],
+     "a": 0,
+     "ex": "مع il: va.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٣ جمل: الجو النهاردة، الجو بكرة، وحاجة هتعملها بناءً عليه.",
+    "hint": "Il fait… · Il va… · Je vais…",
+    "sample": "Aujourd'hui, il fait beau et il y a du soleil. Demain, il va pleuvoir. Je vais prendre un parapluie.",
+    "sampleAr": "النهاردة الجو حلو وفيه شمس. بكرة هتمطر. هاخد شمسية."
+   }
+  },
+  {
+   "id": "a1-07",
+   "n": 7,
+   "titleAr": "الهوايات",
+   "titleFr": "Les loisirs",
+   "goal": "تتكلم عن اللي بتحبه واللي مش بتحبه في وقت فراغك.",
+   "situation": {
+    "ar": [
+     "لما تقول «بحب» بتستخدم aimer + الفعل في المصدر: j'aime lire. ولو الاسم: j'aime le sport.",
+     "وadore أقوى من aimer، وdétester = يكره. والنفي ne … pas بيحطّ الفعل بينهم."
+    ],
+    "fr": [
+     {
+      "fr": "J'aime écouter de la musique.",
+      "ar": "بحب أسمع موسيقى."
+     },
+     {
+      "fr": "J'adore lire le soir.",
+      "ar": "بحب أقرا بالليل جداً."
+     },
+     {
+      "fr": "Je n'aime pas le football.",
+      "ar": "مش بحب الكورة."
+     },
+     {
+      "fr": "Qu'est-ce que tu fais le week-end ?",
+      "ar": "بتعمل إيه في الويك إند؟"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le sport",
+     "ar": "رياضة",
+     "ex": "faire du sport"
+    },
+    {
+     "fr": "la musique",
+     "ar": "موسيقى",
+     "ex": "écouter de la musique"
+    },
+    {
+     "fr": "la lecture",
+     "ar": "القراية",
+     "ex": "la lecture le soir"
+    },
+    {
+     "fr": "un film",
+     "ar": "فيلم",
+     "ex": "regarder un film"
+    },
+    {
+     "fr": "jouer",
+     "ar": "يلعب",
+     "ex": "jouer au foot"
+    },
+    {
+     "fr": "écouter",
+     "ar": "يسمع",
+     "ex": "écouter la radio"
+    },
+    {
+     "fr": "aimer",
+     "ar": "يحب",
+     "ex": "J'aime danser."
+    },
+    {
+     "fr": "le temps libre",
+     "ar": "وقت الفراغ",
+     "ex": "dans mon temps libre"
+    }
+   ],
+   "grammar": {
+    "titleAr": "aimer + الفعل في المصدر",
+    "titleFr": "aimer + infinitif",
+    "bodyAr": "aimer / adorer / détester + الفعل زي ما هو (lire, danser, sortir). ولو حبيت تتكلم عن لعبة أو رياضة: jouer au foot (مذكر)، jouer à la pétanque (مؤنث)، jouer aux cartes (جمع).",
+    "table": [
+     [
+      "الصيغة",
+      "مثال"
+     ],
+     [
+      "j'aime + فعل",
+      "J'aime danser."
+     ],
+     [
+      "j'aime + اسم",
+      "J'aime la musique."
+     ],
+     [
+      "jouer au + رياضة",
+      "jouer au tennis"
+     ],
+     [
+      "jouer à la + لعبة",
+      "jouer à la pétanque"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'aime écouter de la musique.",
+      "ar": "بحب أسمع موسيقى."
+     },
+     {
+      "fr": "J'adore lire.",
+      "ar": "بحب القراية جداً."
+     },
+     {
+      "fr": "Je n'aime pas le foot.",
+      "ar": "مش بحب الكورة."
+     },
+     {
+      "fr": "Tu aimes danser ?",
+      "ar": "بتحب ترقص؟"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-07-q1",
+     "q": "«بحب أسمع موسيقى» = ",
+     "options": [
+      "J'aime écouter de la musique.",
+      "J'aime écoute la musique.",
+      "J'aime j'écoute musique.",
+      "J'aime de écouter musique."
+     ],
+     "a": 0,
+     "ex": "aimer + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "a1-07-q2",
+     "q": "اختار: J'___ lire le soir.",
+     "options": [
+      "aime",
+      "adore",
+      "déteste pas",
+      "aime pas"
+     ],
+     "a": 1,
+     "ex": "adore = بحب جداً.",
+     "ltr": true
+    },
+    {
+     "id": "a1-07-q3",
+     "q": "«بلعب تنس» = ",
+     "options": [
+      "Je joue au tennis.",
+      "Je joue le tennis.",
+      "Je joue à tennis.",
+      "Je fais tennis."
+     ],
+     "a": 0,
+     "ex": "jouer au + رياضة مذكرة.",
+     "ltr": true
+    },
+    {
+     "id": "a1-07-q4",
+     "q": "عكس aimer هو:",
+     "options": [
+      "adorer",
+      "détester",
+      "regarder",
+      "écouter"
+     ],
+     "a": 1,
+     "ex": "détester = يكره.",
+     "ltr": true
+    },
+    {
+     "id": "a1-07-q5",
+     "q": "«بتعمل إيه في الويك إند؟» = ",
+     "options": [
+      "Qu'est-ce que tu fais le week-end ?",
+      "Où est le week-end ?",
+      "Combien le week-end ?",
+      "Qui est le week-end ?"
+     ],
+     "a": 0,
+     "ex": "qu'est-ce que tu fais = بتعمل إيه.",
+     "ltr": true
+    },
+    {
+     "id": "a1-07-q6",
+     "q": "النفي الصح: مش بحب الكورة.",
+     "options": [
+      "Je n'aime pas le foot.",
+      "Je n'aime le foot pas.",
+      "Je pas aime le foot.",
+      "Je n'aime pas foot le."
+     ],
+     "a": 0,
+     "ex": "ne + aime + pas.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل عن هواياتك: حاجتين بتحبهم، حاجة مش بتحبها، وحاجة بتعملها في الويك إند.",
+    "hint": "J'aime… · J'adore… · Je n'aime pas… · Le week-end, je…",
+    "sample": "J'aime écouter de la musique et j'adore lire le soir. Je n'aime pas le football. Le week-end, je joue au tennis avec mes amis.",
+    "sampleAr": "بحب أسمع موسيقى وبحب أقرا بالليل جداً. مش بحب الكورة. في الويك إند بلعب تنس مع أصحابي."
+   }
+  },
+  {
+   "id": "a1-08",
+   "n": 8,
+   "titleAr": "الشغل والمواعيد",
+   "titleFr": "Au travail",
+   "goal": "تتكلم عن شغلك ومواعيدك وتفهم اجتماعات.",
+   "situation": {
+    "ar": [
+     "في الشغل هتحتاج تقول: بشتغل من كذا لكذا، الاجتماع الساعة كذا، ومديري/زميلي.",
+     "de … à … = من … لـ … وهي اللي بتوصف بيها مواعيد الشغل."
+    ],
+    "fr": [
+     {
+      "fr": "Je travaille de neuf heures à cinq heures.",
+      "ar": "بشتغل من ٩ لـ ٥."
+     },
+     {
+      "fr": "La réunion est à dix heures.",
+      "ar": "الاجتماع الساعة ١٠."
+     },
+     {
+      "fr": "Mon bureau est au troisième étage.",
+      "ar": "مكتبي في الدور التالت."
+     },
+     {
+      "fr": "Je travaille avec une équipe de cinq personnes.",
+      "ar": "بشتغل مع فريق من ٥ أفراد."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un bureau",
+     "ar": "مكتب",
+     "ex": "un bureau au centre-ville"
+    },
+    {
+     "fr": "un collègue",
+     "ar": "زميل",
+     "ex": "un collègue sympa"
+    },
+    {
+     "fr": "un patron",
+     "ar": "مدير",
+     "ex": "mon patron"
+    },
+    {
+     "fr": "une réunion",
+     "ar": "اجتماع",
+     "ex": "une réunion à 10 heures"
+    },
+    {
+     "fr": "un salaire",
+     "ar": "مرتب",
+     "ex": "un bon salaire"
+    },
+    {
+     "fr": "travailler",
+     "ar": "يشتغل",
+     "ex": "travailler beaucoup"
+    },
+    {
+     "fr": "commencer",
+     "ar": "يبدأ",
+     "ex": "commencer à 9 heures"
+    },
+    {
+     "fr": "une équipe",
+     "ar": "فريق",
+     "ex": "une équipe de cinq"
+    }
+   ],
+   "grammar": {
+    "titleAr": "من … لـ … والمواعيد",
+    "titleFr": "De … à … et les horaires",
+    "bodyAr": "de + وقت + à + وقت = من … لـ …. وبنستخدم du / au مع الأيام: du lundi au vendredi = من الاتنين للجمعة.",
+    "table": [
+     [
+      "الصيغة",
+      "مثال"
+     ],
+     [
+      "de … à …",
+      "de neuf heures à cinq heures"
+     ],
+     [
+      "du … au …",
+      "du lundi au vendredi"
+     ],
+     [
+      "à + وقت",
+      "à dix heures"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je travaille de neuf heures à cinq heures.",
+      "ar": "بشتغل من ٩ لـ ٥."
+     },
+     {
+      "fr": "Du lundi au vendredi.",
+      "ar": "من الاتنين للجمعة."
+     },
+     {
+      "fr": "La réunion commence à dix heures.",
+      "ar": "الاجتماع يبدأ الساعة ١٠."
+     },
+     {
+      "fr": "Je travaille avec trois collègues.",
+      "ar": "بشتغل مع ٣ زمايل."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-08-q1",
+     "q": "«بشتغل من ٩ لـ ٥» = ",
+     "options": [
+      "Je travaille de neuf heures à cinq heures.",
+      "Je travaille à neuf heures de cinq heures.",
+      "Je travaille neuf heures à cinq.",
+      "Je travaille depuis neuf à cinq."
+     ],
+     "a": 0,
+     "ex": "de … à … = من … لـ …",
+     "ltr": true
+    },
+    {
+     "id": "a1-08-q2",
+     "q": "«الاجتماع الساعة ١٠» = ",
+     "options": [
+      "La réunion est à dix heures.",
+      "La réunion est de dix heures.",
+      "La réunion est dix heures à.",
+      "La réunion est en dix heures."
+     ],
+     "a": 0,
+     "ex": "à + الساعة.",
+     "ltr": true
+    },
+    {
+     "id": "a1-08-q3",
+     "q": "زميلك في الشغل اسمه:",
+     "options": [
+      "un patron",
+      "un collègue",
+      "un salaire",
+      "un bureau"
+     ],
+     "a": 1,
+     "ex": "collègue = زميل.",
+     "ltr": true
+    },
+    {
+     "id": "a1-08-q4",
+     "q": "«من الاتنين للجمعة» = ",
+     "options": [
+      "de lundi à vendredi",
+      "du lundi au vendredi",
+      "au lundi du vendredi",
+      "le lundi le vendredi"
+     ],
+     "a": 1,
+     "ex": "du … au …",
+     "ltr": true
+    },
+    {
+     "id": "a1-08-q5",
+     "q": "مديرك في الشغل:",
+     "options": [
+      "mon collègue",
+      "mon patron",
+      "mon équipe",
+      "mon salaire"
+     ],
+     "a": 1,
+     "ex": "patron = مدير.",
+     "ltr": true
+    },
+    {
+     "id": "a1-08-q6",
+     "q": "اختار: Je commence ___ huit heures.",
+     "options": [
+      "de",
+      "à",
+      "au",
+      "en"
+     ],
+     "a": 1,
+     "ex": "à + الساعة.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٣ جمل عن شغلك: مواعيدك، اجتماعك، وفريقك.",
+    "hint": "Je travaille de … à … · La réunion est à … · Mon équipe…",
+    "sample": "Je travaille de neuf heures à six heures, du lundi au vendredi. La réunion est à dix heures. Mon équipe a cinq personnes.",
+    "sampleAr": "بشتغل من ٩ لـ ٦، من الاتنين للجمعة. الاجتماع الساعة ١٠. فريقي فيه ٥ أفراد."
+   }
+  },
+  {
+   "id": "a1-09",
+   "n": 9,
+   "titleAr": "في التليفون",
+   "titleFr": "Au téléphone",
+   "goal": "تتكلم في التليفون بأدب وتطلب حد أو تسيب رسالة.",
+   "situation": {
+    "ar": [
+     "في التليفون الفرنساوي بيبدأ بـ Allô ؟ وبعدها bonjour. لو عايز حد معين: je voudrais parler à…",
+     "ولو مش موجود: pouvez-vous rappeler ? (تقدر ترن تاني؟) أو je peux laisser un message ? (أسيب رسالة؟)"
+    ],
+    "fr": [
+     {
+      "fr": "Allô, bonjour, je voudrais parler à M. Dupont.",
+      "ar": "ألو، صباح الخير، عايز أكلم مستر دوبون."
+     },
+     {
+      "fr": "Pouvez-vous rappeler plus tard ?",
+      "ar": "تقدر ترن تاني بعدين؟"
+     },
+     {
+      "fr": "Je peux laisser un message ?",
+      "ar": "أقدر أسيب رسالة؟"
+     },
+     {
+      "fr": "Ne quittez pas, s'il vous plaît.",
+      "ar": "استنى على الخط لو سمحت."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "allô",
+     "ar": "ألو",
+     "ex": "Allô, bonjour !"
+    },
+    {
+     "fr": "un appel",
+     "ar": "مكالمة",
+     "ex": "un appel important"
+    },
+    {
+     "fr": "rappeler",
+     "ar": "يرن تاني",
+     "ex": "rappeler demain"
+    },
+    {
+     "fr": "laisser un message",
+     "ar": "يسيب رسالة",
+     "ex": "laisser un message"
+    },
+    {
+     "fr": "une ligne occupée",
+     "ar": "الخط مشغول",
+     "ex": "La ligne est occupée."
+    },
+    {
+     "fr": "patienter",
+     "ar": "يستنى",
+     "ex": "Patientez un instant."
+    },
+    {
+     "fr": "décrocher",
+     "ar": "يرد على التليفون",
+     "ex": "décrocher le téléphone"
+    },
+    {
+     "fr": "un numéro",
+     "ar": "رقم",
+     "ex": "un numéro de téléphone"
+    }
+   ],
+   "grammar": {
+    "titleAr": "pouvoir و vouloir بأدب",
+    "titleFr": "pouvoir et vouloir",
+    "bodyAr": "pouvoir = يقدر، vouloir = يريد. في التليفون بنستخدمهم للأدب: Pouvez-vous… ? (تقدر…؟) و je voudrais… (كنت عايز…). التصريف: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.",
+    "table": [
+     [
+      "الضمير",
+      "pouvoir",
+      "vouloir"
+     ],
+     [
+      "je",
+      "peux",
+      "veux"
+     ],
+     [
+      "tu",
+      "peux",
+      "veux"
+     ],
+     [
+      "il/elle",
+      "peut",
+      "veut"
+     ],
+     [
+      "nous",
+      "pouvons",
+      "voulons"
+     ],
+     [
+      "vous",
+      "pouvez",
+      "voulez"
+     ],
+     [
+      "ils",
+      "peuvent",
+      "veulent"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Pouvez-vous rappeler plus tard ?",
+      "ar": "تقدر ترن تاني بعدين؟"
+     },
+     {
+      "fr": "Je peux laisser un message ?",
+      "ar": "أقدر أسيب رسالة؟"
+     },
+     {
+      "fr": "Je voudrais parler à M. Dupont.",
+      "ar": "عايز أكلم مستر دوبون."
+     },
+     {
+      "fr": "Vous pouvez patienter ?",
+      "ar": "تقدر تستنى؟"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-09-q1",
+     "q": "«أقدر أسيب رسالة؟» = ",
+     "options": [
+      "Je peux laisser un message ?",
+      "Je veux laisser un message ?",
+      "Je peux laisser un appel ?",
+      "Je dois laisser un message ?"
+     ],
+     "a": 0,
+     "ex": "pouvoir = يقدر.",
+     "ltr": true
+    },
+    {
+     "id": "a1-09-q2",
+     "q": "اختار: Vous ___ rappeler demain ?",
+     "options": [
+      "pouvez",
+      "peux",
+      "peuvent",
+      "pouvons"
+     ],
+     "a": 0,
+     "ex": "مع vous: pouvez.",
+     "ltr": true
+    },
+    {
+     "id": "a1-09-q3",
+     "q": "الخط مشغول = ",
+     "options": [
+      "La ligne est occupée.",
+      "La ligne est libre.",
+      "Le numéro est occupé.",
+      "L'appel est fini."
+     ],
+     "a": 0,
+     "ex": "ligne occupée = الخط مشغول.",
+     "ltr": true
+    },
+    {
+     "id": "a1-09-q4",
+     "q": "«عايز أكلم مستر دوبون» = ",
+     "options": [
+      "Je voudrais parler à M. Dupont.",
+      "Je voudrais parler M. Dupont.",
+      "Je veux parle à M. Dupont.",
+      "Je parle à voudrais M. Dupont."
+     ],
+     "a": 0,
+     "ex": "parler à + الشخص.",
+     "ltr": true
+    },
+    {
+     "id": "a1-09-q5",
+     "q": "«استنى على الخط» = ",
+     "options": [
+      "Ne quittez pas.",
+      "Rappelez plus tard.",
+      "Décrochez.",
+      "Patientez pas."
+     ],
+     "a": 0,
+     "ex": "ne quittez pas = متسيبش الخط.",
+     "ltr": true
+    },
+    {
+     "id": "a1-09-q6",
+     "q": "اختار: Ils ___ attendre.",
+     "options": [
+      "peut",
+      "pouvez",
+      "peuvent",
+      "pouvons"
+     ],
+     "a": 2,
+     "ex": "مع ils: peuvent.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب مكالمة قصيرة: تسلّم، تطلب شخص، وتسيب رسالة.",
+    "hint": "Allô, bonjour… · Je voudrais parler à… · Je peux laisser un message ?",
+    "sample": "Allô, bonjour. Je voudrais parler à madame Dupont, s'il vous plaît. Elle n'est pas là ? Je peux laisser un message ? Merci, au revoir.",
+    "sampleAr": "ألو، صباح الخير. عايز أكلم مدام دوبون لو سمحت. مش موجودة؟ أقدر أسيب رسالة؟ شكراً، مع السلامة."
+   }
+  },
+  {
+   "id": "a1-10",
+   "n": 10,
+   "titleAr": "الويك إند اللي فات",
+   "titleFr": "Le week-end dernier",
+   "goal": "تحكي عن حاجة عملتها في الماضي القريب.",
+   "situation": {
+    "ar": [
+     "عشان تحكي عن حاجة حصلت، بتستخدم passé composé: avoir + التصريف التالت للفعل (participe passé).",
+     "مثال: j'ai visité (زرت)، j'ai mangé (أكلت). وأفعال الحركة زي aller بتيجي بـ être: je suis allé."
+    ],
+    "fr": [
+     {
+      "fr": "Hier, j'ai visité le musée.",
+      "ar": "امبارح زرت المتحف."
+     },
+     {
+      "fr": "J'ai mangé au restaurant avec des amis.",
+      "ar": "أكلت في مطعم مع أصحابي."
+     },
+     {
+      "fr": "Je suis allé au cinéma.",
+      "ar": "رحت السينما."
+     },
+     {
+      "fr": "C'était un bon week-end.",
+      "ar": "كان ويك إند حلو."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "hier",
+     "ar": "امبارح",
+     "ex": "hier soir"
+    },
+    {
+     "fr": "la semaine dernière",
+     "ar": "الأسبوع اللي فات",
+     "ex": "la semaine dernière"
+    },
+    {
+     "fr": "visiter",
+     "ar": "يزور",
+     "ex": "visiter un musée"
+    },
+    {
+     "fr": "rencontrer",
+     "ar": "يقابل",
+     "ex": "rencontrer des amis"
+    },
+    {
+     "fr": "sortir",
+     "ar": "يخرج",
+     "ex": "sortir le soir"
+    },
+    {
+     "fr": "un ami",
+     "ar": "صاحب",
+     "ex": "un vieil ami"
+    },
+    {
+     "fr": "rentrer",
+     "ar": "يرجع",
+     "ex": "rentrer tard"
+    },
+    {
+     "fr": "hier soir",
+     "ar": "امبارح بالليل",
+     "ex": "hier soir"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الماضي المركب passé composé",
+    "titleFr": "Le passé composé",
+    "bodyAr": "avoir في المضارع + participe passé. الأفعال -er بتاخد é (mangé)، و -ir بتاخد i (fini)، و -re بتاخد u (vendu). وفيه أفعال حركة بتيجي بـ être وبتطابق: je suis allé(e).",
+    "table": [
+     [
+      "الفعل",
+      "participe passé"
+     ],
+     [
+      "visiter",
+      "visité"
+     ],
+     [
+      "manger",
+      "mangé"
+     ],
+     [
+      "finir",
+      "fini"
+     ],
+     [
+      "prendre",
+      "pris"
+     ],
+     [
+      "aller (être)",
+      "allé"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'ai visité le musée.",
+      "ar": "زرت المتحف."
+     },
+     {
+      "fr": "Nous avons mangé au restaurant.",
+      "ar": "أكلنا في مطعم."
+     },
+     {
+      "fr": "Je suis allé au cinéma.",
+      "ar": "رحت السينما."
+     },
+     {
+      "fr": "Elle a fini son travail.",
+      "ar": "خلصت شغلها."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a1-10-q1",
+     "q": "«زرت المتحف» = ",
+     "options": [
+      "J'ai visité le musée.",
+      "Je visite le musée.",
+      "Je suis visité le musée.",
+      "J'ai visite le musée."
+     ],
+     "a": 0,
+     "ex": "avoir + visité.",
+     "ltr": true
+    },
+    {
+     "id": "a1-10-q2",
+     "q": "participe passé لـ manger:",
+     "options": [
+      "mangé",
+      "mangi",
+      "mangue",
+      "mange"
+     ],
+     "a": 0,
+     "ex": "أفعال -er بتاخد é.",
+     "ltr": true
+    },
+    {
+     "id": "a1-10-q3",
+     "q": "اختار: Elle ___ fini son travail.",
+     "options": [
+      "a",
+      "est",
+      "as",
+      "ont"
+     ],
+     "a": 0,
+     "ex": "finir بياخد avoir: elle a fini.",
+     "ltr": true
+    },
+    {
+     "id": "a1-10-q4",
+     "q": "«رحت السينما» = ",
+     "options": [
+      "J'ai allé au cinéma.",
+      "Je suis allé au cinéma.",
+      "Je vais au cinéma.",
+      "J'ai été au cinéma hier."
+     ],
+     "a": 1,
+     "ex": "aller بياخد être: je suis allé.",
+     "ltr": true
+    },
+    {
+     "id": "a1-10-q5",
+     "q": "«الأسبوع اللي فات» = ",
+     "options": [
+      "la semaine prochaine",
+      "la semaine dernière",
+      "hier soir",
+      "demain"
+     ],
+     "a": 1,
+     "ex": "dernière = اللي فات.",
+     "ltr": true
+    },
+    {
+     "id": "a1-10-q6",
+     "q": "اختار: Nous ___ rencontré des amis.",
+     "options": [
+      "avons",
+      "avez",
+      "ont",
+      "sommes"
+     ],
+     "a": 0,
+     "ex": "مع nous: avons.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل عن الويك إند اللي فات: عملت إيه، رحت فين، أكلت إيه، ورقيت امتى.",
+    "hint": "Hier, j'ai… · Je suis allé… · J'ai mangé… · Je suis rentré…",
+    "sample": "Hier, j'ai visité le musée du Louvre. J'ai mangé au restaurant avec des amis. Je suis rentré à la maison à dix heures. C'était un bon week-end.",
+    "sampleAr": "امبارح زرت متحف اللوفر. أكلت في مطعم مع أصحابي. رجعت البيت الساعة ١٠. كان ويك إند حلو."
+   }
+  }
+ ]
+}
