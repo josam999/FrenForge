@@ -46,6 +46,7 @@ function setStep(id, i) { const f = unitFlags(id); if (!f[i]) { f[i] = true; add
 
 /* ---------------- data ---------------- */
 let LEVELS = null, AUDIO = {};
+let AUDIO_READY = null, audioLoaded = false;
 const courseCache = {};
 async function getJSON(p) {
   const r = await fetch(p, { cache: 'no-cache' });
@@ -57,20 +58,25 @@ async function loadLevel(id) {
   if (!courseCache[id]) courseCache[id] = await getJSON('content/' + id + '.json');
   return courseCache[id];
 }
-async function loadAudioIndex() {
-  try {
-    const idx = await getJSON('audio/index.json');
-    if (idx && idx.levels) {
-      const out = {};
-      await Promise.all(Object.keys(idx.levels).map(async lv => {
-        const cands = Array.isArray(idx.levels[lv]) ? idx.levels[lv] : [idx.levels[lv]];
-        for (const c of cands) {
-          try { const part = await getJSON(c); Object.assign(out, part); break; } catch (e) {}
-        }
-      }));
-      AUDIO = out;
-    } else { AUDIO = idx || {}; }
-  } catch (e) { AUDIO = {}; }
+function loadAudioIndex() {
+  if (AUDIO_READY) return AUDIO_READY;
+  AUDIO_READY = (async () => {
+    try {
+      const idx = await getJSON('audio/index.json');
+      if (idx && idx.levels) {
+        const out = {};
+        await Promise.all(Object.keys(idx.levels).map(async lv => {
+          const cands = Array.isArray(idx.levels[lv]) ? idx.levels[lv] : [idx.levels[lv]];
+          for (const c of cands) {
+            try { const part = await getJSON(c); Object.assign(out, part); break; } catch (e) {}
+          }
+        }));
+        AUDIO = out;
+      } else { AUDIO = idx || {}; }
+    } catch (e) { AUDIO = {}; }
+    audioLoaded = true;
+  })();
+  return AUDIO_READY;
 }
 
 /* ---------------- audio ---------------- */
@@ -100,6 +106,8 @@ function parseHash() {
   return h.split('/').filter(Boolean);
 }
 async function render() {
+  // no view paints play buttons until the audio index has resolved
+  if (!audioLoaded) { try { await loadAudioIndex(); } catch (e) {} }
   const p = parseHash();
   paintBadges();
   backBtn.hidden = p.length === 0;
