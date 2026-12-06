@@ -1,0 +1,2039 @@
+{
+ "level": "c2",
+ "units": [
+  {
+   "id": "c2-01",
+   "n": 1,
+   "titleAr": "البلاغة",
+   "titleFr": "La rhétorique",
+   "goal": "تحلل خطاباً بلاغياً وتفهم أدواته.",
+   "situation": {
+    "ar": [
+     "À ce niveau, on analyse les procédés : anaphore, métaphore, gradation, hyperbole.",
+     "Un discours se juge sur sa structure (exorde, développement, péroraison) autant que sur son contenu."
+    ],
+    "fr": [
+     {
+      "fr": "L'orateur recourt à une anaphore pour marteler son idée.",
+      "ar": "الخطيب بيستخدم التكرار الافتتاحي لترسيخ فكرته."
+     },
+     {
+      "fr": "La gradation donne au propos une force croissante.",
+      "ar": "التدرّج بيدي الكلام قوة متزايدة."
+     },
+     {
+      "fr": "Cette hyperbole affaiblit paradoxalement l'argument.",
+      "ar": "المبالغة دي بتضعف الحجة بشكل مفارق."
+     },
+     {
+      "fr": "La péroraison emporte l'adhésion de l'auditoire.",
+      "ar": "الخاتمة بتكسب تأييد المستمعين."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une anaphore",
+     "ar": "تكرار افتتاحي",
+     "ex": "une anaphore puissante"
+    },
+    {
+     "fr": "une gradation",
+     "ar": "تدرّج",
+     "ex": "une gradation ascendante"
+    },
+    {
+     "fr": "une hyperbole",
+     "ar": "مبالغة",
+     "ex": "une hyperbole manifeste"
+    },
+    {
+     "fr": "une métaphore",
+     "ar": "استعارة",
+     "ex": "une métaphore filée"
+    },
+    {
+     "fr": "un exorde",
+     "ar": "مقدمة الخطاب",
+     "ex": "l'exorde du discours"
+    },
+    {
+     "fr": "une péroraison",
+     "ar": "خاتمة الخطاب",
+     "ex": "une péroraison habile"
+    },
+    {
+     "fr": "un procédé",
+     "ar": "أداة بلاغية",
+     "ex": "un procédé rhétorique"
+    },
+    {
+     "fr": "l'adhésion",
+     "ar": "التأييد",
+     "ex": "gagner l'adhésion"
+    }
+   ],
+   "grammar": {
+    "titleAr": "بناء الخطاب",
+    "titleFr": "La structure du discours",
+    "bodyAr": "Le discours classique comporte trois temps : exorde (capter), développement (démontrer), péroraison (conclure et émouvoir).",
+    "bodyFr": "Exorde → développement → péroraison. Chaque procédé a une fonction argumentative précise.",
+    "table": [
+     [
+      "Partie",
+      "Fonction"
+     ],
+     [
+      "exorde",
+      "capter l'attention"
+     ],
+     [
+      "développement",
+      "démontrer"
+     ],
+     [
+      "péroraison",
+      "conclure et émouvoir"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "La gradation donne une force croissante au propos.",
+      "ar": "التدرّج بيدي الكلام قوة متزايدة."
+     },
+     {
+      "fr": "Une anaphore martèle l'idée principale.",
+      "ar": "التكرار الافتتاحي بيرسّخ الفكرة الأساسية."
+     },
+     {
+      "fr": "La métaphore rend l'abstrait sensible.",
+      "ar": "الاستعارة بتخلي المجرد محسوس."
+     },
+     {
+      "fr": "La péroraison emporte l'adhésion.",
+      "ar": "الخاتمة بتكسب التأييد."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-01-q1",
+     "q": "تكرار كلمة في بداية جمل متتالية اسمه:",
+     "options": [
+      "une anaphore",
+      "une hyperbole",
+      "une gradation",
+      "une métaphore"
+     ],
+     "a": 0,
+     "ex": "anaphore.",
+     "ltr": true
+    },
+    {
+     "id": "c2-01-q2",
+     "q": "«مبالغة» =",
+     "options": [
+      "une hyperbole",
+      "une litote",
+      "une anaphore",
+      "un exorde"
+     ],
+     "a": 0,
+     "ex": "hyperbole.",
+     "ltr": true
+    },
+    {
+     "id": "c2-01-q3",
+     "q": "خاتمة الخطاب:",
+     "options": [
+      "la péroraison",
+      "l'exorde",
+      "le développement",
+      "la gradation"
+     ],
+     "a": 0,
+     "ex": "péroraison.",
+     "ltr": true
+    },
+    {
+     "id": "c2-01-q4",
+     "q": "«التدرّج التصاعدي» =",
+     "options": [
+      "une gradation ascendante",
+      "une gradation descendante",
+      "une anaphore ascendante",
+      "une hyperbole graduelle"
+     ],
+     "a": 0,
+     "ex": "gradation ascendante.",
+     "ltr": true
+    },
+    {
+     "id": "c2-01-q5",
+     "q": "«كسب تأييد المستمعين» =",
+     "options": [
+      "emporter l'adhésion de l'auditoire",
+      "emporter l'auditoire de l'adhésion",
+      "gagner l'auditoire à l'adhésion",
+      "adhérer l'auditoire"
+     ],
+     "a": 0,
+     "ex": "emporter l'adhésion.",
+     "ltr": true
+    },
+    {
+     "id": "c2-01-q6",
+     "q": "مقدمة الخطاب:",
+     "options": [
+      "l'exorde",
+      "la péroraison",
+      "la chute",
+      "le préambule"
+     ],
+     "a": 0,
+     "ex": "exorde.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "حلّل خطاباً قصيراً في ٤ جمل: البنية، أداتان بلاغيتان، وأثرهما.",
+    "hint": "exorde · anaphore / métaphore · péroraison · l'adhésion",
+    "sample": "Le discours s'ouvre par un exorde qui interpelle directement l'auditoire. L'orateur recourt ensuite à une anaphore pour marteler son idée centrale. La métaphore filée rend l'abstrait sensible. La péroraison, brève et solennelle, emporte l'adhésion.",
+    "sampleAr": "الخطاب بيبدأ بمقدمة بتخاطب المستمعين مباشرة. بعدها بيستخدم تكرار افتتاحي لترسيخ فكرته. الاستعارة الممتدة بتخلي المجرد محسوس. الخاتمة القصيرة المهيبة بتكسب التأييد."
+   }
+  },
+  {
+   "id": "c2-02",
+   "n": 2,
+   "titleAr": "النقد الأدبي",
+   "titleFr": "La critique littéraire",
+   "goal": "تنقد نصاً أدبياً بأدوات تحليلية.",
+   "situation": {
+    "ar": [
+     "La critique littéraire articule forme et sens : style, point de vue narratif, temporalité, ironie tragique.",
+     "Chaque affirmation s'appuie sur une citation ou un procédé."
+    ],
+    "fr": [
+     {
+      "fr": "Le narrateur adopte un point de vue omniscient.",
+      "ar": "الراوي بيتبنى منظور كلي المعرفة."
+     },
+     {
+      "fr": "Le récit joue sur une temporalité fragmentée.",
+      "ar": "الحكي بيلعب على زمن مجزأ."
+     },
+     {
+      "fr": "L'ironie tragique naît du décalage entre deux savoirs.",
+      "ar": "المفارقة المأساوية بتولد من التباين بين معرفتين."
+     },
+     {
+      "fr": "Le style se caractérise par des phrases nominales.",
+      "ar": "الأسلوب بيتميز بجمل اسمية."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un narrateur",
+     "ar": "راوي",
+     "ex": "un narrateur omniscient"
+    },
+    {
+     "fr": "un point de vue",
+     "ar": "منظور",
+     "ex": "le point de vue narratif"
+    },
+    {
+     "fr": "la temporalité",
+     "ar": "الزمن السردي",
+     "ex": "une temporalité fragmentée"
+    },
+    {
+     "fr": "l'ironie tragique",
+     "ar": "المفارقة المأساوية",
+     "ex": "une ironie tragique"
+    },
+    {
+     "fr": "une citation",
+     "ar": "اقتباس",
+     "ex": "appuyer sur une citation"
+    },
+    {
+     "fr": "un procédé",
+     "ar": "أسلوب / أداة",
+     "ex": "un procédé stylistique"
+    },
+    {
+     "fr": "le décalage",
+     "ar": "التباين",
+     "ex": "le décalage entre deux savoirs"
+    },
+    {
+     "fr": "étayer",
+     "ar": "يدعم",
+     "ex": "étayer une thèse"
+    }
+   ],
+   "grammar": {
+    "titleAr": "لغة التحليل الأدبي",
+    "titleFr": "Le métalangage critique",
+    "bodyAr": "On décrit avant d'interpréter : « le texte se caractérise par », « on note », « l'auteur recourt à ». L'interprétation vient ensuite, appuyée sur des exemples.",
+    "bodyFr": "Décrire → citer → interpréter. Éviter « j'aime » sans justification.",
+    "table": [
+     [
+      "Décrire",
+      "Interpréter"
+     ],
+     [
+      "le texte se caractérise par",
+      "cela suggère que"
+     ],
+     [
+      "on note",
+      "cela traduit"
+     ],
+     [
+      "l'auteur recourt à",
+      "l'auteur cherche à"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Le texte se caractérise par des phrases brèves.",
+      "ar": "النص بيتميز بجمل قصيرة."
+     },
+     {
+      "fr": "Cela suggère une forme d'urgence.",
+      "ar": "ده بيوحي بشكل من الاستعجال."
+     },
+     {
+      "fr": "L'auteur recourt à l'ironie.",
+      "ar": "المؤلف بيستخدم السخرية."
+     },
+     {
+      "fr": "L'ironie tragique naît du décalage.",
+      "ar": "المفارقة المأساوية بتولد من التباين."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-02-q1",
+     "q": "راوي يعرف كل شيء:",
+     "options": [
+      "omniscient",
+      "témoin",
+      "personnage",
+      "absent"
+     ],
+     "a": 0,
+     "ex": "omniscient.",
+     "ltr": true
+    },
+    {
+     "id": "c2-02-q2",
+     "q": "«الزمن السردي المجزأ» =",
+     "options": [
+      "une temporalité fragmentée",
+      "une temporalité brisée de",
+      "un temps fragmentaire",
+      "une époque fragmentée"
+     ],
+     "a": 0,
+     "ex": "temporalité fragmentée.",
+     "ltr": true
+    },
+    {
+     "id": "c2-02-q3",
+     "q": "«المفارقة المأساوية» =",
+     "options": [
+      "l'ironie tragique",
+      "l'ironie comique",
+      "la tragédie ironique",
+      "le tragique ironique"
+     ],
+     "a": 0,
+     "ex": "ironie tragique.",
+     "ltr": true
+    },
+    {
+     "id": "c2-02-q4",
+     "q": "أول خطوة في النقد:",
+     "options": [
+      "décrire",
+      "juger",
+      "résumer",
+      "comparer"
+     ],
+     "a": 0,
+     "ex": "الوصف قبل الحكم.",
+     "ltr": true
+    },
+    {
+     "id": "c2-02-q5",
+     "q": "«يدعم أطروحة» =",
+     "options": [
+      "étayer une thèse",
+      "étayer à une thèse",
+      "étayer de thèse",
+      "soutenir à une thèse"
+     ],
+     "a": 0,
+     "ex": "étayer + مفعول.",
+     "ltr": true
+    },
+    {
+     "id": "c2-02-q6",
+     "q": "«جمل اسمية» =",
+     "options": [
+      "des phrases nominales",
+      "des phrases nominatives de",
+      "des phrases noms",
+      "des phrases sans verbe de"
+     ],
+     "a": 0,
+     "ex": "phrases nominales.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل نقد لنص: وصف الأسلوب، اقتباس، تفسير، وحكم مدعوم.",
+    "hint": "Le texte se caractérise par… · On note que… · Cela suggère… · L'auteur cherche à…",
+    "sample": "Le texte se caractérise par des phrases nominales et un rythme haché. On note que le narrateur ne livre jamais ses sentiments. Cela suggère une volonté de distance. L'auteur cherche à laisser au lecteur le soin de conclure.",
+    "sampleAr": "النص بيتميز بجمل اسمية وإيقاع متقطع. نلاحظ إن الراوي مابيديش مشاعره أبداً. ده بيوحي برغبة في المسافة. المؤلف بيحاول يترك للقارئ مهمة الاستنتاج."
+   }
+  },
+  {
+   "id": "c2-03",
+   "n": 3,
+   "titleAr": "الفلسفة والأخلاق",
+   "titleFr": "Philosophie et éthique",
+   "goal": "تناقش قضية أخلاقية بمصطلحات دقيقة.",
+   "situation": {
+    "ar": [
+     "Les débats éthiques exigent des distinctions claires : intention / conséquence, moyen / fin, devoir / droit.",
+     "On nomme les positions : utilitarisme, déontologie, éthique de la vertu."
+    ],
+    "fr": [
+     {
+      "fr": "La question n'est pas de savoir si c'est légal, mais si c'est juste.",
+      "ar": "السؤال مش إذا كان قانوني، لكن إذا كان عادلاً."
+     },
+     {
+      "fr": "Une approche utilitariste maximiserait le bien-être total.",
+      "ar": "المقاربة النفعية هتعظّم الرفاهية الكلية."
+     },
+     {
+      "fr": "L'intention, ici, importe autant que la conséquence.",
+      "ar": "النية هنا مهمة زي النتيجة."
+     },
+     {
+      "fr": "On ne saurait réduire cette question à un calcul.",
+      "ar": "مش ينفع نختزل السؤال ده لحسابة."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une intention",
+     "ar": "نية",
+     "ex": "une bonne intention"
+    },
+    {
+     "fr": "une conséquence",
+     "ar": "نتيجة",
+     "ex": "les conséquences d'un acte"
+    },
+    {
+     "fr": "un devoir",
+     "ar": "واجب",
+     "ex": "un devoir moral"
+    },
+    {
+     "fr": "l'utilitarisme",
+     "ar": "النفعية",
+     "ex": "une approche utilitariste"
+    },
+    {
+     "fr": "la déontologie",
+     "ar": "أخلاقيات المهنة",
+     "ex": "la déontologie médicale"
+    },
+    {
+     "fr": "une vertu",
+     "ar": "فضيلة",
+     "ex": "l'éthique de la vertu"
+    },
+    {
+     "fr": "légitime",
+     "ar": "مشروع",
+     "ex": "une demande légitime"
+    },
+    {
+     "fr": "réduire à",
+     "ar": "يختزل في",
+     "ex": "réduire à un calcul"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الصيغ الاحترازية",
+    "titleFr": "Les tournures restrictives",
+    "bodyAr": "« on ne saurait » أرقى من « on ne peut pas ». « il ne s'agit pas de… mais de… » تصحح الطرح. « en l'occurrence » تحدد الحالة.",
+    "bodyFr": "On ne saurait… · Il ne s'agit pas de… mais de… · En l'occurrence… · Force est de constater…",
+    "table": [
+     [
+      "Courant",
+      "Soutenu"
+     ],
+     [
+      "on ne peut pas",
+      "on ne saurait"
+     ],
+     [
+      "il faut noter",
+      "force est de constater"
+     ],
+     [
+      "ici",
+      "en l'occurrence"
+     ],
+     [
+      "il s'agit de",
+      "la question porte sur"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "On ne saurait réduire cette question à un calcul.",
+      "ar": "مش ينفع نختزل السؤال لحسابة."
+     },
+     {
+      "fr": "Il ne s'agit pas de juger, mais de comprendre.",
+      "ar": "الموضوع مش حكم، لكن فهم."
+     },
+     {
+      "fr": "Force est de constater un désaccord profond.",
+      "ar": "لازم نلاحظ خلاف عميق."
+     },
+     {
+      "fr": "En l'occurrence, l'intention est claire.",
+      "ar": "في الحالة دي، النية واضحة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-03-q1",
+     "q": "أكثر رقيّاً:",
+     "options": [
+      "on ne peut pas",
+      "on ne saurait",
+      "on peut pas",
+      "nous pouvons pas"
+     ],
+     "a": 1,
+     "ex": "on ne saurait.",
+     "ltr": true
+    },
+    {
+     "id": "c2-03-q2",
+     "q": "«النفعية» =",
+     "options": [
+      "l'utilitarisme",
+      "la déontologie",
+      "la vertu",
+      "l'intention"
+     ],
+     "a": 0,
+     "ex": "utilitarisme.",
+     "ltr": true
+    },
+    {
+     "id": "c2-03-q3",
+     "q": "«أخلاقيات المهنة» =",
+     "options": [
+      "la déontologie",
+      "l'utilitarisme",
+      "la vertu",
+      "le devoir"
+     ],
+     "a": 0,
+     "ex": "déontologie.",
+     "ltr": true
+    },
+    {
+     "id": "c2-03-q4",
+     "q": "«مش ينفع نختزل» =",
+     "options": [
+      "on ne saurait réduire",
+      "on ne saurait pas réduire",
+      "on ne peut réduire pas",
+      "on saurait ne pas réduire"
+     ],
+     "a": 0,
+     "ex": "on ne saurait + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "c2-03-q5",
+     "q": "«في الحالة دي» =",
+     "options": [
+      "en l'occurrence",
+      "en occurrence",
+      "à l'occurrence",
+      "dans l'occurrence"
+     ],
+     "a": 0,
+     "ex": "en l'occurrence.",
+     "ltr": true
+    },
+    {
+     "id": "c2-03-q6",
+     "q": "«لازم نلاحظ» =",
+     "options": [
+      "force est de constater",
+      "force de constater",
+      "il est force de constater",
+      "on force de constater"
+     ],
+     "a": 0,
+     "ex": "force est de constater.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل في قضية أخلاقية: الطرح، تمييز، موقف فلسفي، وحكم متحفظ.",
+    "hint": "La question n'est pas de… mais de… · Une approche… · On ne saurait…",
+    "sample": "La question n'est pas de savoir si cette pratique est légale, mais si elle est juste. Une approche utilitariste maximiserait le bien-être total, au prix de minorités. Or l'intention compte autant que la conséquence. On ne saurait donc trancher sans examiner le cas particulier.",
+    "sampleAr": "السؤال مش إذا كان التصرف ده قانوني، لكن إذا كان عادل. المقاربة النفعية هتعظّم الرفاهية الكلية على حساب أقليات. لكن النية مهمة زي النتيجة. فمش ينفع نحكم من غير فحص الحالة بعينها."
+   }
+  },
+  {
+   "id": "c2-04",
+   "n": 4,
+   "titleAr": "الخطاب السياسي",
+   "titleFr": "Le discours politique",
+   "goal": "تفكك خطاباً سياسياً وتفهم أساليبه.",
+   "situation": {
+    "ar": [
+     "Le discours politique use de procédés de légitimation : appel au peuple, opposition nous/eux, promesse et gage.",
+     "L'analyse consiste à repérer ces procédés sans les reprendre à son compte."
+    ],
+    "fr": [
+     {
+      "fr": "L'orateur construit un « nous » inclusif qui gomme les divergences.",
+      "ar": "الخطيب بيبني «احنا» جامعة بتمسح الخلافات."
+     },
+     {
+      "fr": "L'opposition nous/eux structure tout le propos.",
+      "ar": "ثنائية احنا/هم بتبني الكلام كله."
+     },
+     {
+      "fr": "La promesse reste dépourvue de gage concret.",
+      "ar": "الوعد فاضي من أي ضمان ملموس."
+     },
+     {
+      "fr": "Le pathos l'emporte sur le logos.",
+      "ar": "العاطفة بتغلب الحجة المنطقية."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un gage",
+     "ar": "ضمان",
+     "ex": "un gage de sérieux"
+    },
+    {
+     "fr": "le pathos",
+     "ar": "الإقناع العاطفي",
+     "ex": "le pathos du discours"
+    },
+    {
+     "fr": "le logos",
+     "ar": "الإقناع المنطقي",
+     "ex": "le logos de l'argument"
+    },
+    {
+     "fr": "l'ethos",
+     "ar": "مصداقية المتكلم",
+     "ex": "l'ethos de l'orateur"
+    },
+    {
+     "fr": "gommer",
+     "ar": "يطمس",
+     "ex": "gommer les différences"
+    },
+    {
+     "fr": "légitimer",
+     "ar": "يضفي الشرعية",
+     "ex": "légitimer une décision"
+    },
+    {
+     "fr": "une divergence",
+     "ar": "اختلاف",
+     "ex": "des divergences politiques"
+    },
+    {
+     "fr": "dépourvu de",
+     "ar": "خالٍ من",
+     "ex": "dépourvu de preuves"
+    }
+   ],
+   "grammar": {
+    "titleAr": "التحليل لا التبني",
+    "titleFr": "Analyser sans adhérer",
+    "bodyAr": "On décrit les procédés avec des verbes d'analyse : « l'orateur construit », « le texte oppose », « la promesse reste ». On évite de reprendre le « nous » du discours.",
+    "bodyFr": "Verbes d'analyse : construire, opposer, suggérer, rester.",
+    "table": [
+     [
+      "Neutre",
+      "Marqué"
+     ],
+     [
+      "l'orateur affirme",
+      "nous devons"
+     ],
+     [
+      "le texte suggère",
+      "il est évident que"
+     ],
+     [
+      "la promesse reste vague",
+      "la promesse est mensongère"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "L'orateur construit un « nous » inclusif.",
+      "ar": "الخطيب بيبني «احنا» جامعة."
+     },
+     {
+      "fr": "La promesse reste dépourvue de gage.",
+      "ar": "الوعد خالي من ضمان."
+     },
+     {
+      "fr": "Le pathos l'emporte sur le logos.",
+      "ar": "العاطفة بتغلب المنطق."
+     },
+     {
+      "fr": "L'ethos de l'orateur est fragile.",
+      "ar": "مصداقية الخطيب ضعيفة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-04-q1",
+     "q": "«ضمان» =",
+     "options": [
+      "un gage",
+      "un pathos",
+      "un ethos",
+      "un logos"
+     ],
+     "a": 0,
+     "ex": "gage.",
+     "ltr": true
+    },
+    {
+     "id": "c2-04-q2",
+     "q": "الإقناع العاطفي:",
+     "options": [
+      "le pathos",
+      "le logos",
+      "l'ethos",
+      "le gage"
+     ],
+     "a": 0,
+     "ex": "pathos.",
+     "ltr": true
+    },
+    {
+     "id": "c2-04-q3",
+     "q": "«خالٍ من أدلة» =",
+     "options": [
+      "dépourvu de preuves",
+      "dépourvu des preuves",
+      "dépourvu à preuves",
+      "dépourvu en preuves"
+     ],
+     "a": 0,
+     "ex": "dépourvu de.",
+     "ltr": true
+    },
+    {
+     "id": "c2-04-q4",
+     "q": "«يطمس الاختلافات» =",
+     "options": [
+      "gommer les différences",
+      "gommer des différences de",
+      "gommer à différences",
+      "effacer les différences de"
+     ],
+     "a": 0,
+     "ex": "gommer + مفعول.",
+     "ltr": true
+    },
+    {
+     "id": "c2-04-q5",
+     "q": "مصداقية المتكلم:",
+     "options": [
+      "l'ethos",
+      "le pathos",
+      "le logos",
+      "le gage"
+     ],
+     "a": 0,
+     "ex": "ethos.",
+     "ltr": true
+    },
+    {
+     "id": "c2-04-q6",
+     "q": "تحليل محايد:",
+     "options": [
+      "l'orateur affirme",
+      "nous devons",
+      "il est évident que",
+      "chacun sait que"
+     ],
+     "a": 0,
+     "ex": "وصف محايد.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "حلّل خطاباً سياسياً في ٤ جمل: البنية، أداة إقناع، ثغرة، وخلاصة.",
+    "hint": "L'orateur construit… · Le pathos… · La promesse reste… · En définitive…",
+    "sample": "L'orateur construit un « nous » inclusif dès les premières phrases. Le pathos domine, avec des images de menace et de protection. La promesse centrale reste dépourvue de gage concret. En définitive, le discours persuade plus qu'il ne démontre.",
+    "sampleAr": "الخطيب بيبني «احنا» جامعة من أول جمل. العاطفة مسيطرة بصور التهديد والحماية. الوعد الأساسي خالي من ضمان ملموس. في المحصلة، الخطاب بيقنع أكتر ما بيثبت."
+   }
+  },
+  {
+   "id": "c2-05",
+   "n": 5,
+   "titleAr": "العلوم والتقنية",
+   "titleFr": "Sciences et technique",
+   "goal": "تشرح موضوعاً علمياً بدقة وتناقش حدوده.",
+   "situation": {
+    "ar": [
+     "Le discours scientifique privilégie la précision : chiffres, unités, conditions de validité, limites.",
+     "On distingue hypothèse, modèle et preuve, et on évite la surinterprétation."
+    ],
+    "fr": [
+     {
+      "fr": "Le modèle prédit une hausse de 2 °C à l'horizon 2050.",
+      "ar": "النموذج بيتوقع ارتفاع ٢ درجة بحلول ٢٠٥٠."
+     },
+     {
+      "fr": "Ces résultats valent sous certaines conditions.",
+      "ar": "النتائج دي صالحة في شروط معينة."
+     },
+     {
+      "fr": "La corrélation observée ne suffit pas à établir la cause.",
+      "ar": "الارتباط الملاحظ مش كفاية لإثبات السبب."
+     },
+     {
+      "fr": "Les incertitudes restent importantes.",
+      "ar": "مازالت فيه شكوك كبيرة."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une hypothèse",
+     "ar": "فرضية",
+     "ex": "tester une hypothèse"
+    },
+    {
+     "fr": "un modèle",
+     "ar": "نموذج",
+     "ex": "un modèle climatique"
+    },
+    {
+     "fr": "une preuve",
+     "ar": "دليل",
+     "ex": "apporter une preuve"
+    },
+    {
+     "fr": "une incertitude",
+     "ar": "عدم يقين",
+     "ex": "réduire les incertitudes"
+    },
+    {
+     "fr": "à l'horizon",
+     "ar": "بحلول",
+     "ex": "à l'horizon 2050"
+    },
+    {
+     "fr": "valoir sous conditions",
+     "ar": "يصح في شروط",
+     "ex": "cela vaut sous conditions"
+    },
+    {
+     "fr": "une surinterprétation",
+     "ar": "تفسير مبالغ",
+     "ex": "éviter la surinterprétation"
+    },
+    {
+     "fr": "mesurer",
+     "ar": "يقيس",
+     "ex": "mesurer un effet"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الدقة العلمية",
+    "titleFr": "La précision scientifique",
+    "bodyAr": "On précise les conditions (« sous réserve de », « dans la limite de »), on distingue et on module (« tend à », « semble »).",
+    "bodyFr": "Sous réserve de… · Dans la limite de… · Tendre à… · Ces résultats valent sous conditions.",
+    "table": [
+     [
+      "Affirmation forte",
+      "Formulation scientifique"
+     ],
+     [
+      "cela prouve",
+      "cela suggère"
+     ],
+     [
+      "toujours",
+      "dans la majorité des cas"
+     ],
+     [
+      "va augmenter",
+      "tend à augmenter"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Ces résultats valent sous certaines conditions.",
+      "ar": "النتائج دي صالحة في شروط معينة."
+     },
+     {
+      "fr": "La température tend à augmenter.",
+      "ar": "الحرارة بتميل للزيادة."
+     },
+     {
+      "fr": "L'incertitude reste importante.",
+      "ar": "عدم اليقين مازال كبير."
+     },
+     {
+      "fr": "Le modèle prédit une hausse modérée.",
+      "ar": "النموذج بيتوقع ارتفاع معتدل."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-05-q1",
+     "q": "أكثر دقة علمياً:",
+     "options": [
+      "cela prouve",
+      "cela suggère",
+      "c'est certain",
+      "tout le monde sait"
+     ],
+     "a": 1,
+     "ex": "suggérer = تحفظ علمي.",
+     "ltr": true
+    },
+    {
+     "id": "c2-05-q2",
+     "q": "«بحلول ٢٠٥٠» =",
+     "options": [
+      "à l'horizon 2050",
+      "à l'horizon de 2050",
+      "sur l'horizon 2050",
+      "dans l'horizon 2050"
+     ],
+     "a": 0,
+     "ex": "à l'horizon 2050.",
+     "ltr": true
+    },
+    {
+     "id": "c2-05-q3",
+     "q": "«عدم اليقين» =",
+     "options": [
+      "une incertitude",
+      "une preuve",
+      "une hypothèse",
+      "un modèle"
+     ],
+     "a": 0,
+     "ex": "incertitude.",
+     "ltr": true
+    },
+    {
+     "id": "c2-05-q4",
+     "q": "«يصح في شروط» =",
+     "options": [
+      "valoir sous conditions",
+      "valoir à conditions",
+      "valoir des conditions",
+      "valoir en conditions de"
+     ],
+     "a": 0,
+     "ex": "sous conditions.",
+     "ltr": true
+    },
+    {
+     "id": "c2-05-q5",
+     "q": "«بتميل للزيادة» =",
+     "options": [
+      "tend à augmenter",
+      "tend d'augmenter",
+      "tend augmenter",
+      "tend à l'augmentation de"
+     ],
+     "a": 0,
+     "ex": "tendre à + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "c2-05-q6",
+     "q": "«تفسير مبالغ» =",
+     "options": [
+      "une surinterprétation",
+      "une interprétation sur",
+      "une sur-interprète",
+      "une interprétation haute"
+     ],
+     "a": 0,
+     "ex": "surinterprétation.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل شرح علمي: النتيجة، الظروف، الحدود، والاستنتاج المتحفظ.",
+    "hint": "Le modèle prédit… · Ces résultats valent… · L'incertitude… · Cela suggère…",
+    "sample": "Le modèle prédit une hausse de 2 °C à l'horizon 2050. Ces résultats valent sous certaines conditions, notamment une baisse des émissions. L'incertitude reste importante sur les précipitations. Cela suggère une tendance, non une certitude.",
+    "sampleAr": "النموذج بيتوقع ارتفاع ٢ درجة بحلول ٢٠٥٠. النتائج دي صالحة في شروط معينة، أهمها انخفاض الانبعاثات. عدم اليقين مازال كبير في الأمطار. ده بيشير لاتجاه، مش ليقين."
+   }
+  },
+  {
+   "id": "c2-06",
+   "n": 6,
+   "titleAr": "القانون والعقود",
+   "titleFr": "Droit et contrats",
+   "goal": "تقرأ نصاً قانونياً وتشرح أثره العملي.",
+   "situation": {
+    "ar": [
+     "Le style juridique privilégie l'impersonnel et l'énumération : « le présent article », « nonobstant », « sous réserve de ».",
+     "L'analyse consiste à traduire ces formules en conséquences concrètes."
+    ],
+    "fr": [
+     {
+      "fr": "Nonobstant toute disposition contraire, la clause s'applique.",
+      "ar": "بصرف النظر عن أي نص مخالف، البند ده بيتطبق."
+     },
+     {
+      "fr": "Le présent article ne saurait être interprété comme une renonciation.",
+      "ar": "المادة دي مش تتفسر كتنازل."
+     },
+     {
+      "fr": "Sous réserve de l'accord des parties, la date est reportée.",
+      "ar": "رهناً بموافقة الأطراف، الموعد اتأجل."
+     },
+     {
+      "fr": "En cas de litige, le tribunal compétent est celui de Paris.",
+      "ar": "في حالة نزاع، المحكمة المختصة هي محكمة باريس."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "nonobstant",
+     "ar": "بصرف النظر عن",
+     "ex": "nonobstant toute clause"
+    },
+    {
+     "fr": "sous réserve de",
+     "ar": "رهناً بـ",
+     "ex": "sous réserve d'accord"
+    },
+    {
+     "fr": "une renonciation",
+     "ar": "تنازل",
+     "ex": "une renonciation à un droit"
+    },
+    {
+     "fr": "un litige",
+     "ar": "نزاع",
+     "ex": "en cas de litige"
+    },
+    {
+     "fr": "une clause",
+     "ar": "بند",
+     "ex": "une clause abusive"
+    },
+    {
+     "fr": "compétent",
+     "ar": "مختص",
+     "ex": "le tribunal compétent"
+    },
+    {
+     "fr": "une disposition",
+     "ar": "حكم / نص",
+     "ex": "toute disposition contraire"
+    },
+    {
+     "fr": "en cas de",
+     "ar": "في حالة",
+     "ex": "en cas d'annulation"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الصيغ القانونية",
+    "titleFr": "Les formules juridiques",
+    "bodyAr": "Le droit use du présent de vérité générale, de la nominalisation et de formules figées. Chaque formule a une portée précise.",
+    "bodyFr": "Présent de vérité générale · nominalisation · formules figées (nonobstant, sous réserve de, en cas de).",
+    "table": [
+     [
+      "Formule",
+      "Sens pratique"
+     ],
+     [
+      "nonobstant",
+      "malgré"
+     ],
+     [
+      "sous réserve de",
+      "à condition que"
+     ],
+     [
+      "en cas de",
+      "si"
+     ],
+     [
+      "ne saurait être",
+      "ne peut pas être"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "En cas de litige, le tribunal de Paris est compétent.",
+      "ar": "في حالة نزاع، محكمة باريس مختصة."
+     },
+     {
+      "fr": "Nonobstant toute clause contraire, la garantie s'applique.",
+      "ar": "بصرف النظر عن أي بند مخالف، الضمان بيتطبق."
+     },
+     {
+      "fr": "Sous réserve d'accord, la livraison est avancée.",
+      "ar": "رهناً بالموافقة، التسليم اتقدّم."
+     },
+     {
+      "fr": "Cette clause ne saurait être interprétée ainsi.",
+      "ar": "البند ده مش يتفسر كده."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-06-q1",
+     "q": "« nonobstant » =",
+     "options": [
+      "malgré",
+      "selon",
+      "après",
+      "pendant"
+     ],
+     "a": 0,
+     "ex": "malgré.",
+     "ltr": true
+    },
+    {
+     "id": "c2-06-q2",
+     "q": "« sous réserve de » =",
+     "options": [
+      "à condition de",
+      "malgré",
+      "avant",
+      "contre"
+     ],
+     "a": 0,
+     "ex": "à condition de.",
+     "ltr": true
+    },
+    {
+     "id": "c2-06-q3",
+     "q": "«نزاع» =",
+     "options": [
+      "un litige",
+      "une clause",
+      "une disposition",
+      "une renonciation"
+     ],
+     "a": 0,
+     "ex": "litige.",
+     "ltr": true
+    },
+    {
+     "id": "c2-06-q4",
+     "q": "«في حالة إلغاء» =",
+     "options": [
+      "en cas d'annulation",
+      "au cas d'annulation",
+      "dans cas d'annulation",
+      "pour cas d'annulation"
+     ],
+     "a": 0,
+     "ex": "en cas de.",
+     "ltr": true
+    },
+    {
+     "id": "c2-06-q5",
+     "q": "«مش يتفسر» =",
+     "options": [
+      "ne saurait être interprété",
+      "ne peut être interprété pas",
+      "ne saurait pas être interprété",
+      "ne sera pas interprété de"
+     ],
+     "a": 0,
+     "ex": "ne saurait être.",
+     "ltr": true
+    },
+    {
+     "id": "c2-06-q6",
+     "q": "«تنازل عن حق» =",
+     "options": [
+      "une renonciation à un droit",
+      "une renonciation d'un droit",
+      "un renoncement de droit",
+      "une renonce à droit"
+     ],
+     "a": 0,
+     "ex": "renonciation à.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اشرح ٤ بنود قانونية بأثرها العملي.",
+    "hint": "Nonobstant… · Sous réserve de… · En cas de…",
+    "sample": "Nonobstant toute clause contraire, le locataire doit prévenir le propriétaire. Sous réserve de son accord, les travaux peuvent commencer. En cas de litige, le tribunal du lieu du bien est compétent. Cette clause ne saurait être interprétée comme une renonciation.",
+    "sampleAr": "بصرف النظر عن أي بند مخالف، المستأجر لازم يبلّغ المالك. رهناً بموافقته، الأعمال تبدأ. في حالة نزاع، محكمة مكان العقار مختصة. البند ده مش يتفسر كتنازل."
+   }
+  },
+  {
+   "id": "c2-07",
+   "n": 7,
+   "titleAr": "الصحافة والتحليل",
+   "titleFr": "Presse et analyse",
+   "goal": "تفكك مقالاً صحفياً وتفرق بين الخبر والرأي.",
+   "situation": {
+    "ar": [
+     "Dans la presse, la frontière entre information et commentaire est souvent brouillée : choix des mots, titres, sources anonymes.",
+     "Analyser, c'est repérer les marques de subjectivité et évaluer les sources."
+    ],
+    "fr": [
+     {
+      "fr": "Le titre oriente la lecture avant même le premier paragraphe.",
+      "ar": "العنوان بيوجّه القراية قبل أول فقرة."
+     },
+     {
+      "fr": "La source, non nommée, affaiblit la crédibilité.",
+      "ar": "المصدر غير المسمى بيضعف المصداقية."
+     },
+     {
+      "fr": "L'emploi du conditionnel signale une information non confirmée.",
+      "ar": "استخدام صيغة الشرط بيدل على معلومة غير مؤكدة."
+     },
+     {
+      "fr": "Le commentaire se glisse dans le choix des adjectifs.",
+      "ar": "التعليق بيتسلل في اختيار الصفات."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un titre",
+     "ar": "عنوان",
+     "ex": "un titre accrocheur"
+    },
+    {
+     "fr": "une source",
+     "ar": "مصدر",
+     "ex": "une source anonyme"
+    },
+    {
+     "fr": "la crédibilité",
+     "ar": "المصداقية",
+     "ex": "la crédibilité d'un journal"
+    },
+    {
+     "fr": "le conditionnel de rumeur",
+     "ar": "شرط الشك",
+     "ex": "le conditionnel de rumeur"
+    },
+    {
+     "fr": "une marque de subjectivité",
+     "ar": "علامة ذاتية",
+     "ex": "les marques de subjectivité"
+    },
+    {
+     "fr": "un commentaire",
+     "ar": "تعليق",
+     "ex": "un commentaire déguisé"
+    },
+    {
+     "fr": "orienter",
+     "ar": "يوجّه",
+     "ex": "orienter la lecture"
+    },
+    {
+     "fr": "vérifier",
+     "ar": "يتحقق",
+     "ex": "vérifier l'information"
+    }
+   ],
+   "grammar": {
+    "titleAr": "شرط الشك",
+    "titleFr": "Le conditionnel journalistique",
+    "bodyAr": "Le conditionnel peut marquer l'information non vérifiée : « il serait parti ». Ce n'est pas une hypothèse, c'est une distance.",
+    "bodyFr": "Conditionnel = information non confirmée (et non hypothèse).",
+    "table": [
+     [
+      "Formulation",
+      "Sens"
+     ],
+     [
+      "il est parti",
+      "information affirmée"
+     ],
+     [
+      "il serait parti",
+      "information non confirmée"
+     ],
+     [
+      "il pourrait partir",
+      "éventualité"
+     ],
+     [
+      "selon nos informations",
+      "source partielle"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Il serait parti à l'étranger.",
+      "ar": "بيقال إنه سافر بره (غير مؤكد)."
+     },
+     {
+      "fr": "La réforme pourrait être reportée.",
+      "ar": "يمكن الإصلاح يتأجل."
+     },
+     {
+      "fr": "Selon nos informations, le vote est reporté.",
+      "ar": "حسب معلوماتنا، التصويت اتأجل."
+     },
+     {
+      "fr": "Le titre oriente la lecture.",
+      "ar": "العنوان بيوجّه القراية."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-07-q1",
+     "q": "« il serait parti » تعني:",
+     "options": [
+      "il est parti, c'est sûr",
+      "information non confirmée",
+      "il va partir",
+      "il ne partira pas"
+     ],
+     "a": 1,
+     "ex": "شرط الشك.",
+     "ltr": true
+    },
+    {
+     "id": "c2-07-q2",
+     "q": "«مصداقية» =",
+     "options": [
+      "la crédibilité",
+      "la source",
+      "le titre",
+      "le commentaire"
+     ],
+     "a": 0,
+     "ex": "crédibilité.",
+     "ltr": true
+    },
+    {
+     "id": "c2-07-q3",
+     "q": "«مصدر مجهول» =",
+     "options": [
+      "une source anonyme",
+      "une source anonime",
+      "un source anonyme",
+      "une source de anonyme"
+     ],
+     "a": 0,
+     "ex": "source anonyme.",
+     "ltr": true
+    },
+    {
+     "id": "c2-07-q4",
+     "q": "«حسب معلوماتنا» =",
+     "options": [
+      "selon nos informations",
+      "selon nos information",
+      "d'après nos information",
+      "selon notre informations"
+     ],
+     "a": 0,
+     "ex": "selon nos informations.",
+     "ltr": true
+    },
+    {
+     "id": "c2-07-q5",
+     "q": "«يوجّه القراية» =",
+     "options": [
+      "orienter la lecture",
+      "orienter à la lecture",
+      "orienter de lecture",
+      "orienter la lire"
+     ],
+     "a": 0,
+     "ex": "orienter + مفعول.",
+     "ltr": true
+    },
+    {
+     "id": "c2-07-q6",
+     "q": "علامات الذاتية:",
+     "options": [
+      "les marques de subjectivité",
+      "les marques subjectives de",
+      "les signes subjectifs",
+      "les marques du subjectif"
+     ],
+     "a": 0,
+     "ex": "marques de subjectivité.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "حلّل عنواناً ومقالاً في ٤ جمل: التوجيه، المصدر، صيغة الشك، وحكمك.",
+    "hint": "Le titre oriente… · La source… · Le conditionnel… · En définitive…",
+    "sample": "Le titre oriente la lecture par un adjectif chargé. La source, non nommée, affaiblit la crédibilité de l'ensemble. L'emploi du conditionnel signale une information non confirmée. En définitive, l'article mêle information et commentaire.",
+    "sampleAr": "العنوان بيوجّه القراية بصفة محمّلة. المصدر غير المسمى بيضعف مصداقية النص. صيغة الشرط بتدل على معلومة غير مؤكدة. في المحصلة، المقال بيخلط الخبر بالتعليق."
+   }
+  },
+  {
+   "id": "c2-08",
+   "n": 8,
+   "titleAr": "الأسلوب الأدبي",
+   "titleFr": "Écriture littéraire",
+   "goal": "تكتب نصاً قصيراً بأسلوب أدبي متماسك.",
+   "situation": {
+    "ar": [
+     "L'écriture littéraire travaille le rythme, les images et les ruptures. La phrase peut être longue ou brève selon l'effet visé.",
+     "On évite les clichés et les adverbes inutiles."
+    ],
+    "fr": [
+     {
+      "fr": "La ville s'éteignait par plaques, comme une lampe qu'on oublie.",
+      "ar": "المدينة كانت بتنطفي حتة حتة، زي لمبة بننساها."
+     },
+     {
+      "fr": "Il ne restait que le bruit des pas et l'odeur du pain.",
+      "ar": "مفضلش غير صوت الخطاوي وريحة العيش."
+     },
+     {
+      "fr": "Le silence, alors, n'était pas vide : il était plein.",
+      "ar": "السكوت وقتها مكانش فاضي: كان مليان."
+     },
+     {
+      "fr": "Elle parlait peu, mais chaque mot pesait.",
+      "ar": "كانت بتتكلم قليل، بس كل كلمة كان لها وزن."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une image",
+     "ar": "صورة بلاغية",
+     "ex": "une image forte"
+    },
+    {
+     "fr": "un rythme",
+     "ar": "إيقاع",
+     "ex": "un rythme brisé"
+    },
+    {
+     "fr": "une rupture",
+     "ar": "قطع",
+     "ex": "une rupture de ton"
+    },
+    {
+     "fr": "un cliché",
+     "ar": "كليشيه",
+     "ex": "éviter les clichés"
+    },
+    {
+     "fr": "une comparaison",
+     "ar": "تشبيه",
+     "ex": "une comparaison juste"
+    },
+    {
+     "fr": "suggérer",
+     "ar": "يوحي",
+     "ex": "suggérer sans dire"
+    },
+    {
+     "fr": "épurer",
+     "ar": "يبسّط",
+     "ex": "épurer le style"
+    },
+    {
+     "fr": "peser",
+     "ar": "يكون له وزن",
+     "ex": "chaque mot pesait"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الأسلوب والإيقاع",
+    "titleFr": "Style et rythme",
+    "bodyAr": "On alterne phrases longues et courtes, on place l'élément important en fin de phrase, on préfère le verbe au nom.",
+    "bodyFr": "Alterner les longueurs · information en fin de phrase · verbe plutôt que nom · image juste.",
+    "table": [
+     [
+      "À éviter",
+      "Préférer"
+     ],
+     [
+      "il y avait beaucoup de bruit",
+      "le bruit montait"
+     ],
+     [
+      "de manière très lente",
+      "lentement"
+     ],
+     [
+      "une grande tristesse l'envahit",
+      "la tristesse l'envahit"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Le bruit montait de la rue.",
+      "ar": "الصوت كان بيطلع من الشارع."
+     },
+     {
+      "fr": "Elle parlait peu, mais chaque mot pesait.",
+      "ar": "كانت بتتكلم قليل، بس كل كلمة لها وزن."
+     },
+     {
+      "fr": "Le silence n'était pas vide : il était plein.",
+      "ar": "السكوت مكانش فاضي: كان مليان."
+     },
+     {
+      "fr": "Il ne restait que l'odeur du pain.",
+      "ar": "مفضلش غير ريحة العيش."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-08-q1",
+     "q": "أكثر أسلوباً أدبياً:",
+     "options": [
+      "il y avait beaucoup de bruit",
+      "le bruit montait",
+      "le bruit était grand",
+      "c'était bruyant"
+     ],
+     "a": 1,
+     "ex": "الفعل أقوى من الوصف العام.",
+     "ltr": true
+    },
+    {
+     "id": "c2-08-q2",
+     "q": "«كليشيه» =",
+     "options": [
+      "un cliché",
+      "une image",
+      "un rythme",
+      "une rupture"
+     ],
+     "a": 0,
+     "ex": "cliché.",
+     "ltr": true
+    },
+    {
+     "id": "c2-08-q3",
+     "q": "«إيقاع متقطع» =",
+     "options": [
+      "un rythme brisé",
+      "un rythme brisée",
+      "une rythme brisé",
+      "un rythme de brisé"
+     ],
+     "a": 0,
+     "ex": "rythme مذكر.",
+     "ltr": true
+    },
+    {
+     "id": "c2-08-q4",
+     "q": "«يوحي من غير ما يقول» =",
+     "options": [
+      "suggérer sans dire",
+      "suggérer sans à dire",
+      "suggérer de sans dire",
+      "suggérer pas dire"
+     ],
+     "a": 0,
+     "ex": "suggérer sans dire.",
+     "ltr": true
+    },
+    {
+     "id": "c2-08-q5",
+     "q": "«كل كلمة لها وزن» =",
+     "options": [
+      "chaque mot pesait",
+      "chaque mot pesait de",
+      "chaque mot était pesé",
+      "chaque mot pèse de"
+     ],
+     "a": 0,
+     "ex": "peser = له وزن.",
+     "ltr": true
+    },
+    {
+     "id": "c2-08-q6",
+     "q": "«تشبيه دقيق» =",
+     "options": [
+      "une comparaison juste",
+      "une comparaison just",
+      "un comparaison juste",
+      "une comparaison de juste"
+     ],
+     "a": 0,
+     "ex": "comparaison مؤنث.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل وصف مشهد بأسلوب أدبي، من غير كليشيهات.",
+    "hint": "image · rythme · verbe plutôt que nom",
+    "sample": "La ville s'éteignait par plaques, comme une lampe qu'on oublie. Il ne restait que le bruit des pas et l'odeur du pain. Le silence, alors, n'était pas vide : il était plein. Elle parlait peu, mais chaque mot pesait.",
+    "sampleAr": "المدينة كانت بتنطفي حتة حتة، زي لمبة بننساها. مفضلش غير صوت الخطاوي وريحة العيش. السكوت وقتها مكانش فاضي: كان مليان. كانت بتتكلم قليل، بس كل كلمة لها وزن."
+   }
+  },
+  {
+   "id": "c2-09",
+   "n": 9,
+   "titleAr": "الترجمة والفروق الدقيقة",
+   "titleFr": "Traduire les nuances",
+   "goal": "تفرق بين كلمات قريبة المعنى وتختار الأدق.",
+   "situation": {
+    "ar": [
+     "La traduction exige de distinguer des quasi-synonymes : « efficace » / « efficient », « éventuel » / « possible », « davantage » / « plus ».",
+     "Le contexte décide, pas le dictionnaire seul."
+    ],
+    "fr": [
+     {
+      "fr": "« Éventuel » suppose une condition ; « possible » est plus large.",
+      "ar": "«éventuel» بتفترض شرط؛ «possible» أوسع."
+     },
+     {
+      "fr": "« Davantage » appartient à un registre plus soutenu que « plus ».",
+      "ar": "«davantage» أرقى من «plus»."
+     },
+     {
+      "fr": "« Efficient » insiste sur le rendement, « efficace » sur le résultat.",
+      "ar": "«efficient» على الإنتاجية، «efficace» على النتيجة."
+     },
+     {
+      "fr": "Traduire, c'est choisir, donc renoncer.",
+      "ar": "الترجمة اختيار، يعني تنازل."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "éventuel",
+     "ar": "محتمل مشروط",
+     "ex": "un problème éventuel"
+    },
+    {
+     "fr": "efficient",
+     "ar": "ذا مردود عالٍ",
+     "ex": "un système efficient"
+    },
+    {
+     "fr": "davantage",
+     "ar": "أكثر (راقٍ)",
+     "ex": "davantage de temps"
+    },
+    {
+     "fr": "un quasi-synonyme",
+     "ar": "شبه مرادف",
+     "ex": "un quasi-synonyme"
+    },
+    {
+     "fr": "le registre",
+     "ar": "المستوى",
+     "ex": "le registre du mot"
+    },
+    {
+     "fr": "renoncer à",
+     "ar": "يتنازل عن",
+     "ex": "renoncer à une nuance"
+    },
+    {
+     "fr": "le rendement",
+     "ar": "المردود",
+     "ex": "le rendement d'une machine"
+    },
+    {
+     "fr": "nuancer",
+     "ar": "يوازن",
+     "ex": "nuancer un propos"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الاختيار المعجمي",
+    "titleFr": "Le choix lexical",
+    "bodyAr": "Deux mots proches diffèrent par le registre, la portée ou la connotation. Le traducteur justifie son choix par le contexte.",
+    "bodyFr": "Registre + portée + connotation. Justifier le choix par le contexte.",
+    "table": [
+     [
+      "Mot",
+      "Nuance"
+     ],
+     [
+      "éventuel",
+      "soumis à condition"
+     ],
+     [
+      "possible",
+      "non exclu"
+     ],
+     [
+      "efficient",
+      "rendement"
+     ],
+     [
+      "efficace",
+      "résultat"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Un problème éventuel serait signalé.",
+      "ar": "أي مشكلة محتملة هتتبلغ."
+     },
+     {
+      "fr": "Ce système est plus efficient.",
+      "ar": "النظام ده مردوده أعلى."
+     },
+     {
+      "fr": "Il faudrait davantage de temps.",
+      "ar": "محتاجين وقت أكتر (راقٍ)."
+     },
+     {
+      "fr": "Traduire, c'est renoncer à une part du sens.",
+      "ar": "الترجمة تنازل عن جزء من المعنى."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-09-q1",
+     "q": "« éventuel » تعني:",
+     "options": [
+      "soumis à une condition",
+      "certain",
+      "fréquent",
+      "obligatoire"
+     ],
+     "a": 0,
+     "ex": "مشروط.",
+     "ltr": true
+    },
+    {
+     "id": "c2-09-q2",
+     "q": "« efficient » تركز على:",
+     "options": [
+      "le rendement",
+      "le résultat",
+      "le coût",
+      "la rapidité"
+     ],
+     "a": 0,
+     "ex": "المردود.",
+     "ltr": true
+    },
+    {
+     "id": "c2-09-q3",
+     "q": "الأرقى من « plus »:",
+     "options": [
+      "davantage",
+      "plus fort",
+      "beaucoup",
+      "très"
+     ],
+     "a": 0,
+     "ex": "davantage.",
+     "ltr": true
+    },
+    {
+     "id": "c2-09-q4",
+     "q": "«يتنازل عن» =",
+     "options": [
+      "renoncer à",
+      "renoncer de",
+      "renoncer une",
+      "renoncer sur"
+     ],
+     "a": 0,
+     "ex": "renoncer à.",
+     "ltr": true
+    },
+    {
+     "id": "c2-09-q5",
+     "q": "«شبه مرادف» =",
+     "options": [
+      "un quasi-synonyme",
+      "un presque-synonyme",
+      "un semi-synonyme",
+      "un faux synonyme"
+     ],
+     "a": 0,
+     "ex": "quasi-synonyme.",
+     "ltr": true
+    },
+    {
+     "id": "c2-09-q6",
+     "q": "معيار الاختيار الأساسي:",
+     "options": [
+      "le contexte",
+      "le dictionnaire",
+      "l'habitude",
+      "la longueur"
+     ],
+     "a": 0,
+     "ex": "السياق.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اشرح ٣ فروق دقيقة بين كلمات متقاربة مع أمثلة.",
+    "hint": "éventuel / possible · efficient / efficace · davantage / plus",
+    "sample": "« Éventuel » suppose une condition, alors que « possible » est plus large. « Efficient » insiste sur le rendement, « efficace » sur le résultat obtenu. « Davantage » appartient à un registre plus soutenu que « plus ». Traduire, c'est donc choisir et renoncer.",
+    "sampleAr": "«éventuel» بتفترض شرط، أما «possible» فأوسع. «efficient» على المردود، «efficace» على النتيجة. «davantage» أرقى من «plus». فالترجمة اختيار وتنازل."
+   }
+  },
+  {
+   "id": "c2-10",
+   "n": 10,
+   "titleAr": "الخطاب العام",
+   "titleFr": "Le discours public",
+   "goal": "تكتب خطاباً عاماً مقنعاً ومتوازناً.",
+   "situation": {
+    "ar": [
+     "Un discours public réussi combine ethos, logos et pathos, avec une structure claire et une chute mémorable.",
+     "On évite l'emphase creuse : chaque promesse doit être tenable."
+    ],
+    "fr": [
+     {
+      "fr": "Nous sommes réunis ce soir pour une raison simple.",
+      "ar": "احنا مجتمعين الليلة لسبب بسيط."
+     },
+     {
+      "fr": "Ce que nous proposons n'est ni facile ni magique.",
+      "ar": "اللي بنقترحه مش سهل ولا سحري."
+     },
+     {
+      "fr": "Le courage, aujourd'hui, c'est de choisir le long terme.",
+      "ar": "الشجاعة النهاردة إننا نختار المدى الطويل."
+     },
+     {
+      "fr": "Ce que nous ferons, nous le ferons ensemble.",
+      "ar": "اللي هنعمله، هنعمله مع بعض."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une chute",
+     "ar": "خاتمة مؤثرة",
+     "ex": "une chute mémorable"
+    },
+    {
+     "fr": "l'emphase",
+     "ar": "التضخيم اللفظي",
+     "ex": "éviter l'emphase"
+    },
+    {
+     "fr": "tenir une promesse",
+     "ar": "يفي بوعد",
+     "ex": "une promesse tenable"
+    },
+    {
+     "fr": "le long terme",
+     "ar": "المدى الطويل",
+     "ex": "choisir le long terme"
+    },
+    {
+     "fr": "un engagement",
+     "ar": "التزام",
+     "ex": "un engagement clair"
+    },
+    {
+     "fr": "mémorable",
+     "ar": "يُحفظ",
+     "ex": "une phrase mémorable"
+    },
+    {
+     "fr": "concret",
+     "ar": "ملموس",
+     "ex": "une mesure concrète"
+    },
+    {
+     "fr": "rassembler",
+     "ar": "يجمع",
+     "ex": "rassembler les citoyens"
+    }
+   ],
+   "grammar": {
+    "titleAr": "بنية الخطاب المقنع",
+    "titleFr": "Structure d'un discours",
+    "bodyAr": "Ouverture brève, constat, proposition, réponse à l'objection, engagement, chute. Les phrases courtes portent les idées fortes.",
+    "bodyFr": "Ouverture · constat · proposition · objection · engagement · chute.",
+    "table": [
+     [
+      "Partie",
+      "Fonction"
+     ],
+     [
+      "ouverture",
+      "capter"
+     ],
+     [
+      "constat",
+      "établir le réel"
+     ],
+     [
+      "proposition",
+      "convaincre"
+     ],
+     [
+      "engagement",
+      "rassurer"
+     ],
+     [
+      "chute",
+      "marquer"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Nous sommes réunis pour une raison simple.",
+      "ar": "مجتمعين لسبب بسيط."
+     },
+     {
+      "fr": "Ce que nous proposons n'est ni facile ni magique.",
+      "ar": "اللي بنقترحه مش سهل ولا سحري."
+     },
+     {
+      "fr": "Le courage, c'est de choisir le long terme.",
+      "ar": "الشجاعة إننا نختار المدى الطويل."
+     },
+     {
+      "fr": "Nous le ferons ensemble.",
+      "ar": "هنعمله مع بعض."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c2-10-q1",
+     "q": "«خاتمة مؤثرة» =",
+     "options": [
+      "une chute",
+      "une ouverture",
+      "une emphase",
+      "un constat"
+     ],
+     "a": 0,
+     "ex": "chute.",
+     "ltr": true
+    },
+    {
+     "id": "c2-10-q2",
+     "q": "«التضخيم اللفظي» =",
+     "options": [
+      "l'emphase",
+      "la chute",
+      "l'engagement",
+      "le constat"
+     ],
+     "a": 0,
+     "ex": "emphase.",
+     "ltr": true
+    },
+    {
+     "id": "c2-10-q3",
+     "q": "«وعد قابل للوفاء» =",
+     "options": [
+      "une promesse tenable",
+      "une promesse tenue de",
+      "une promesse tenable de",
+      "une promesse à tenir"
+     ],
+     "a": 0,
+     "ex": "tenable.",
+     "ltr": true
+    },
+    {
+     "id": "c2-10-q4",
+     "q": "«إجراء ملموس» =",
+     "options": [
+      "une mesure concrète",
+      "une mesure concret",
+      "un mesure concrète",
+      "une mesure de concret"
+     ],
+     "a": 0,
+     "ex": "mesure مؤنث.",
+     "ltr": true
+    },
+    {
+     "id": "c2-10-q5",
+     "q": "«المدى الطويل» =",
+     "options": [
+      "le long terme",
+      "la longue terme",
+      "le terme long",
+      "le long temps"
+     ],
+     "a": 0,
+     "ex": "le long terme.",
+     "ltr": true
+    },
+    {
+     "id": "c2-10-q6",
+     "q": "ترتيب الخطاب:",
+     "options": [
+      "ouverture, constat, proposition, chute",
+      "chute, ouverture, constat, proposition",
+      "constat, chute, ouverture, proposition",
+      "proposition, chute, constat, ouverture"
+     ],
+     "a": 0,
+     "ex": "الترتيب المنطقي.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٥ جمل خطاب عام: افتتاح، واقع، اقتراح، التزام، وخاتمة.",
+    "hint": "ouverture · constat · proposition · engagement · chute",
+    "sample": "Nous sommes réunis ce soir pour une raison simple : notre quartier change plus vite que nos services. Ce que nous proposons n'est ni facile ni magique. Nous proposons trois mesures concrètes, financées et vérifiables. Le courage, aujourd'hui, c'est de choisir le long terme. Ce que nous ferons, nous le ferons ensemble.",
+    "sampleAr": "مجتمعين الليلة لسبب بسيط: حيّنا بيتغير أسرع من خدماتنا. اللي بنقترحه مش سهل ولا سحري. بنقترح تلات إجراءات ملموسة، ممولة وقابلة للتحقق. الشجاعة النهاردة إننا نختار المدى الطويل. اللي هنعمله، هنعمله مع بعض."
+   }
+  }
+ ]
+}
