@@ -1,0 +1,2051 @@
+{
+ "level": "b2",
+ "units": [
+  {
+   "id": "b2-01",
+   "n": 1,
+   "titleAr": "نقاش خبر",
+   "titleFr": "Commenter l'actualité",
+   "goal": "تعلّق على خبر وتوضح رأيك بحجج وتباين وجهات النظر.",
+   "situation": {
+    "ar": [
+     "في B2 بتتوقع منك تناقش: تعرض الخبر، توضح رأيك، وتقول الرأي المقابل بأمانة.",
+     "أدوات مهمة: «selon» (حسب)، «d'après» (على حسب)، «en revanche» (في المقابل)."
+    ],
+    "fr": [
+     {
+      "fr": "Selon un récent sondage, 60 % des Français sont inquiets.",
+      "ar": "حسب استطلاع حديث، ٦٠٪ من الفرنساويين قلقانين."
+     },
+     {
+      "fr": "D'après cet article, la situation s'améliore.",
+      "ar": "على حسب المقال ده، الوضع بيتحسن."
+     },
+     {
+      "fr": "En revanche, les inégalités augmentent.",
+      "ar": "في المقابل، الفوارق بتزيد."
+     },
+     {
+      "fr": "Il ne faut pas oublier que les chiffres changent.",
+      "ar": "ماينفعش ننسى إن الأرقام بتتغير."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "selon",
+     "ar": "حسب",
+     "ex": "selon les experts"
+    },
+    {
+     "fr": "un sondage",
+     "ar": "استطلاع",
+     "ex": "un sondage récent"
+    },
+    {
+     "fr": "en revanche",
+     "ar": "في المقابل",
+     "ex": "En revanche, c'est cher."
+    },
+    {
+     "fr": "une inégalité",
+     "ar": "فارق / عدم مساواة",
+     "ex": "les inégalités sociales"
+    },
+    {
+     "fr": "inquiet",
+     "ar": "قلقان",
+     "ex": "Je suis inquiet."
+    },
+    {
+     "fr": "une source",
+     "ar": "مصدر",
+     "ex": "une source fiable"
+    },
+    {
+     "fr": "un chiffre",
+     "ar": "رقم",
+     "ex": "les chiffres officiels"
+    },
+    {
+     "fr": "s'améliorer",
+     "ar": "يتحسن",
+     "ex": "La situation s'améliore."
+    }
+   ],
+   "grammar": {
+    "titleAr": "التعبير عن المصدر والرأي",
+    "titleFr": "Selon, d'après, pour",
+    "bodyAr": "selon و d'après بيقولوا إن الكلام مش منك: «Selon l'article…». و«pour moi» أو «quant à moi» لرأيك الشخصي. و«il paraît que» للكلام المسموع.",
+    "bodyFr": "Selon / d'après + nom (jamais «selon moi» dans un style soigné : on dit «à mon avis»). Pour + nom = opinion.",
+    "table": [
+     [
+      "الصيغة",
+      "المعنى"
+     ],
+     [
+      "selon le journal",
+      "حسب الجورنال"
+     ],
+     [
+      "d'après les chiffres",
+      "على حسب الأرقام"
+     ],
+     [
+      "il paraît que",
+      "بيقال إن"
+     ],
+     [
+      "à mon avis",
+      "في رأيي"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Selon le journal, la réforme est votée.",
+      "ar": "حسب الجورنال، الإصلاح اتوافق عليه."
+     },
+     {
+      "fr": "Il paraît que le prix va baisser.",
+      "ar": "بيقال إن السعر هينزل."
+     },
+     {
+      "fr": "Quant à moi, c'est une bonne nouvelle.",
+      "ar": "بالنسبة ليا، ده خبر حلو."
+     },
+     {
+      "fr": "D'après les experts, il faut agir vite.",
+      "ar": "على حسب الخبرا، لازم نتحرك بسرعة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-01-q1",
+     "q": "«حسب استطلاع حديث» = ",
+     "options": [
+      "Selon un récent sondage",
+      "Selon un sondage récent de",
+      "D'après un sondage selon",
+      "Pour un sondage récent"
+     ],
+     "a": 0,
+     "ex": "selon + اسم.",
+     "ltr": true
+    },
+    {
+     "id": "b2-01-q2",
+     "q": "«في المقابل» = ",
+     "options": [
+      "en revanche",
+      "en effet",
+      "par exemple",
+      "de plus"
+     ],
+     "a": 0,
+     "ex": "en revanche = في المقابل.",
+     "ltr": true
+    },
+    {
+     "id": "b2-01-q3",
+     "q": "اختار الأصح في الأسلوب الراقي: ",
+     "options": [
+      "Selon moi, c'est vrai.",
+      "À mon avis, c'est vrai.",
+      "Selon je, c'est vrai.",
+      "D'après moi-même, c'est vrai."
+     ],
+     "a": 1,
+     "ex": "بنقول à mon avis مش selon moi.",
+     "ltr": true
+    },
+    {
+     "id": "b2-01-q4",
+     "q": "«بيقال إن» = ",
+     "options": [
+      "il paraît que",
+      "il semble de",
+      "on dit de",
+      "il paraît de"
+     ],
+     "a": 0,
+     "ex": "il paraît que + جملة.",
+     "ltr": true
+    },
+    {
+     "id": "b2-01-q5",
+     "q": "«الوضع بيتحسن» = ",
+     "options": [
+      "La situation s'améliore.",
+      "La situation améliore.",
+      "La situation est améliorée de.",
+      "La situation fait meilleure."
+     ],
+     "a": 0,
+     "ex": "s'améliorer = يتحسن.",
+     "ltr": true
+    },
+    {
+     "id": "b2-01-q6",
+     "q": "«مصدر موثوق» = ",
+     "options": [
+      "une source fiable",
+      "une source sûre de",
+      "un source fiable",
+      "une fiable source de"
+     ],
+     "a": 0,
+     "ex": "source fiable.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل تعليق على خبر: الخبر بمصدره، رأيك، الرأي المقابل، وخلاصة.",
+    "hint": "Selon… · À mon avis… · En revanche… · donc…",
+    "sample": "Selon un récent sondage, la moitié des jeunes veulent travailler à l'étranger. À mon avis, c'est une conséquence du manque d'opportunités. En revanche, beaucoup reviennent après quelques années. Il paraît donc que la situation n'est pas définitive.",
+    "sampleAr": "حسب استطلاع حديث، نص الشباب عايزين يشتغلوا بره. في رأيي ده نتيجة قلة الفرص. في المقابل كتير بيرجعوا بعد كام سنة. فبيبان إن الوضع مش نهائي."
+   }
+  },
+  {
+   "id": "b2-02",
+   "n": 2,
+   "titleAr": "السيرة الذاتية والخطاب",
+   "titleFr": "CV et lettre de motivation",
+   "goal": "تكتب خطاب دافع مقنع وتشرح مسارك بمنطق.",
+   "situation": {
+    "ar": [
+     "خطاب الدافع (lettre de motivation) في فرنسا بيربط بين مهاراتك واحتياج الشركة: «ce poste correspond à mon projet».",
+     "ولازم تبان محدد: بدل «أنا شخص مجتهد» تقول مثال حقيقي على إنجاز."
+    ],
+    "fr": [
+     {
+      "fr": "Votre annonce a retenu mon attention.",
+      "ar": "إعلانكم جذب انتباهي."
+     },
+     {
+      "fr": "Ce poste correspond à mon projet professionnel.",
+      "ar": "الوظيفة دي متوافقة مع مشروعي المهني."
+     },
+     {
+      "fr": "J'ai développé des compétences en gestion de projet.",
+      "ar": "طوّرت مهارات في إدارة المشروعات."
+     },
+     {
+      "fr": "Je serais ravi de vous exposer mes motivations.",
+      "ar": "هكون سعيد أعرض عليك دوافعي."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une lettre de motivation",
+     "ar": "خطاب دافع",
+     "ex": "écrire une lettre de motivation"
+    },
+    {
+     "fr": "une annonce",
+     "ar": "إعلان",
+     "ex": "une annonce d'emploi"
+    },
+    {
+     "fr": "retenir l'attention",
+     "ar": "يجذب الانتباه",
+     "ex": "Votre annonce a retenu mon attention."
+    },
+    {
+     "fr": "un atout",
+     "ar": "ورقة رابحة",
+     "ex": "un atout pour l'équipe"
+    },
+    {
+     "fr": "mettre en valeur",
+     "ar": "يبرز قيمة",
+     "ex": "mettre en valeur ses compétences"
+    },
+    {
+     "fr": "un projet professionnel",
+     "ar": "مشروع مهني",
+     "ex": "mon projet professionnel"
+    },
+    {
+     "fr": "développer",
+     "ar": "يطوّر",
+     "ex": "développer des compétences"
+    },
+    {
+     "fr": "ravi",
+     "ar": "سعيد",
+     "ex": "Je serais ravi."
+    }
+   ],
+   "grammar": {
+    "titleAr": "المبني للمجهول",
+    "titleFr": "La voix passive",
+    "bodyAr": "المبني للمجهول بيتكوّن من être + participe passé + par/de. بنستخدمه في الرسمي: «Votre annonce a retenu mon attention» (مبني للمعلوم) لكن «Je suis motivé par ce projet» (مبني للمجهول).",
+    "bodyFr": "être + participe passé (+ par). Le participe s'accorde avec le sujet.",
+    "table": [
+     [
+      "معلوم",
+      "مجهول"
+     ],
+     [
+      "L'entreprise recrute un analyste.",
+      "Un analyste est recruté par l'entreprise."
+     ],
+     [
+      "Ils ont créé ce poste.",
+      "Ce poste a été créé par eux."
+     ],
+     [
+      "On respecte les délais.",
+      "Les délais sont respectés."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Ce poste a été créé en 2024.",
+      "ar": "الوظيفة دي اتفتحت سنة ٢٠٢٤."
+     },
+     {
+      "fr": "Je suis motivé par ce projet.",
+      "ar": "أنا متحمس للمشروع ده."
+     },
+     {
+      "fr": "Les délais sont respectés.",
+      "ar": "المواعيد بتحترم."
+     },
+     {
+      "fr": "Ce poste correspond à mon projet.",
+      "ar": "الوظيفة متوافقة مع مشروعي."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-02-q1",
+     "q": "مجهول الجملة: L'entreprise a créé ce poste.",
+     "options": [
+      "Ce poste a été créé par l'entreprise.",
+      "Ce poste est créé l'entreprise.",
+      "Ce poste a créé par l'entreprise.",
+      "Ce poste était créer par l'entreprise."
+     ],
+     "a": 0,
+     "ex": "a été + participé + par.",
+     "ltr": true
+    },
+    {
+     "id": "b2-02-q2",
+     "q": "«الوظيفة متوافقة مع مشروعي» = ",
+     "options": [
+      "Ce poste correspond à mon projet.",
+      "Ce poste correspond mon projet.",
+      "Ce poste est correspond mon projet.",
+      "Ce poste correspond de mon projet."
+     ],
+     "a": 0,
+     "ex": "correspondre à.",
+     "ltr": true
+    },
+    {
+     "id": "b2-02-q3",
+     "q": "«إعلانكم جذب انتباهي» = ",
+     "options": [
+      "Votre annonce a retenu mon attention.",
+      "Votre annonce a retenu mon attentif.",
+      "Votre annonce retient à mon attention.",
+      "Votre annonce est retenu mon attention."
+     ],
+     "a": 0,
+     "ex": "retenir l'attention.",
+     "ltr": true
+    },
+    {
+     "id": "b2-02-q4",
+     "q": "اختار: Les délais ___ respectés.",
+     "options": [
+      "sont",
+      "ont",
+      "est",
+      "a"
+     ],
+     "a": 0,
+     "ex": "مجهول جمع ← sont.",
+     "ltr": true
+    },
+    {
+     "id": "b2-02-q5",
+     "q": "«ورقة رابحة» = ",
+     "options": [
+      "un atout",
+      "une annonce",
+      "un projet",
+      "un délai"
+     ],
+     "a": 0,
+     "ex": "atout = ورقة رابحة.",
+     "ltr": true
+    },
+    {
+     "id": "b2-02-q6",
+     "q": "«هكون سعيد أعرض عليك دوافعي» = ",
+     "options": [
+      "Je serais ravi de vous exposer mes motivations.",
+      "Je suis ravi vous exposer motivations.",
+      "Je serai ravi d'exposer vous motivations.",
+      "Je serais ravi que exposer mes motivations."
+     ],
+     "a": 0,
+     "ex": "serais ravi de + infinitif.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل من خطاب دافع: سبب الكتابة، مهارتك بمثال، توافقك مع الوظيفة، وطلب مقابلة.",
+    "hint": "Votre annonce… · J'ai développé… · Ce poste correspond… · Je serais ravi…",
+    "sample": "Madame, Monsieur, Votre annonce pour le poste d'analyste a retenu mon attention. J'ai développé des compétences en gestion de projet pendant trois ans. Ce poste correspond à mon projet professionnel. Je serais ravi de vous exposer mes motivations lors d'un entretien.",
+    "sampleAr": "سيدتي، سيدي، إعلانكم لوظيفة المحلل جذب انتباهي. طوّرت مهارات إدارة مشروعات على مدى تلات سنين. الوظيفة متوافقة مع مشروعي المهني. هكون سعيد أعرض دوافعي في مقابلة."
+   }
+  },
+  {
+   "id": "b2-03",
+   "n": 3,
+   "titleAr": "العقد والشروط",
+   "titleFr": "Lire un contrat",
+   "goal": "تقرأ عقد وتفهم الشروط والمدة والإلغاء.",
+   "situation": {
+    "ar": [
+     "العقود فيها صيغ ثابتة: «le présent contrat est conclu pour une durée de…» (العقد ده لمدة…)، «sauf accord contraire» (إلا لو فيه اتفاق عكسي).",
+     "والقراءة الذكية بتركز على: المدة، الإلغاء (résiliation)، الغرامة، والتجديد (renouvellement)."
+    ],
+    "fr": [
+     {
+      "fr": "Le présent contrat est conclu pour une durée d'un an.",
+      "ar": "العقد ده لمدة سنة."
+     },
+     {
+      "fr": "Il est renouvelable par tacite reconduction.",
+      "ar": "بيتجدد تلقائياً."
+     },
+     {
+      "fr": "Chaque partie peut résilier avec un préavis de deux mois.",
+      "ar": "أي طرف يقدر يلغي بإخطار شهرين."
+     },
+     {
+      "fr": "Sauf accord contraire, les frais sont à la charge du client.",
+      "ar": "إلا لو فيه اتفاق عكسي، المصاريف على العميل."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un contrat",
+     "ar": "عقد",
+     "ex": "signer un contrat"
+    },
+    {
+     "fr": "une durée",
+     "ar": "مدة",
+     "ex": "une durée de deux ans"
+    },
+    {
+     "fr": "une résiliation",
+     "ar": "إلغاء العقد",
+     "ex": "une résiliation anticipée"
+    },
+    {
+     "fr": "un préavis",
+     "ar": "إخطار مسبق",
+     "ex": "un préavis de deux mois"
+    },
+    {
+     "fr": "le renouvellement",
+     "ar": "تجديد",
+     "ex": "le renouvellement automatique"
+    },
+    {
+     "fr": "une clause",
+     "ar": "بند",
+     "ex": "une clause importante"
+    },
+    {
+     "fr": "à la charge de",
+     "ar": "على حساب",
+     "ex": "à la charge du client"
+    },
+    {
+     "fr": "sauf",
+     "ar": "إلا",
+     "ex": "sauf accord contraire"
+    }
+   ],
+   "grammar": {
+    "titleAr": "صيغة المبني للمجهول والالتزام",
+    "titleFr": "Le passif et l'obligation administrative",
+    "bodyAr": "لغة العقود بتحب المبني للمجهول والالتزام: «est conclu» (اتعقد)، «doit être signé» (لازم يتوقّع)، «les parties s'engagent à» (الأطراف بتلتزم بـ).",
+    "bodyFr": "Style juridique : est conclu, doit être signé, les parties s'engagent à, sauf accord contraire.",
+    "table": [
+     [
+      "الصيغة",
+      "المعنى"
+     ],
+     [
+      "est conclu pour",
+      "اتعقد لمدة"
+     ],
+     [
+      "doit être signé",
+      "لازم يتوقّع"
+     ],
+     [
+      "s'engagent à",
+      "تلتزم بـ"
+     ],
+     [
+      "sauf accord contraire",
+      "إلا لو فيه اتفاق عكسي"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Le contrat doit être signé avant le 1er janvier.",
+      "ar": "العقد لازم يتوقّع قبل ١ يناير."
+     },
+     {
+      "fr": "Les parties s'engagent à respecter les délais.",
+      "ar": "الأطراف بتلتزم باحترام المواعيد."
+     },
+     {
+      "fr": "Il est renouvelable par tacite reconduction.",
+      "ar": "بيتجدد تلقائياً."
+     },
+     {
+      "fr": "Les frais sont à la charge du client.",
+      "ar": "المصاريف على العميل."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-03-q1",
+     "q": "«العقد ده لمدة سنة» = ",
+     "options": [
+      "Le présent contrat est conclu pour une durée d'un an.",
+      "Le présent contrat est un an.",
+      "Le contrat présent dure une année de.",
+      "Le présent contrat conclut un an."
+     ],
+     "a": 0,
+     "ex": "est conclu pour une durée de…",
+     "ltr": true
+    },
+    {
+     "id": "b2-03-q2",
+     "q": "«بيتجدد تلقائياً» = ",
+     "options": [
+      "Il est renouvelable par tacite reconduction.",
+      "Il renouvelle automatique.",
+      "Il est renouvelé de soi.",
+      "Il se renouvelle tacite."
+     ],
+     "a": 0,
+     "ex": "tacite reconduction = تجديد تلقائي.",
+     "ltr": true
+    },
+    {
+     "id": "b2-03-q3",
+     "q": "«إخطار شهرين» = ",
+     "options": [
+      "un préavis de deux mois",
+      "un avis de deux mois",
+      "un délai de préavis deux",
+      "une clause de deux mois"
+     ],
+     "a": 0,
+     "ex": "préavis = إخطار مسبق.",
+     "ltr": true
+    },
+    {
+     "id": "b2-03-q4",
+     "q": "«إلا لو فيه اتفاق عكسي» = ",
+     "options": [
+      "sauf accord contraire",
+      "sauf de accord contraire",
+      "excepté le accord",
+      "sans accord contraire"
+     ],
+     "a": 0,
+     "ex": "sauf accord contraire.",
+     "ltr": true
+    },
+    {
+     "id": "b2-03-q5",
+     "q": "«المصاريف على العميل» = ",
+     "options": [
+      "Les frais sont à la charge du client.",
+      "Les frais sont au client de charge.",
+      "Les frais chargent le client.",
+      "Les frais sont sur la charge client."
+     ],
+     "a": 0,
+     "ex": "à la charge de = على حساب.",
+     "ltr": true
+    },
+    {
+     "id": "b2-03-q6",
+     "q": "بند في العقد اسمه: ",
+     "options": [
+      "une clause",
+      "une durée",
+      "un préavis",
+      "une partie"
+     ],
+     "a": 0,
+     "ex": "clause = بند.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل تلخّص عقد إيجار: المدة، التجديد، الإلغاء، ومن يدفع المصاريف.",
+    "hint": "Le contrat est conclu pour… · Il est renouvelable… · préavis… · à la charge de…",
+    "sample": "Le contrat est conclu pour une durée d'un an. Il est renouvelable par tacite reconduction. Chaque partie peut résilier avec un préavis de deux mois. Sauf accord contraire, les réparations sont à la charge du propriétaire.",
+    "sampleAr": "العقد لمدة سنة. بيتجدد تلقائياً. أي طرف يقدر يلغي بإخطار شهرين. إلا لو فيه اتفاق عكسي، الإصلاحات على صاحب المكان."
+   }
+  },
+  {
+   "id": "b2-04",
+   "n": 4,
+   "titleAr": "التأمين الصحي",
+   "titleFr": "L'assurance maladie",
+   "goal": "تفهم إجراءات التأمين وتشرح حالتك للطبيب والإدارة.",
+   "situation": {
+    "ar": [
+     "في فرنسا التأمين الصحي (l'Assurance maladie) بيرجع جزء من المصاريف، والتأمين التكميلي (mutuelle) بيكمل الباقي.",
+     "ولازم تعرف تفرق بين «ordonnance» (روشتة) و«feuille de soins» (ورقة العلاج)."
+    ],
+    "fr": [
+     {
+      "fr": "Je suis couvert par l'Assurance maladie.",
+      "ar": "أنا مغطى بالتأمين الصحي."
+     },
+     {
+      "fr": "Est-ce que cette analyse est remboursée ?",
+      "ar": "التحليل ده بيترجع؟"
+     },
+     {
+      "fr": "J'ai une mutuelle qui complète le remboursement.",
+      "ar": "عندي تأمين تكميلي بيكمل التعويض."
+     },
+     {
+      "fr": "Il faut envoyer la feuille de soins à la caisse.",
+      "ar": "لازم تبعت ورقة العلاج للتأمين."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'assurance maladie",
+     "ar": "التأمين الصحي",
+     "ex": "couvert par l'assurance maladie"
+    },
+    {
+     "fr": "une mutuelle",
+     "ar": "تأمين تكميلي",
+     "ex": "une mutuelle d'entreprise"
+    },
+    {
+     "fr": "un remboursement",
+     "ar": "استرداد / تعويض",
+     "ex": "un remboursement à 70 %"
+    },
+    {
+     "fr": "une feuille de soins",
+     "ar": "ورقة العلاج",
+     "ex": "envoyer la feuille de soins"
+    },
+    {
+     "fr": "une caisse",
+     "ar": "صندوق التأمين",
+     "ex": "la caisse d'assurance maladie"
+    },
+    {
+     "fr": "couvert",
+     "ar": "مغطى",
+     "ex": "Je suis couvert."
+    },
+    {
+     "fr": "une analyse",
+     "ar": "تحليل",
+     "ex": "une analyse de sang"
+    },
+    {
+     "fr": "une ordonnance",
+     "ar": "روشتة",
+     "ex": "avec ordonnance"
+    }
+   ],
+   "grammar": {
+    "titleAr": "المضارع المنفي وحروف الجر",
+    "titleFr": "La négation et les prépositions",
+    "bodyAr": "النفي في الرسمي: ne … pas / jamais / rien / aucun. وحروف الجر المهمة: couvert par (مغطى بـ)، remboursé à 70 % (بيترجع ٧٠٪)، avec/sans ordonnance.",
+    "bodyFr": "Négation : ne … pas / jamais / rien / aucun. Prépositions : couvert par, remboursé à, avec / sans ordonnance.",
+    "table": [
+     [
+      "الصيغة",
+      "المعنى"
+     ],
+     [
+      "couvert par la mutuelle",
+      "مغطى بالتأمين التكميلي"
+     ],
+     [
+      "remboursé à 70 %",
+      "بيترجع ٧٠٪"
+     ],
+     [
+      "sans ordonnance",
+      "من غير روشتة"
+     ],
+     [
+      "aucun frais",
+      "مفيش مصاريف"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Cette analyse est remboursée à 70 %.",
+      "ar": "التحليل ده بيترجع ٧٠٪."
+     },
+     {
+      "fr": "Je ne suis pas couvert pour les soins dentaires.",
+      "ar": "أنا مش مغطى لعلاج الأسنان."
+     },
+     {
+      "fr": "Il n'y a aucun frais supplémentaire.",
+      "ar": "مفيش أي مصاريف إضافية."
+     },
+     {
+      "fr": "Il faut une ordonnance.",
+      "ar": "لازم روشتة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-04-q1",
+     "q": "«أنا مغطى بالتأمين الصحي» = ",
+     "options": [
+      "Je suis couvert par l'Assurance maladie.",
+      "Je couvre l'Assurance maladie.",
+      "Je suis couvert de l'Assurance.",
+      "Je me couvre l'Assurance maladie."
+     ],
+     "a": 0,
+     "ex": "couvert par.",
+     "ltr": true
+    },
+    {
+     "id": "b2-04-q2",
+     "q": "«بيترجع ٧٠٪» = ",
+     "options": [
+      "remboursé à 70 %",
+      "remboursé de 70 %",
+      "remboursé en 70 %",
+      "remboursé par 70 %"
+     ],
+     "a": 0,
+     "ex": "remboursé à + النسبة.",
+     "ltr": true
+    },
+    {
+     "id": "b2-04-q3",
+     "q": "ورقة العلاج اسمها: ",
+     "options": [
+      "une feuille de soins",
+      "une ordonnance",
+      "une mutuelle",
+      "une caisse"
+     ],
+     "a": 0,
+     "ex": "feuille de soins.",
+     "ltr": true
+    },
+    {
+     "id": "b2-04-q4",
+     "q": "اختار: Je ne suis ___ couvert pour les dents.",
+     "options": [
+      "pas",
+      "non",
+      "rien",
+      "jamais pas"
+     ],
+     "a": 0,
+     "ex": "ne … pas.",
+     "ltr": true
+    },
+    {
+     "id": "b2-04-q5",
+     "q": "«مفيش أي مصاريف إضافية» = ",
+     "options": [
+      "Il n'y a aucun frais supplémentaire.",
+      "Il n'y a pas de frais aucun.",
+      "Il y a aucun frais pas.",
+      "Il n'est aucun frais."
+     ],
+     "a": 0,
+     "ex": "aucun frais.",
+     "ltr": true
+    },
+    {
+     "id": "b2-04-q6",
+     "q": "التأمين التكميلي اسمه: ",
+     "options": [
+      "une mutuelle",
+      "une caisse",
+      "une analyse",
+      "une ordonnance"
+     ],
+     "a": 0,
+     "ex": "mutuelle.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل لصندوق التأمين: إنك مغطى، تسأل عن استرداد تحليل، تقول إن عندك تأمين تكميلي، وتسأل عن الوثائق.",
+    "hint": "Je suis couvert… · Est-ce que… remboursé ? · J'ai une mutuelle… · Quels documents… ?",
+    "sample": "Bonjour, je suis couvert par l'Assurance maladie depuis janvier. Est-ce que cette analyse de sang est remboursée ? J'ai une mutuelle qui complète le remboursement. Quels documents est-ce que je dois envoyer à la caisse ?",
+    "sampleAr": "صباح الخير، أنا مغطى بالتأمين الصحي من يناير. التحليل ده بيترجع؟ عندي تأمين تكميلي بيكمل التعويض. إيه الوثائق اللي لازم أبعتها للتأمين؟"
+   }
+  },
+  {
+   "id": "b2-05",
+   "n": 5,
+   "titleAr": "النقاش والبيئة",
+   "titleFr": "Débat sur l'écologie",
+   "goal": "تشارك في نقاش وتطرح حلول وتدحض حجة باحترام.",
+   "situation": {
+    "ar": [
+     "في النقاش المتقدم بتحتاج تبني حجتك: «certes… mais» (معاك حق… بس)، «il ne s'agit pas de… mais de» (الموضوع مش… لكن…).",
+     "وهذا المستوى بيتوقع منك تدحض حجة الخصم مش تتجاهلها."
+    ],
+    "fr": [
+     {
+      "fr": "Certes, cela coûte cher, mais c'est un investissement.",
+      "ar": "معاك حق إنه غالي، بس ده استثمار."
+     },
+     {
+      "fr": "Il ne s'agit pas d'interdire, mais de proposer.",
+      "ar": "الموضوع مش منع، لكن اقتراح."
+     },
+     {
+      "fr": "On ne peut pas nier que la situation est urgente.",
+      "ar": "مش ممكن ننكر إن الوضع عاجل."
+     },
+     {
+      "fr": "Cela dit, tout le monde n'a pas les mêmes moyens.",
+      "ar": "بس مع ذلك، مش كل الناس عندهم نفس الإمكانيات."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "certes",
+     "ar": "معاك حق / صحيح",
+     "ex": "Certes, c'est vrai."
+    },
+    {
+     "fr": "d'ailleurs",
+     "ar": "وکمان",
+     "ex": "D'ailleurs, il faut agir."
+    },
+    {
+     "fr": "nier",
+     "ar": "ينكر",
+     "ex": "On ne peut pas nier."
+    },
+    {
+     "fr": "cela dit",
+     "ar": "بس مع ذلك",
+     "ex": "Cela dit, c'est cher."
+    },
+    {
+     "fr": "un moyen",
+     "ar": "وسيلة / إمكانية",
+     "ex": "les moyens financiers"
+    },
+    {
+     "fr": "proposer",
+     "ar": "يقترح",
+     "ex": "proposer une solution"
+    },
+    {
+     "fr": "interdire",
+     "ar": "يمنع",
+     "ex": "interdire les voitures"
+    },
+    {
+     "fr": "urgent",
+     "ar": "عاجل",
+     "ex": "une situation urgente"
+    }
+   ],
+   "grammar": {
+    "titleAr": "بناء الحجة",
+    "titleFr": "Structurer une argumentation",
+    "bodyAr": "الترتيب: مقدمة (المشكلة)، حجة أولى (d'abord)، حجة تانية (ensuite)، اعتراض (certes… mais)، خلاصة (donc/en conclusion).",
+    "bodyFr": "D'abord… ensuite… certes… mais… cela dit… donc / en conclusion.",
+    "table": [
+     [
+      "الوظيفة",
+      "الصيغة"
+     ],
+     [
+      "بداية",
+      "d'abord / tout d'abord"
+     ],
+     [
+      "إضافة",
+      "ensuite / de plus"
+     ],
+     [
+      "اعتراض",
+      "certes… mais / cela dit"
+     ],
+     [
+      "خلاصة",
+      "donc / en conclusion"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "D'abord, il faut réduire les déchets.",
+      "ar": "أولاً، لازم نقلل المخلفات."
+     },
+     {
+      "fr": "Certes, cela coûte cher, mais c'est utile.",
+      "ar": "صحيح غالي، بس مفيد."
+     },
+     {
+      "fr": "Cela dit, tout le monde n'a pas les mêmes moyens.",
+      "ar": "بس مش كل الناس عندها نفس الإمكانيات."
+     },
+     {
+      "fr": "En conclusion, il faut agir maintenant.",
+      "ar": "في الختام، لازم نتحرك دلوقتي."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-05-q1",
+     "q": "«صحيح… بس» = ",
+     "options": [
+      "certes… mais",
+      "bien que… et",
+      "sans doute… donc",
+      "oui… aussi"
+     ],
+     "a": 0,
+     "ex": "certes… mais = اعتراض مهذب.",
+     "ltr": true
+    },
+    {
+     "id": "b2-05-q2",
+     "q": "«مش ممكن ننكر» = ",
+     "options": [
+      "On ne peut pas nier",
+      "On ne peut nier pas",
+      "On peut pas nier de",
+      "On ne peut pas de nier"
+     ],
+     "a": 0,
+     "ex": "nier = ينكر.",
+     "ltr": true
+    },
+    {
+     "id": "b2-05-q3",
+     "q": "«بس مع ذلك» = ",
+     "options": [
+      "cela dit",
+      "cela parle",
+      "ce dit",
+      "cela soit"
+     ],
+     "a": 0,
+     "ex": "cela dit = بس مع ذلك.",
+     "ltr": true
+    },
+    {
+     "id": "b2-05-q4",
+     "q": "«الموضوع مش منع، لكن اقتراح» = ",
+     "options": [
+      "Il ne s'agit pas d'interdire, mais de proposer.",
+      "Il ne s'agit pas interdire, mais proposer.",
+      "Il ne s'agit d'interdire pas, mais proposer.",
+      "Il s'agit pas de interdire mais de proposer."
+     ],
+     "a": 0,
+     "ex": "il s'agit de + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "b2-05-q5",
+     "q": "«الإمكانيات المالية» = ",
+     "options": [
+      "les moyens financiers",
+      "les façon financières",
+      "les manières financières",
+      "les forces financières"
+     ],
+     "a": 0,
+     "ex": "moyens = إمكانيات.",
+     "ltr": true
+    },
+    {
+     "id": "b2-05-q6",
+     "q": "الترتيب الصح للحجة: ",
+     "options": [
+      "d'abord, ensuite, en conclusion",
+      "ensuite, d'abord, enfin",
+      "en conclusion, d'abord, ensuite",
+      "d'abord, en conclusion, ensuite"
+     ],
+     "a": 0,
+     "ex": "الترتيب المنطقي.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٥ جمل نقاش: المشكلة، حجتك، اعتراض، ردك عليه، وخلاصة.",
+    "hint": "D'abord… · De plus… · Certes… mais… · Cela dit… · En conclusion…",
+    "sample": "D'abord, les villes sont de plus en plus polluées. De plus, les transports en commun sont insuffisants. Certes, construire un métro coûte cher, mais c'est un investissement utile. Cela dit, tout le monde n'a pas les mêmes moyens. En conclusion, il faut commencer par les lignes les plus fréquentées.",
+    "sampleAr": "أولاً، المدن بتتلوث أكتر. وكمان المواصلات العامة مش كفاية. صحيح إن بناء مترو غالي، بس ده استثمار مفيد. بس مع ذلك مش كل الناس عندها نفس الإمكانيات. في الختام، لازم نبدأ بالخطوط الأكتر استخداماً."
+   }
+  },
+  {
+   "id": "b2-06",
+   "n": 6,
+   "titleAr": "التكنولوجيا والمستقبل",
+   "titleFr": "Technologie et avenir",
+   "goal": "تتكلم عن التكنولوجيا وأثرها وتوقع المستقبل.",
+   "situation": {
+    "ar": [
+     "موضوعات B2 المتكررة: الذكاء الاصطناعي، الشغل عن بعد، الخصوصية. وبتستخدم: «à l'avenir» (في المستقبل)، «risquer de» (ممكن/مخاطرة إن).",
+     "والتوقع بيستخدم futur simple و conditionnel."
+    ],
+    "fr": [
+     {
+      "fr": "L'intelligence artificielle va transformer nos métiers.",
+      "ar": "الذكاء الاصطناعي هيغيّر مهننا."
+     },
+     {
+      "fr": "À l'avenir, on travaillera peut-être moins.",
+      "ar": "في المستقبل يمكن نشتغل أقل."
+     },
+     {
+      "fr": "Cela risque de créer de nouvelles inégalités.",
+      "ar": "ده ممكن يخلق فوارق جديدة."
+     },
+     {
+      "fr": "Il faudrait encadrer ces technologies.",
+      "ar": "لازم ننظّم التقنيات دي."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'intelligence artificielle",
+     "ar": "الذكاء الاصطناعي",
+     "ex": "l'intelligence artificielle générative"
+    },
+    {
+     "fr": "un métier",
+     "ar": "مهنة",
+     "ex": "un métier d'avenir"
+    },
+    {
+     "fr": "à l'avenir",
+     "ar": "في المستقبل",
+     "ex": "À l'avenir, tout changera."
+    },
+    {
+     "fr": "risquer de",
+     "ar": "ممكن / يخاطر بـ",
+     "ex": "Cela risque d'échouer."
+    },
+    {
+     "fr": "encadrer",
+     "ar": "ينظّم / يقيّد",
+     "ex": "encadrer une pratique"
+    },
+    {
+     "fr": "remplacer",
+     "ar": "يستبدل",
+     "ex": "remplacer un emploi"
+    },
+    {
+     "fr": "une donnée",
+     "ar": "بيان / داتا",
+     "ex": "protéger les données"
+    },
+    {
+     "fr": "un avantage",
+     "ar": "ميزة",
+     "ex": "un avantage réel"
+    }
+   ],
+   "grammar": {
+    "titleAr": "التوقع والاحتمال",
+    "titleFr": "Futur, conditionnel et hypothèse",
+    "bodyAr": "futur simple للتوقع المؤكد نسبياً (on travaillera moins)، conditionnel للاحتمال المؤدب (il faudrait)، و«risquer de» للتحذير (cela risque de créer).",
+    "bodyFr": "Futur simple = prévision. Conditionnel = hypothèse / conseil. Risquer de = risque.",
+    "table": [
+     [
+      "الصيغة",
+      "الاستخدام"
+     ],
+     [
+      "on travaillera",
+      "توقع"
+     ],
+     [
+      "il faudrait",
+      "نصيحة مهذبة"
+     ],
+     [
+      "cela risque de",
+      "تحذير"
+     ],
+     [
+      "si + imparfait, conditionnel",
+      "فرضية"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "À l'avenir, on travaillera autrement.",
+      "ar": "في المستقبل هنشتغل بطريقة تانية."
+     },
+     {
+      "fr": "Il faudrait former les salariés.",
+      "ar": "لازم ندرّب الموظفين."
+     },
+     {
+      "fr": "Cela risque de créer des inégalités.",
+      "ar": "ده ممكن يخلق فوارق."
+     },
+     {
+      "fr": "Si on ne faisait rien, la situation empirerait.",
+      "ar": "لو ماعملناش حاجة، الوضع هيسوأ."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-06-q1",
+     "q": "«في المستقبل» = ",
+     "options": [
+      "à l'avenir",
+      "dans le futur proche",
+      "au futur",
+      "pour l'avenir de"
+     ],
+     "a": 0,
+     "ex": "à l'avenir.",
+     "ltr": true
+    },
+    {
+     "id": "b2-06-q2",
+     "q": "«ده ممكن يخلق فوارق» = ",
+     "options": [
+      "Cela risque de créer des inégalités.",
+      "Cela risque créer des inégalités.",
+      "Cela risque de crée des inégalités.",
+      "Cela risque des inégalités créer."
+     ],
+     "a": 0,
+     "ex": "risquer de + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "b2-06-q3",
+     "q": "نصيحة مهذبة: ",
+     "options": [
+      "Il faut encadrer.",
+      "Il faudrait encadrer.",
+      "Encadrez !",
+      "Il faut que encadrer."
+     ],
+     "a": 1,
+     "ex": "conditionnel = أنعم.",
+     "ltr": true
+    },
+    {
+     "id": "b2-06-q4",
+     "q": "اختار: Si on ne faisait rien, la situation ___ .",
+     "options": [
+      "empire",
+      "empirerait",
+      "empirera",
+      "a empiré"
+     ],
+     "a": 1,
+     "ex": "si + imparfait ← conditionnel.",
+     "ltr": true
+    },
+    {
+     "id": "b2-06-q5",
+     "q": "«يستبدل وظيفة» = ",
+     "options": [
+      "remplacer un emploi",
+      "remplacer à un emploi",
+      "remplacer d'un emploi",
+      "remplacer un emploi de"
+     ],
+     "a": 0,
+     "ex": "remplacer + مفعول مباشر.",
+     "ltr": true
+    },
+    {
+     "id": "b2-06-q6",
+     "q": "«حماية البيانات» = ",
+     "options": [
+      "protéger les données",
+      "protéger les dons",
+      "protéger les données de",
+      "garder les donnés"
+     ],
+     "a": 0,
+     "ex": "données = بيانات.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل عن أثر التكنولوجيا: تغيير، توقع، خطر، ونصيحة.",
+    "hint": "L'IA va transformer… · À l'avenir… · Cela risque de… · Il faudrait…",
+    "sample": "L'intelligence artificielle va transformer beaucoup de métiers. À l'avenir, on travaillera peut-être moins mais autrement. Cela risque de créer de nouvelles inégalités entre les salariés. Il faudrait donc former tout le monde dès maintenant.",
+    "sampleAr": "الذكاء الاصطناعي هيغيّر مهن كتير. في المستقبل يمكن نشتغل أقل بس بطريقة تانية. ده ممكن يخلق فوارق جديدة بين الموظفين. فلازم ندرّب الكل من دلوقتي."
+   }
+  },
+  {
+   "id": "b2-07",
+   "n": 7,
+   "titleAr": "قراءة نص",
+   "titleFr": "Lire un texte",
+   "goal": "تفهم نص وتلخصه وتستخرج الفكرة الأساسية.",
+   "situation": {
+    "ar": [
+     "في B2 بتتقاس على الفهم: الفكرة الأساسية، الحجج، ونبرة الكاتب (ساخر؟ جاد؟ متشائم؟).",
+     "وعشان تلخص: «l'auteur soutient que» (الكاتب بيقول إن)، «en d'autres termes» (بمعنى آخر)."
+    ],
+    "fr": [
+     {
+      "fr": "L'auteur soutient que la lecture résiste au numérique.",
+      "ar": "الكاتب بيقول إن القراية بتقاوم الرقمي."
+     },
+     {
+      "fr": "En d'autres termes, le livre papier n'est pas mort.",
+      "ar": "بمعنى آخر، الكتاب الورقي ماماتش."
+     },
+     {
+      "fr": "Le texte met en évidence un paradoxe.",
+      "ar": "النص بيبرز مفارقة."
+     },
+     {
+      "fr": "Le ton est plutôt optimiste.",
+      "ar": "النبرة متفائلة شوية."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un auteur",
+     "ar": "مؤلف",
+     "ex": "l'auteur du texte"
+    },
+    {
+     "fr": "soutenir",
+     "ar": "يقول / يدعم",
+     "ex": "L'auteur soutient que…"
+    },
+    {
+     "fr": "en d'autres termes",
+     "ar": "بمعنى آخر",
+     "ex": "En d'autres termes, c'est faux."
+    },
+    {
+     "fr": "mettre en évidence",
+     "ar": "يبرز",
+     "ex": "mettre en évidence un problème"
+    },
+    {
+     "fr": "un paradoxe",
+     "ar": "مفارقة",
+     "ex": "un paradoxe intéressant"
+    },
+    {
+     "fr": "le ton",
+     "ar": "النبرة",
+     "ex": "un ton ironique"
+    },
+    {
+     "fr": "un résumé",
+     "ar": "ملخص",
+     "ex": "faire un résumé"
+    },
+    {
+     "fr": "la thèse",
+     "ar": "الفكرة الأساسية",
+     "ex": "la thèse de l'auteur"
+    }
+   ],
+   "grammar": {
+    "titleAr": "التلخيص وإعادة الصياغة",
+    "titleFr": "Résumer et reformuler",
+    "bodyAr": "عشان تلخص: «l'auteur affirme / soutient / critique que…». وعشان تعيد الصياغة: «en d'autres termes»، «autrement dit»، «c'est-à-dire».",
+    "bodyFr": "Reformuler : en d'autres termes, autrement dit, c'est-à-dire. Résumer : l'auteur soutient que, le texte montre que.",
+    "table": [
+     [
+      "الوظيفة",
+      "الصيغة"
+     ],
+     [
+      "نقل رأي",
+      "l'auteur soutient que"
+     ],
+     [
+      "إعادة صياغة",
+      "en d'autres termes"
+     ],
+     [
+      "توضيح",
+      "c'est-à-dire"
+     ],
+     [
+      "إبراز",
+      "le texte met en évidence"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "L'auteur soutient que le papier résiste.",
+      "ar": "الكاتب بيقول إن الورق بيقاوم."
+     },
+     {
+      "fr": "Autrement dit, rien n'est perdu.",
+      "ar": "بمعنى آخر، مفيش حاجة ضاعت."
+     },
+     {
+      "fr": "Le texte montre que les jeunes lisent autrement.",
+      "ar": "النص بيوضح إن الشباب بيقروا بطريقة تانية."
+     },
+     {
+      "fr": "C'est-à-dire qu'il faut adapter l'offre.",
+      "ar": "يعني لازم نطوّر العرض."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-07-q1",
+     "q": "«بمعنى آخر» = ",
+     "options": [
+      "en d'autres termes",
+      "en autres mots",
+      "dans autres termes",
+      "par autres mots"
+     ],
+     "a": 0,
+     "ex": "en d'autres termes.",
+     "ltr": true
+    },
+    {
+     "id": "b2-07-q2",
+     "q": "«الكاتب بيقول إن» = ",
+     "options": [
+      "L'auteur soutient que",
+      "L'auteur soutient de",
+      "L'auteur dit de",
+      "L'auteur affirme de"
+     ],
+     "a": 0,
+     "ex": "soutenir que + جملة.",
+     "ltr": true
+    },
+    {
+     "id": "b2-07-q3",
+     "q": "«الفكرة الأساسية» = ",
+     "options": [
+      "la thèse",
+      "le ton",
+      "le résumé",
+      "l'auteur"
+     ],
+     "a": 0,
+     "ex": "thèse = الفكرة الأساسية.",
+     "ltr": true
+    },
+    {
+     "id": "b2-07-q4",
+     "q": "«مفارقة» = ",
+     "options": [
+      "un paradoxe",
+      "un résumé",
+      "un ton",
+      "un auteur"
+     ],
+     "a": 0,
+     "ex": "paradoxe.",
+     "ltr": true
+    },
+    {
+     "id": "b2-07-q5",
+     "q": "«النص بيبرز مشكلة» = ",
+     "options": [
+      "Le texte met en évidence un problème.",
+      "Le texte met un problème en évidence de.",
+      "Le texte met évidence un problème.",
+      "Le texte met en problème évidence."
+     ],
+     "a": 0,
+     "ex": "mettre en évidence.",
+     "ltr": true
+    },
+    {
+     "id": "b2-07-q6",
+     "q": "«نبرة ساخرة» = ",
+     "options": [
+      "un ton ironique",
+      "un ton ironie",
+      "une ton ironique",
+      "un ton de ironie"
+     ],
+     "a": 0,
+     "ex": "ton ironique.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "لخّص في ٤ جمل نصاً قرأته: الفكرة، حجة، نبرة الكاتب، ورأيك.",
+    "hint": "L'auteur soutient que… · Il met en évidence… · Le ton est… · À mon avis…",
+    "sample": "L'auteur soutient que les jeunes lisent moins qu'avant. Il met en évidence le rôle des écrans dans ce changement. Le ton du texte est plutôt pessimiste. À mon avis, la lecture n'a pas disparu, elle a changé de forme.",
+    "sampleAr": "الكاتب بيقول إن الشباب بيقروا أقل من قبل. بيبرز دور الشاشات في التغيير ده. نبرة النص متشائمة شوية. في رأيي القراية ماختفتش، غيرت شكلها."
+   }
+  },
+  {
+   "id": "b2-08",
+   "n": 8,
+   "titleAr": "مشكلة في المطار",
+   "titleFr": "Un problème à l'aéroport",
+   "goal": "تتعامل مع إلغاء رحلة وتطالب بحقوقك.",
+   "situation": {
+    "ar": [
+     "لو الرحلة اتلغت، في قوانين أوروبية بتديك حقوق: إعادة حجز أو استرداد، وأحياناً تعويض.",
+     "الصيغة: «J'exige» قوية، و«je souhaiterais» أهدأ. وفي الموقف ده الأفضل تبدأ هادي وبعدين تصعّد."
+    ],
+    "fr": [
+     {
+      "fr": "Mon vol a été annulé sans préavis.",
+      "ar": "رحلتي اتلغت من غير إخطار."
+     },
+     {
+      "fr": "Je souhaiterais être réacheminé sur le prochain vol.",
+      "ar": "أرغب في إعادة توجيهي على أول رحلة."
+     },
+     {
+      "fr": "Ai-je droit à une indemnisation ?",
+      "ar": "عندي حق في تعويض؟"
+     },
+     {
+      "fr": "Dans le cas contraire, je déposerai une réclamation.",
+      "ar": "لو مفيش، هقدّم شكوى رسمية."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "annuler",
+     "ar": "يلغي",
+     "ex": "Le vol a été annulé."
+    },
+    {
+     "fr": "un réacheminement",
+     "ar": "إعادة توجيه",
+     "ex": "un réacheminement gratuit"
+    },
+    {
+     "fr": "une indemnisation",
+     "ar": "تعويض",
+     "ex": "une indemnisation de 250 euros"
+    },
+    {
+     "fr": "un droit",
+     "ar": "حق",
+     "ex": "vos droits"
+    },
+    {
+     "fr": "déposer une réclamation",
+     "ar": "يقدّم شكوى",
+     "ex": "déposer une réclamation"
+    },
+    {
+     "fr": "un préavis",
+     "ar": "إخطار مسبق",
+     "ex": "sans préavis"
+    },
+    {
+     "fr": "un vol de correspondance",
+     "ar": "رحلة ترانزيت",
+     "ex": "rater un vol de correspondance"
+    },
+    {
+     "fr": "un justificatif",
+     "ar": "إثبات / مستند",
+     "ex": "un justificatif d'achat"
+    }
+   ],
+   "grammar": {
+    "titleAr": "حقوقك: التعبير عن المطالبة",
+    "titleFr": "Exiger, avoir droit à",
+    "bodyAr": "«avoir droit à» (من حقي)، «exiger» (أطالب)، «demander» (أطلب). و«je souhaiterais» أنعم من «je veux».",
+    "bodyFr": "Avoir droit à + nom · Exiger + nom · Demander à + infinitif.",
+    "table": [
+     [
+      "الصيغة",
+      "القوة"
+     ],
+     [
+      "Je souhaiterais…",
+      "مهذب"
+     ],
+     [
+      "Je demande…",
+      "مباشر"
+     ],
+     [
+      "J'exige…",
+      "قوي"
+     ],
+     [
+      "J'ai droit à…",
+      "حق قانوني"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'ai droit à une indemnisation.",
+      "ar": "من حقي تعويض."
+     },
+     {
+      "fr": "Je souhaiterais être réacheminé.",
+      "ar": "أرغب في إعادة توجيهي."
+     },
+     {
+      "fr": "J'exige une explication écrite.",
+      "ar": "أطالب بشرح مكتوب."
+     },
+     {
+      "fr": "Mon vol a été annulé sans préavis.",
+      "ar": "رحلتي اتلغت من غير إخطار."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-08-q1",
+     "q": "«رحلتي اتلغت» = ",
+     "options": [
+      "Mon vol a été annulé.",
+      "Mon vol a annulé.",
+      "Mon vol est annuler.",
+      "Mon vol était annulé de."
+     ],
+     "a": 0,
+     "ex": "مبني للمجهول: a été annulé.",
+     "ltr": true
+    },
+    {
+     "id": "b2-08-q2",
+     "q": "«من حقي تعويض» = ",
+     "options": [
+      "J'ai droit à une indemnisation.",
+      "J'ai le droit une indemnisation.",
+      "Je suis droit à indemnisation.",
+      "J'ai droit de indemnisation."
+     ],
+     "a": 0,
+     "ex": "avoir droit à.",
+     "ltr": true
+    },
+    {
+     "id": "b2-08-q3",
+     "q": "أنعم صيغة: ",
+     "options": [
+      "J'exige un autre vol.",
+      "Je souhaiterais un autre vol.",
+      "Donnez-moi un autre vol.",
+      "Il faut un autre vol."
+     ],
+     "a": 1,
+     "ex": "je souhaiterais = مهذب.",
+     "ltr": true
+    },
+    {
+     "id": "b2-08-q4",
+     "q": "«إعادة توجيه مجانية» = ",
+     "options": [
+      "un réacheminement gratuit",
+      "un acheminement re-",
+      "un gratuit réacheminement",
+      "un réacheminement de gratuit"
+     ],
+     "a": 0,
+     "ex": "réacheminement gratuit.",
+     "ltr": true
+    },
+    {
+     "id": "b2-08-q5",
+     "q": "«هقدّم شكوى» = ",
+     "options": [
+      "je déposerai une réclamation",
+      "je dépose une réclamation pas",
+      "je vais déposé une réclamation",
+      "je déposer une réclamation"
+     ],
+     "a": 0,
+     "ex": "futur: déposerai.",
+     "ltr": true
+    },
+    {
+     "id": "b2-08-q6",
+     "q": "«من غير إخطار» = ",
+     "options": [
+      "sans préavis",
+      "sans avis de",
+      "sans le préavis",
+      "sans un préavis"
+     ],
+     "a": 0,
+     "ex": "sans préavis.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل في مكتب شركة الطيران: المشكلة، المطلوب، سؤالك عن التعويض، والخطوة الجاية.",
+    "hint": "Mon vol a été annulé… · Je souhaiterais… · Ai-je droit à… ? · Sinon, je…",
+    "sample": "Bonjour, mon vol a été annulé sans préavis hier soir. Je souhaiterais être réacheminé sur le prochain vol disponible. Ai-je droit à une indemnisation ? Dans le cas contraire, je déposerai une réclamation écrite.",
+    "sampleAr": "صباح الخير، رحلتي اتلغت من غير إخطار امبارح بالليل. أرغب في إعادة توجيهي على أول رحلة متاحة. عندي حق في تعويض؟ لو مفيش، هقدّم شكوى مكتوبة."
+   }
+  },
+  {
+   "id": "b2-09",
+   "n": 9,
+   "titleAr": "إدارة مشروع",
+   "titleFr": "Gérer un projet",
+   "goal": "تناقش خطة مشروع وتوزع مهام وتتابع التقدم.",
+   "situation": {
+    "ar": [
+     "في الشغل، B2 معناه إنك بتشارك في الاجتماعات وتتكلم عن المواعيد والمخاطر: «le livrable» (المخرج)، «une échéance» (موعد نهائي)، «un risque».",
+     "والتنسيق: «on se cale sur» (نتفق على)، «je m'occupe de» (أنا هتولى)."
+    ],
+    "fr": [
+     {
+      "fr": "On se cale sur une livraison vendredi.",
+      "ar": "نتفق على تسليم يوم الجمعة."
+     },
+     {
+      "fr": "Je m'occupe de la partie technique.",
+      "ar": "أنا هتولى الجزء التقني."
+     },
+     {
+      "fr": "Il y a un risque de retard.",
+      "ar": "فيه خطر تأخير."
+     },
+     {
+      "fr": "Il faudrait valider le budget avant lundi.",
+      "ar": "لازم نعتمد الميزانية قبل الاتنين."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un livrable",
+     "ar": "مخرج / تسليم",
+     "ex": "un livrable attendu"
+    },
+    {
+     "fr": "une échéance",
+     "ar": "موعد نهائي",
+     "ex": "une échéance serrée"
+    },
+    {
+     "fr": "un risque",
+     "ar": "خطر",
+     "ex": "un risque de retard"
+    },
+    {
+     "fr": "valider",
+     "ar": "يعتمد",
+     "ex": "valider un budget"
+    },
+    {
+     "fr": "une réunion de suivi",
+     "ar": "اجتماع متابعة",
+     "ex": "une réunion de suivi hebdomadaire"
+    },
+    {
+     "fr": "s'occuper de",
+     "ar": "يتولى",
+     "ex": "Je m'occupe du planning."
+    },
+    {
+     "fr": "une priorité",
+     "ar": "أولوية",
+     "ex": "la priorité du mois"
+    },
+    {
+     "fr": "décaler",
+     "ar": "يأجل / يحرّك",
+     "ex": "décaler une réunion"
+    }
+   ],
+   "grammar": {
+    "titleAr": "التخطيط والالتزام الشخصي",
+    "titleFr": "Exprimer une tâche et un engagement",
+    "bodyAr": "«je m'occupe de» + اسم، «je vais + infinitif» للالتزام القريب، «il faudrait» للنصيحة، و«on se cale sur» للاتفاق.",
+    "bodyFr": "Je m'occupe de… · Je vais… · Il faudrait… · On se cale sur…",
+    "table": [
+     [
+      "الصيغة",
+      "المعنى"
+     ],
+     [
+      "je m'occupe de",
+      "أنا هتولى"
+     ],
+     [
+      "on se cale sur",
+      "نتفق على"
+     ],
+     [
+      "il faudrait",
+      "لازم (بأدب)"
+     ],
+     [
+      "il y a un risque de",
+      "فيه خطر"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je m'occupe de la partie technique.",
+      "ar": "أنا هتولى الجزء التقني."
+     },
+     {
+      "fr": "On se cale sur vendredi ?",
+      "ar": "نتفق على الجمعة؟"
+     },
+     {
+      "fr": "Il faudrait valider le budget.",
+      "ar": "لازم نعتمد الميزانية."
+     },
+     {
+      "fr": "Il y a un risque de retard.",
+      "ar": "فيه خطر تأخير."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-09-q1",
+     "q": "«أنا هتولى الجزء التقني» = ",
+     "options": [
+      "Je m'occupe de la partie technique.",
+      "Je occupe la partie technique.",
+      "Je m'occupe la partie technique.",
+      "Je suis occupe de la partie."
+     ],
+     "a": 0,
+     "ex": "s'occuper de.",
+     "ltr": true
+    },
+    {
+     "id": "b2-09-q2",
+     "q": "«فيه خطر تأخير» = ",
+     "options": [
+      "Il y a un risque de retard.",
+      "Il y a un risque du retard.",
+      "Il est un risque de retard.",
+      "Il y a risque de retarder."
+     ],
+     "a": 0,
+     "ex": "risque de + اسم.",
+     "ltr": true
+    },
+    {
+     "id": "b2-09-q3",
+     "q": "الموعد النهائي: ",
+     "options": [
+      "une échéance",
+      "un livrable",
+      "une priorité",
+      "un risque"
+     ],
+     "a": 0,
+     "ex": "échéance.",
+     "ltr": true
+    },
+    {
+     "id": "b2-09-q4",
+     "q": "«لازم نعتمد الميزانية» = ",
+     "options": [
+      "Il faudrait valider le budget.",
+      "Il faudrait valide le budget.",
+      "Il faut valider de budget.",
+      "Il faudrait que valider le budget."
+     ],
+     "a": 0,
+     "ex": "il faudrait + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "b2-09-q5",
+     "q": "«نتفق على الجمعة» = ",
+     "options": [
+      "On se cale sur vendredi.",
+      "On cale vendredi sur.",
+      "On se cale vendredi.",
+      "On se cale de vendredi."
+     ],
+     "a": 0,
+     "ex": "se caler sur.",
+     "ltr": true
+    },
+    {
+     "id": "b2-09-q6",
+     "q": "«تأجيل اجتماع» = ",
+     "options": [
+      "décaler une réunion",
+      "décaler à une réunion",
+      "recaler une réunion de",
+      "décaler d'une réunion"
+     ],
+     "a": 0,
+     "ex": "décaler + مفعول.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل في اجتماع مشروع: موعد التسليم، مهمتك، خطر، وما يجب اعتماده.",
+    "hint": "On se cale sur… · Je m'occupe de… · Il y a un risque… · Il faudrait…",
+    "sample": "On se cale sur une livraison vendredi prochain. Je m'occupe de la partie technique et du planning. Il y a un risque de retard à cause des tests. Il faudrait valider le budget avant lundi.",
+    "sampleAr": "نتفق على تسليم الجمعة الجاي. أنا هتولى الجزء التقني والخطة الزمنية. فيه خطر تأخير بسبب الاختبارات. لازم نعتمد الميزانية قبل الاتنين."
+   }
+  },
+  {
+   "id": "b2-10",
+   "n": 10,
+   "titleAr": "رسالة إدارية",
+   "titleFr": "Une lettre administrative",
+   "goal": "تكتب رسالة رسمية لجهة إدارية وتفهم الردود الرسمية.",
+   "situation": {
+    "ar": [
+     "الرسائل الإدارية في فرنسا ليها شكل: اسمك وعنوانك، بيانات الجهة، الموضوع، الجسم، والتوقيع.",
+     "وصيغها: «Je soussigné…» (أنا الموقّع أدناه)، «Je vous prie de bien vouloir…»، «Vous trouverez ci-joint…»."
+    ],
+    "fr": [
+     {
+      "fr": "Je soussigné Youssef Samy, né le 10 avril 1998,",
+      "ar": "أنا الموقّع أدناه يوسف سامي، المولود في ١٠ أبريل ١٩٩٨،"
+     },
+     {
+      "fr": "ai l'honneur de solliciter un titre de séjour.",
+      "ar": "لي الشرف أطلب إقامة."
+     },
+     {
+      "fr": "Vous trouverez ci-joint les pièces demandées.",
+      "ar": "هتلاقي مرفق المستندات المطلوبة."
+     },
+     {
+      "fr": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+      "ar": "أرجو قبول فائق الاحترام."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "je soussigné",
+     "ar": "أنا الموقّع أدناه",
+     "ex": "Je soussigné, Youssef Samy"
+    },
+    {
+     "fr": "solliciter",
+     "ar": "يطلب",
+     "ex": "solliciter un rendez-vous"
+    },
+    {
+     "fr": "un titre de séjour",
+     "ar": "إقامة",
+     "ex": "demander un titre de séjour"
+    },
+    {
+     "fr": "une pièce",
+     "ar": "مستند",
+     "ex": "les pièces demandées"
+    },
+    {
+     "fr": "ci-joint",
+     "ar": "مرفق",
+     "ex": "ci-joint les pièces"
+    },
+    {
+     "fr": "un accusé de réception",
+     "ar": "إيصال استلام",
+     "ex": "un accusé de réception"
+    },
+    {
+     "fr": "une démarche",
+     "ar": "إجراء",
+     "ex": "une démarche administrative"
+    },
+    {
+     "fr": "un guichet",
+     "ar": "شباك",
+     "ex": "au guichet 12"
+    }
+   ],
+   "grammar": {
+    "titleAr": "لغة المراسلات الإدارية",
+    "titleFr": "Le style administratif",
+    "bodyAr": "صيغ ثابتة: «je soussigné» (الموقّع أدناه)، «j'ai l'honneur de» (لي الشرف)، «je vous prie de bien vouloir» (أرجو منك)، «je vous prie d'agréer mes salutations distinguées» (ختام رسمي).",
+    "bodyFr": "Formules figées : Je soussigné… · J'ai l'honneur de… · Je vous prie de bien vouloir… · Je vous prie d'agréer mes salutations distinguées.",
+    "table": [
+     [
+      "الصيغة",
+      "الوظيفة"
+     ],
+     [
+      "Je soussigné…",
+      "تعريف الموقّع"
+     ],
+     [
+      "J'ai l'honneur de…",
+      "بداية الطلب"
+     ],
+     [
+      "Vous trouverez ci-joint…",
+      "الإشارة للمرفقات"
+     ],
+     [
+      "Je vous prie d'agréer…",
+      "الختام الرسمي"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je soussigné Youssef Samy, ai l'honneur de vous écrire.",
+      "ar": "أنا الموقّع أدناه يوسف سامي، لي الشرف أراسلكم."
+     },
+     {
+      "fr": "Vous trouverez ci-joint les pièces demandées.",
+      "ar": "هتلاقي مرفق المستندات المطلوبة."
+     },
+     {
+      "fr": "Je vous prie de bien vouloir m'indiquer la démarche.",
+      "ar": "أرجو منكم توضيح الإجراء."
+     },
+     {
+      "fr": "Je vous prie d'agréer mes salutations distinguées.",
+      "ar": "أرجو قبول فائق الاحترام."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b2-10-q1",
+     "q": "بداية رسالة إدارية: ",
+     "options": [
+      "Je soussigné Youssef Samy,",
+      "Moi Youssef Samy,",
+      "Je suis Youssef Samy de",
+      "Youssef Samy je suis,"
+     ],
+     "a": 0,
+     "ex": "je soussigné.",
+     "ltr": true
+    },
+    {
+     "id": "b2-10-q2",
+     "q": "«هتلاقي مرفق المستندات» = ",
+     "options": [
+      "Vous trouverez ci-joint les pièces.",
+      "Vous trouvez ci-joint les pièces.",
+      "Vous trouverez joint ci les pièces.",
+      "Vous trouverez les pièces ci-jointes de."
+     ],
+     "a": 0,
+     "ex": "vous trouverez ci-joint.",
+     "ltr": true
+    },
+    {
+     "id": "b2-10-q3",
+     "q": "الختام الرسمي: ",
+     "options": [
+      "Je vous prie d'agréer mes salutations distinguées.",
+      "Cordialement à vous.",
+      "Bonne journée.",
+      "À bientôt."
+     ],
+     "a": 0,
+     "ex": "الختام الإداري الثابت.",
+     "ltr": true
+    },
+    {
+     "id": "b2-10-q4",
+     "q": "«إيصال استلام» = ",
+     "options": [
+      "un accusé de réception",
+      "un reçu de réception de",
+      "un accusé réception",
+      "une réception accusée"
+     ],
+     "a": 0,
+     "ex": "accusé de réception.",
+     "ltr": true
+    },
+    {
+     "id": "b2-10-q5",
+     "q": "«أطلب موعد» = ",
+     "options": [
+      "je sollicite un rendez-vous",
+      "je sollicite à un rendez-vous",
+      "je sollicite de rendez-vous",
+      "je demande un sollicite"
+     ],
+     "a": 0,
+     "ex": "solliciter + مفعول.",
+     "ltr": true
+    },
+    {
+     "id": "b2-10-q6",
+     "q": "«الإجراءات الإدارية» = ",
+     "options": [
+      "les démarches administratives",
+      "les démarches administratifs",
+      "les démarche administratives",
+      "les administrés démarches"
+     ],
+     "a": 0,
+     "ex": "démarches administratives.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل من رسالة إدارية: تعريف نفسك، الطلب، المرفقات، والختام.",
+    "hint": "Je soussigné… · J'ai l'honneur de… · Vous trouverez ci-joint… · Je vous prie d'agréer…",
+    "sample": "Je soussigné Youssef Samy, né le 10 avril 1998, ai l'honneur de solliciter un rendez-vous pour le renouvellement de mon titre de séjour. Vous trouverez ci-joint les pièces demandées. Je vous prie de bien vouloir m'indiquer la démarche à suivre. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+    "sampleAr": "أنا الموقّع أدناه يوسف سامي، المولود في ١٠ أبريل ١٩٩٨، لي الشرف أطلب موعد لتجديد إقامتي. هتلاقي مرفق المستندات المطلوبة. أرجو توضيح الإجراء المطلوب. أرجو قبول فائق الاحترام."
+   }
+  }
+ ]
+}
