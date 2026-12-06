@@ -1,4 +1,4 @@
-const CACHE = 'frenforge-v1';
+const CACHE = 'frenforge-v2';
 const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'content/levels.json', 'audio/index.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
