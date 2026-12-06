@@ -1,14 +1,10 @@
 {
  "_note": "manifest: app merges these per-level files",
  "levels": {
-  "a1": "audio/index/a1.json",
-  "a2": "audio/index/a2.json",
-  "b1": [
-   "audio/index/b1-v5.json",
-   "audio/index/b1-v4.json"
-  ],
-  "b2": "audio/index/b2.json",
-  "starter": "audio/index/starter.json",
-  "test": "audio/index/test.json"
+  "a1": "audio/index/a1-repo1.json",
+  "a2": "audio/index/a2-repo1.json",
+  "b1": "audio/index/b1-repo1.json",
+  "starter": "audio/index/starter-repo1.json",
+  "test": "audio/index/test-repo1.json"
  }
 }
