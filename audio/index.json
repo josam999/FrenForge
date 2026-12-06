@@ -3,6 +3,7 @@
  "levels": {
   "a1": "audio/index/a1.json",
   "a2": "audio/index/a2.json",
+  "b1": "audio/index/b1-v2.json",
   "starter": "audio/index/starter.json",
   "test": "audio/index/test.json"
  }
