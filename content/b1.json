@@ -1,0 +1,2071 @@
+{
+ "level": "b1",
+ "units": [
+  {
+   "id": "b1-01",
+   "n": 1,
+   "titleAr": "مقابلة عمل",
+   "titleFr": "Un entretien d'embauche",
+   "goal": "تقدم نفسك في مقابلة شغل وتحكي خبرتك وتجاوب على الأسئلة الصعبة.",
+   "situation": {
+    "ar": [
+     "المقابلة في فرنسا بتبدأ بتحية رسمية وبعدها «Parlez-moi de vous» — اتكلم عن نفسك: خبرتك، اللي بتعرفه، وليه انت مناسب.",
+     "أسئلة متكررة: vos qualités / vos défauts، pourquoi notre entreprise، ومتى تقدر تبدأ."
+    ],
+    "fr": [
+     {
+      "fr": "Bonjour, merci de me recevoir.",
+      "ar": "صباح الخير، شكراً على استقبالك ليا."
+     },
+     {
+      "fr": "J'ai travaillé trois ans comme analyste de données.",
+      "ar": "اشتغلت تلات سنين محلل بيانات."
+     },
+     {
+      "fr": "Je suis rigoureux et j'apprends vite.",
+      "ar": "أنا منظم وبتعلم بسرعة."
+     },
+     {
+      "fr": "Je pourrais commencer dès le mois prochain.",
+      "ar": "أقدر أبدأ من الشهر الجاي."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un entretien",
+     "ar": "مقابلة",
+     "ex": "un entretien d'embauche"
+    },
+    {
+     "fr": "une expérience",
+     "ar": "خبرة",
+     "ex": "trois ans d'expérience"
+    },
+    {
+     "fr": "une compétence",
+     "ar": "مهارة",
+     "ex": "des compétences techniques"
+    },
+    {
+     "fr": "un poste",
+     "ar": "وظيفة / منصب",
+     "ex": "un poste de chef d'équipe"
+    },
+    {
+     "fr": "une entreprise",
+     "ar": "شركة",
+     "ex": "une grande entreprise"
+    },
+    {
+     "fr": "rigoureux",
+     "ar": "منظم ودقيق",
+     "ex": "Je suis rigoureux."
+    },
+    {
+     "fr": "une qualité",
+     "ar": "ميزة",
+     "ex": "mes qualités"
+    },
+    {
+     "fr": "un défaut",
+     "ar": "عيب",
+     "ex": "mon plus grand défaut"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الماضي المركب مقابل l'imparfait",
+    "titleFr": "Passé composé ou imparfait ?",
+    "bodyAr": "الحدث اللي حصل مرة وخلص ← passé composé (j'ai travaillé). الوصف والخلفية والعادة في الماضي ← imparfait (je travaillais). في المقابلة بتحكي خبرتك بـ passé composé، وبتحكي طبيعة الشغل بـ imparfait.",
+    "bodyFr": "Action terminée → passé composé. Description, habitude, décor → imparfait.",
+    "table": [
+     [
+      "الاستخدام",
+      "مثال"
+     ],
+     [
+      "حدث خلص",
+      "J'ai travaillé trois ans à Paris."
+     ],
+     [
+      "عادة في الماضي",
+      "Je travaillais tous les jours avec l'équipe."
+     ],
+     [
+      "وصف",
+      "Le bureau était petit."
+     ],
+     [
+      "حدث قطع وصف",
+      "Je travaillais quand il m'a appelé."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'ai travaillé trois ans comme analyste.",
+      "ar": "اشتغلت تلات سنين محلل."
+     },
+     {
+      "fr": "Je travaillais souvent le samedi.",
+      "ar": "كنت بشتغل كتير السبت."
+     },
+     {
+      "fr": "J'ai appris Python en six mois.",
+      "ar": "اتعلمت بايثون في ٦ شهور."
+     },
+     {
+      "fr": "Quand j'étais étudiant, j'habitais au Caire.",
+      "ar": "لما كنت طالب، كنت ساكن في القاهرة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-01-q1",
+     "q": "«اشتغلت تلات سنين محلل بيانات» = ",
+     "options": [
+      "Je travaillais trois ans comme analyste.",
+      "J'ai travaillé trois ans comme analyste.",
+      "Je travaille trois ans comme analyste.",
+      "J'avais travaillé trois ans comme analyste."
+     ],
+     "a": 1,
+     "ex": "خبرة خلصت ← passé composé.",
+     "ltr": true
+    },
+    {
+     "id": "b1-01-q2",
+     "q": "«كنت بشتغل كل سبت» (عادة) = ",
+     "options": [
+      "J'ai travaillé tous les samedis.",
+      "Je travaillais tous les samedis.",
+      "Je travaille tous les samedis.",
+      "Je vais travailler tous les samedis."
+     ],
+     "a": 1,
+     "ex": "العادة في الماضي ← imparfait.",
+     "ltr": true
+    },
+    {
+     "id": "b1-01-q3",
+     "q": "«ليه الشركة دي؟» = ",
+     "options": [
+      "Pourquoi cette entreprise ?",
+      "Qui est cette entreprise ?",
+      "Où est cette entreprise ?",
+      "Combien cette entreprise ?"
+     ],
+     "a": 0,
+     "ex": "pourquoi = ليه.",
+     "ltr": true
+    },
+    {
+     "id": "b1-01-q4",
+     "q": "«أقدر أبدأ الشهر الجاي» = ",
+     "options": [
+      "Je pourrais commencer dès le mois prochain.",
+      "Je peux commencer le mois dernier.",
+      "Je veux commencer le mois passé.",
+      "Je dois commencer hier."
+     ],
+     "a": 0,
+     "ex": "dès = من بداية، mois prochain = الشهر الجاي.",
+     "ltr": true
+    },
+    {
+     "id": "b1-01-q5",
+     "q": "أفضل إجابة عن «vos qualités»: ",
+     "options": [
+      "Je suis rigoureux et j'apprends vite.",
+      "Je ne sais pas.",
+      "Je suis toujours en retard.",
+      "Je n'aime pas travailler."
+     ],
+     "a": 0,
+     "ex": "الإجابة اللي بتحكي مزاياك بصدق.",
+     "ltr": true
+    },
+    {
+     "id": "b1-01-q6",
+     "q": "اختار: Je ___ quand le téléphone a sonné.",
+     "options": [
+      "ai travaillé",
+      "travaillais",
+      "travaille",
+      "vais travailler"
+     ],
+     "a": 1,
+     "ex": "وصف مستمر قطعه حدث ← imparfait.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل تعريف بنفسك لمقابلة: خبرتك، مهارتك، ميزة واحدة، ومتى تقدر تبدأ.",
+    "hint": "J'ai travaillé… · Je maîtrise… · Je suis… · Je pourrais commencer…",
+    "sample": "J'ai travaillé trois ans comme analyste de données dans une entreprise de logistique. Je maîtrise Excel et Python, et je suis rigoureux. J'apprends vite et je travaille bien en équipe. Je pourrais commencer dès le mois prochain.",
+    "sampleAr": "اشتغلت تلات سنين محلل بيانات في شركة لوجستيك. بجيد إكسل وبايثون، وأنا منظم. بتعلم بسرعة وبشتغل كويس في فريق. أقدر أبدأ الشهر الجاي."
+   }
+  },
+  {
+   "id": "b1-02",
+   "n": 2,
+   "titleAr": "إيميل شغل",
+   "titleFr": "Un e-mail professionnel",
+   "goal": "تكتب إيميل رسمي قصير: طلب، متابعة، أو اعتذار.",
+   "situation": {
+    "ar": [
+     "الإيميل الرسمي في الفرنساوي ليه هيكل ثابت: تحية (Madame, Monsieur)، سبب الرسالة، الطلب، صيغة ختام (Cordialement).",
+     "وفي الرسمي بنستخدم vous دايماً، و«je me permets de vous écrire» بداية مؤدبة جداً."
+    ],
+    "fr": [
+     {
+      "fr": "Madame, Monsieur,",
+      "ar": "سيدتي، سيدي،"
+     },
+     {
+      "fr": "Je me permets de vous écrire au sujet de ma candidature.",
+      "ar": "بسمح لنفسي أراسلك بخصوص ترشيحي."
+     },
+     {
+      "fr": "Je vous prie de bien vouloir me confirmer la date.",
+      "ar": "أرجو منك تأكيد الميعاد."
+     },
+     {
+      "fr": "Cordialement, Youssef Samy",
+      "ar": "مع خالص التحية، يوسف سامي"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un objet",
+     "ar": "موضوع الرسالة",
+     "ex": "Objet : candidature"
+    },
+    {
+     "fr": "une candidature",
+     "ar": "ترشح",
+     "ex": "ma candidature au poste"
+    },
+    {
+     "fr": "ci-joint",
+     "ar": "مرفق",
+     "ex": "Ci-joint mon CV."
+    },
+    {
+     "fr": "une pièce jointe",
+     "ar": "مرفق",
+     "ex": "deux pièces jointes"
+    },
+    {
+     "fr": "relancer",
+     "ar": "يتابع",
+     "ex": "relancer un client"
+    },
+    {
+     "fr": "un délai",
+     "ar": "مدة / موعد",
+     "ex": "dans les meilleurs délais"
+    },
+    {
+     "fr": "cordialement",
+     "ar": "مع التحية",
+     "ex": "Cordialement,"
+    },
+    {
+     "fr": "une demande",
+     "ar": "طلب",
+     "ex": "une demande de rendez-vous"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الأسلوب الرسمي وصيغة الطلب",
+    "titleFr": "Le style formel",
+    "bodyAr": "في الرسمي بنبعد عن الكلام المباشر: بدل «je veux» بنقول «je souhaiterais» أو «je me permets de». وبدل الأمر بنقول «je vous prie de bien vouloir…».",
+    "bodyFr": "Formules utiles : Je me permets de… · Je vous prie de bien vouloir… · Je vous remercie par avance.",
+    "table": [
+     [
+      "عامي",
+      "رسمي"
+     ],
+     [
+      "Je veux un rendez-vous.",
+      "Je souhaiterais obtenir un rendez-vous."
+     ],
+     [
+      "Répondez vite.",
+      "Je vous prie de me répondre dans les meilleurs délais."
+     ],
+     [
+      "Merci.",
+      "Je vous remercie par avance."
+     ],
+     [
+      "Salut",
+      "Madame, Monsieur"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je me permets de vous écrire.",
+      "ar": "بسمح لنفسي أراسلك."
+     },
+     {
+      "fr": "Ci-joint mon CV.",
+      "ar": "مرفق سيرتي الذاتية."
+     },
+     {
+      "fr": "Je vous prie de bien vouloir me confirmer la date.",
+      "ar": "أرجو تأكيد الميعاد."
+     },
+     {
+      "fr": "Dans l'attente de votre réponse, je vous remercie.",
+      "ar": "في انتظار ردك، شكراً لك."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-02-q1",
+     "q": "التحية الصح في إيميل رسمي: ",
+     "options": [
+      "Salut !",
+      "Madame, Monsieur,",
+      "Coucou,",
+      "Hello"
+     ],
+     "a": 1,
+     "ex": "الرسمي بيبدأ بـ Madame, Monsieur.",
+     "ltr": true
+    },
+    {
+     "id": "b1-02-q2",
+     "q": "«مرفق سيرتي الذاتية» = ",
+     "options": [
+      "Ci-joint mon CV.",
+      "Je joins pas mon CV.",
+      "Mon CV est joint hier.",
+      "Voilà le CV de moi."
+     ],
+     "a": 0,
+     "ex": "ci-joint = مرفق.",
+     "ltr": true
+    },
+    {
+     "id": "b1-02-q3",
+     "q": "أكثر صيغة رسمية: ",
+     "options": [
+      "Je veux un rendez-vous.",
+      "Je souhaiterais obtenir un rendez-vous.",
+      "Donne-moi un rendez-vous.",
+      "Rendez-vous vite."
+     ],
+     "a": 1,
+     "ex": "je souhaiterais = أرغب (رسمي).",
+     "ltr": true
+    },
+    {
+     "id": "b1-02-q4",
+     "q": "الختام المناسب: ",
+     "options": [
+      "Bisous",
+      "À plus",
+      "Cordialement",
+      "Salut !"
+     ],
+     "a": 2,
+     "ex": "cordialement هي الختام الرسمي المعتاد.",
+     "ltr": true
+    },
+    {
+     "id": "b1-02-q5",
+     "q": "موضوع الرسالة اسمه: ",
+     "options": [
+      "un objet",
+      "une pièce jointe",
+      "un délai",
+      "une demande"
+     ],
+     "a": 0,
+     "ex": "Objet = موضوع الرسالة.",
+     "ltr": true
+    },
+    {
+     "id": "b1-02-q6",
+     "q": "«في أقرب وقت» = ",
+     "options": [
+      "dans les meilleurs délais",
+      "dans le meilleur temps",
+      "à la meilleure heure",
+      "pour le meilleur jour"
+     ],
+     "a": 0,
+     "ex": "dans les meilleurs délais = في أقرب وقت.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب إيميل رسمي قصير: تحية، سبب الرسالة، طلب واحد، ختام.",
+    "hint": "Madame, Monsieur, · Je me permets de… · Je vous prie de… · Cordialement",
+    "sample": "Madame, Monsieur, Je me permets de vous écrire au sujet de ma candidature au poste d'analyste. Ci-joint mon CV. Je vous prie de bien vouloir me confirmer la date de l'entretien. Dans l'attente de votre réponse, je vous remercie par avance. Cordialement, Youssef Samy",
+    "sampleAr": "سيدتي، سيدي، بسمح لنفسي أراسلك بخصوص ترشحي لوظيفة المحلل. مرفق سيرتي الذاتية. أرجو تأكيد ميعاد المقابلة. في انتظار ردك، شكراً مقدماً. مع التحية، يوسف سامي"
+   }
+  },
+  {
+   "id": "b1-03",
+   "n": 3,
+   "titleAr": "التعبير عن الرأي",
+   "titleFr": "Donner son avis",
+   "goal": "تقول رأيك وتدعمه بحجة وتختلف مع حد بأدب.",
+   "situation": {
+    "ar": [
+     "للتعبير عن الرأي: «à mon avis» (في رأيي)، «je pense que» (أنا شايف إن)، «je trouve que» (بلاقي إن).",
+     "ولما تختلف: «je ne suis pas tout à fait d'accord» أأدب بكتير من «tu as tort»."
+    ],
+    "fr": [
+     {
+      "fr": "À mon avis, le télétravail est une bonne idée.",
+      "ar": "في رأيي، الشغل من البيت فكرة كويسة."
+     },
+     {
+      "fr": "Je pense que c'est plus efficace.",
+      "ar": "أنا شايف إنه أكتر فاعلية."
+     },
+     {
+      "fr": "Je ne suis pas tout à fait d'accord.",
+      "ar": "مش متفق تماماً."
+     },
+     {
+      "fr": "D'une part… d'autre part…",
+      "ar": "من ناحية… ومن ناحية تانية…"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "à mon avis",
+     "ar": "في رأيي",
+     "ex": "À mon avis, il a raison."
+    },
+    {
+     "fr": "d'accord",
+     "ar": "موافق",
+     "ex": "Je suis d'accord."
+    },
+    {
+     "fr": "un argument",
+     "ar": "حجة",
+     "ex": "un bon argument"
+    },
+    {
+     "fr": "un avantage",
+     "ar": "ميزة",
+     "ex": "les avantages du poste"
+    },
+    {
+     "fr": "un inconvénient",
+     "ar": "عيب",
+     "ex": "les inconvénients"
+    },
+    {
+     "fr": "pourtant",
+     "ar": "بس مع ذلك",
+     "ex": "Il est jeune, pourtant il est compétent."
+    },
+    {
+     "fr": "donc",
+     "ar": "فـ / إذن",
+     "ex": "donc je préfère partir"
+    },
+    {
+     "fr": "en effet",
+     "ar": "في الواقع",
+     "ex": "En effet, c'est vrai."
+    }
+   ],
+   "grammar": {
+    "titleAr": "روابط الكلام",
+    "titleFr": "Les connecteurs logiques",
+    "bodyAr": "الروابط هي اللي بتخلي كلامك منطقي: donc للنتيجة، parce que للسبب، pourtant للتناقض، d'une part… d'autre part للتقسيم، en effet للتأكيد.",
+    "bodyFr": "Cause : parce que, car. Conséquence : donc, c'est pourquoi. Opposition : mais, pourtant, en revanche. Addition : de plus, d'une part… d'autre part.",
+    "table": [
+     [
+      "الوظيفة",
+      "الرابط"
+     ],
+     [
+      "سبب",
+      "parce que / car"
+     ],
+     [
+      "نتيجة",
+      "donc / c'est pourquoi"
+     ],
+     [
+      "تناقض",
+      "mais / pourtant / en revanche"
+     ],
+     [
+      "إضافة",
+      "de plus / d'une part… d'autre part"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Il est jeune, pourtant il est compétent.",
+      "ar": "هو صغير، بس مع ذلك كفء."
+     },
+     {
+      "fr": "Je suis fatigué, donc je rentre.",
+      "ar": "أنا تعبان، فبرجع."
+     },
+     {
+      "fr": "C'est cher, mais c'est de bonne qualité.",
+      "ar": "غالي، بس جودته كويسة."
+     },
+     {
+      "fr": "D'une part c'est rapide, d'autre part c'est gratuit.",
+      "ar": "من ناحية سريع، ومن ناحية ببلاش."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-03-q1",
+     "q": "«في رأيي» = ",
+     "options": [
+      "à mon avis",
+      "à ma vue",
+      "dans mon tête",
+      "pour moi vue"
+     ],
+     "a": 0,
+     "ex": "à mon avis = في رأيي.",
+     "ltr": true
+    },
+    {
+     "id": "b1-03-q2",
+     "q": "اختار الرابط الصح: Il est jeune, ___ il est compétent.",
+     "options": [
+      "donc",
+      "pourtant",
+      "parce que",
+      "car"
+     ],
+     "a": 1,
+     "ex": "التناقض ← pourtant.",
+     "ltr": true
+    },
+    {
+     "id": "b1-03-q3",
+     "q": "اختار: Je suis fatigué, ___ je rentre.",
+     "options": [
+      "pourtant",
+      "donc",
+      "mais",
+      "en revanche"
+     ],
+     "a": 1,
+     "ex": "النتيجة ← donc.",
+     "ltr": true
+    },
+    {
+     "id": "b1-03-q4",
+     "q": "الاختلاف المهذب: ",
+     "options": [
+      "Tu as tort.",
+      "Je ne suis pas tout à fait d'accord.",
+      "C'est faux !",
+      "N'importe quoi !"
+     ],
+     "a": 1,
+     "ex": "الصيغة المهذبة للاختلاف.",
+     "ltr": true
+    },
+    {
+     "id": "b1-03-q5",
+     "q": "عكس un avantage: ",
+     "options": [
+      "un argument",
+      "un inconvénient",
+      "une idée",
+      "une raison"
+     ],
+     "a": 1,
+     "ex": "avantage ≠ inconvénient.",
+     "ltr": true
+    },
+    {
+     "id": "b1-03-q6",
+     "q": "«من ناحية… ومن ناحية تانية» = ",
+     "options": [
+      "d'une part… d'autre part",
+      "d'un côté… de l'autre côté seulement",
+      "premièrement… deuxièmement pas",
+      "ici… là"
+     ],
+     "a": 0,
+     "ex": "الصيغة الثابتة d'une part… d'autre part.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل عن رأيك في الشغل من البيت: رأيك، حجة، حجة عكسية، وخلاصة.",
+    "hint": "À mon avis… · parce que… · pourtant… · donc…",
+    "sample": "À mon avis, le télétravail est une bonne idée parce qu'on gagne du temps. D'une part, on évite les transports. D'autre part, on est parfois isolé. Pourtant, je pense que les avantages sont plus importants, donc je préfère le télétravail.",
+    "sampleAr": "في رأيي الشغل من البيت فكرة كويسة لأننا بنوفر وقت. من ناحية بنتجنب المواصلات. ومن ناحية تانية بنبقى معزولين ساعات. بس مع ذلك شايف إن المزايا أهم، فبفضله."
+   }
+  },
+  {
+   "id": "b1-04",
+   "n": 4,
+   "titleAr": "مشكلة مع صاحب الشقة",
+   "titleFr": "Un problème avec le propriétaire",
+   "goal": "تشتكي من عطل في الشقة وتطالب بالإصلاح بشكل رسمي.",
+   "situation": {
+    "ar": [
+     "لما حاجة تبوظ في الشقة، المسؤولية على صاحب المكان (le propriétaire) إلا لو انت السبب. لازم تبلّغه كتابةً عشان يبقى فيه أثر.",
+     "الصيغة: «Je vous informe que…» و«Je vous demande de faire réparer…»."
+    ],
+    "fr": [
+     {
+      "fr": "Je vous informe que le chauffage ne fonctionne plus.",
+      "ar": "ببلغك إن التدفئة بطلت تشتغل."
+     },
+     {
+      "fr": "Le problème dure depuis une semaine.",
+      "ar": "المشكلة مستمرة من أسبوع."
+     },
+     {
+      "fr": "Je vous demande de faire réparer la chaudière.",
+      "ar": "بطلب منك تصلّح السخان."
+     },
+     {
+      "fr": "Dans le cas contraire, je devrai contacter le syndic.",
+      "ar": "لو مفيش، هضطر أكلم إدارة العمارة."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le propriétaire",
+     "ar": "صاحب المكان",
+     "ex": "parler au propriétaire"
+    },
+    {
+     "fr": "un locataire",
+     "ar": "مستأجر",
+     "ex": "le locataire paie le loyer"
+    },
+    {
+     "fr": "une réparation",
+     "ar": "إصلاح",
+     "ex": "une réparation urgente"
+    },
+    {
+     "fr": "le chauffage",
+     "ar": "التدفئة",
+     "ex": "Le chauffage ne marche pas."
+    },
+    {
+     "fr": "un dégât des eaux",
+     "ar": "تسريب مية",
+     "ex": "un dégât des eaux au plafond"
+    },
+    {
+     "fr": "un syndic",
+     "ar": "إدارة العمارة",
+     "ex": "contacter le syndic"
+    },
+    {
+     "fr": "signaler",
+     "ar": "يبلّغ",
+     "ex": "signaler un problème"
+    },
+    {
+     "fr": "urgent",
+     "ar": "عاجل",
+     "ex": "C'est urgent."
+    }
+   ],
+   "grammar": {
+    "titleAr": "ضمائر الوصل qui, que, où",
+    "titleFr": "Les pronoms relatifs qui, que, où",
+    "bodyAr": "qui بتحل محل الفاعل، que بتحل محل المفعول، où للمكان أو الوقت. وque بتبقى qu' قبل حرف متحرك.",
+    "bodyFr": "qui = sujet · que = objet · où = lieu ou temps. «que» devient «qu'» devant une voyelle.",
+    "table": [
+     [
+      "الضمير",
+      "الوظيفة",
+      "مثال"
+     ],
+     [
+      "qui",
+      "فاعل",
+      "le voisin qui habite en bas"
+     ],
+     [
+      "que",
+      "مفعول",
+      "la réparation que j'ai demandée"
+     ],
+     [
+      "où",
+      "مكان/وقت",
+      "le jour où je suis arrivé"
+     ],
+     [
+      "dont",
+      "ملكية/بـ de",
+      "le problème dont je vous parle"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Le voisin qui habite en bas est sympa.",
+      "ar": "الجار اللي ساكن تحت لطيف."
+     },
+     {
+      "fr": "La réparation que j'ai demandée est urgente.",
+      "ar": "الإصلاح اللي طلبته عاجل."
+     },
+     {
+      "fr": "L'appartement où j'habite est petit.",
+      "ar": "الشقة اللي ساكن فيها صغيرة."
+     },
+     {
+      "fr": "Le problème dont je vous parle est sérieux.",
+      "ar": "المشكلة اللي بتكلمك عنها خطيرة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-04-q1",
+     "q": "اختار: Le voisin ___ habite en bas est sympa.",
+     "options": [
+      "que",
+      "qui",
+      "où",
+      "dont"
+     ],
+     "a": 1,
+     "ex": "qui = فاعل.",
+     "ltr": true
+    },
+    {
+     "id": "b1-04-q2",
+     "q": "اختار: La réparation ___ j'ai demandée est urgente.",
+     "options": [
+      "qui",
+      "que",
+      "où",
+      "dont"
+     ],
+     "a": 1,
+     "ex": "que = مفعول.",
+     "ltr": true
+    },
+    {
+     "id": "b1-04-q3",
+     "q": "اختار: L'appartement ___ j'habite est petit.",
+     "options": [
+      "que",
+      "qui",
+      "où",
+      "dont"
+     ],
+     "a": 2,
+     "ex": "où = مكان.",
+     "ltr": true
+    },
+    {
+     "id": "b1-04-q4",
+     "q": "«ببلغك إن التدفئة بطلت تشتغل» = ",
+     "options": [
+      "Je vous informe que le chauffage ne fonctionne plus.",
+      "Je vous dis le chauffage plus.",
+      "J'informe le chauffage ne marche.",
+      "Je vous parle le chauffage pas."
+     ],
+     "a": 0,
+     "ex": "je vous informe que + جملة.",
+     "ltr": true
+    },
+    {
+     "id": "b1-04-q5",
+     "q": "التسريب في السقف اسمه: ",
+     "options": [
+      "un dégât des eaux",
+      "une chaudière",
+      "un syndic",
+      "un loyer"
+     ],
+     "a": 0,
+     "ex": "dégât des eaux = تسريب مية.",
+     "ltr": true
+    },
+    {
+     "id": "b1-04-q6",
+     "q": "«بطلب منك تصلّح السخان» = ",
+     "options": [
+      "Je vous demande de faire réparer la chaudière.",
+      "Je demande vous réparer la chaudière.",
+      "Je vous demande réparer la chaudière.",
+      "Je répare la chaudière vous."
+     ],
+     "a": 0,
+     "ex": "demander à qqn de faire qqch.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل لصاحب الشقة: المشكلة، من إمتى، المطلوب، والتحذير المهذب.",
+    "hint": "Je vous informe que… · depuis… · Je vous demande de… · Dans le cas contraire…",
+    "sample": "Bonjour Monsieur, Je vous informe que le chauffage ne fonctionne plus depuis une semaine. Je vous demande de faire réparer la chaudière le plus vite possible. Dans le cas contraire, je devrai contacter le syndic. Cordialement.",
+    "sampleAr": "صباح الخير يا أستاذ، ببلغك إن التدفئة بطلت تشتغل من أسبوع. بطلب منك تصلّح السخان في أقرب وقت. لو مفيش، هضطر أكلم إدارة العمارة. مع التحية."
+   }
+  },
+  {
+   "id": "b1-05",
+   "n": 5,
+   "titleAr": "في الطوارئ",
+   "titleFr": "Aux urgences",
+   "goal": "تشرح حادثة للطبيب في الطوارئ وتروي إيه اللي حصل.",
+   "situation": {
+    "ar": [
+     "في الطوارئ بيتسألوك: «Qu'est-ce qui s'est passé ?» و«Vous avez mal où ?».",
+     "والماضي التام (plus-que-parfait) لحاجة حصلت قبل حاجة تانية في الماضي."
+    ],
+    "fr": [
+     {
+      "fr": "Je suis tombé dans l'escalier.",
+      "ar": "وقعت على السلم."
+     },
+     {
+      "fr": "J'ai mal au poignet depuis ce matin.",
+      "ar": "كتفي بوجعني من الصبح."
+     },
+     {
+      "fr": "J'avais déjà eu ce problème l'année dernière.",
+      "ar": "كنت جالي نفس الموضوع السنة اللي فاتت."
+     },
+     {
+      "fr": "Est-ce que vous pouvez me faire une radio ?",
+      "ar": "تقدر تعملي أشعة؟"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "les urgences",
+     "ar": "الطوارئ",
+     "ex": "aller aux urgences"
+    },
+    {
+     "fr": "une chute",
+     "ar": "وقعة",
+     "ex": "une chute dans l'escalier"
+    },
+    {
+     "fr": "une radio",
+     "ar": "أشعة",
+     "ex": "faire une radio"
+    },
+    {
+     "fr": "une fracture",
+     "ar": "كسر",
+     "ex": "une fracture du poignet"
+    },
+    {
+     "fr": "un pansement",
+     "ar": "رباط",
+     "ex": "mettre un pansement"
+    },
+    {
+     "fr": "les secours",
+     "ar": "الإسعاف",
+     "ex": "appeler les secours"
+    },
+    {
+     "fr": "se blesser",
+     "ar": "يتصاب",
+     "ex": "Je me suis blessé au genou."
+    },
+    {
+     "fr": "une ordonnance",
+     "ar": "روشتة",
+     "ex": "une ordonnance pour la pharmacie"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الماضي التام plus-que-parfait",
+    "titleFr": "Le plus-que-parfait",
+    "bodyAr": "لما تحكي حاجة حصلت قبل حاجة تانية في الماضي: avoir/être في l'imparfait + participe passé. j'avais mangé (كنت أكلت)، j'étais parti (كنت مشيت).",
+    "bodyFr": "avoir/être à l'imparfait + participe passé : j'avais fini, j'étais arrivé.",
+    "table": [
+     [
+      "الماضي المركب",
+      "الماضي التام"
+     ],
+     [
+      "j'ai mangé",
+      "j'avais mangé"
+     ],
+     [
+      "je suis parti",
+      "j'étais parti"
+     ],
+     [
+      "il a fini",
+      "il avait fini"
+     ],
+     [
+      "nous avons vu",
+      "nous avions vu"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'avais déjà eu ce problème.",
+      "ar": "كنت جالي نفس الموضوع قبل كده."
+     },
+     {
+      "fr": "Il était tombé avant l'arrivée des secours.",
+      "ar": "كان وقع قبل ما الإسعاف يوصل."
+     },
+     {
+      "fr": "Nous avions réservé, mais il n'y avait plus de place.",
+      "ar": "كنا حجزنا، بس مبقى فيه مكان."
+     },
+     {
+      "fr": "Elle était déjà partie quand j'ai appelé.",
+      "ar": "كانت مشيت خلاص لما رنيت."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-05-q1",
+     "q": "«كنت أكلت» = ",
+     "options": [
+      "j'ai mangé",
+      "j'avais mangé",
+      "je mangeais",
+      "je mangerai"
+     ],
+     "a": 1,
+     "ex": "plus-que-parfait: avais + participé.",
+     "ltr": true
+    },
+    {
+     "id": "b1-05-q2",
+     "q": "«حصل إيه؟» = ",
+     "options": [
+      "Qu'est-ce qui s'est passé ?",
+      "Qu'est-ce que c'est ?",
+      "Où est-ce ?",
+      "Qui est-ce ?"
+     ],
+     "a": 0,
+     "ex": "qu'est-ce qui s'est passé = حصل إيه.",
+     "ltr": true
+    },
+    {
+     "id": "b1-05-q3",
+     "q": "«وقعت على السلم» = ",
+     "options": [
+      "Je tombe dans l'escalier.",
+      "Je suis tombé dans l'escalier.",
+      "J'avais tombé l'escalier.",
+      "Je vais tomber l'escalier."
+     ],
+     "a": 1,
+     "ex": "حدث خلص ← passé composé مع être.",
+     "ltr": true
+    },
+    {
+     "id": "b1-05-q4",
+     "q": "اختار: Elle ___ déjà partie quand j'ai appelé.",
+     "options": [
+      "était",
+      "a été",
+      "est",
+      "avait été parti"
+     ],
+     "a": 0,
+     "ex": "plus-que-parfait مع être: était partie.",
+     "ltr": true
+    },
+    {
+     "id": "b1-05-q5",
+     "q": "الأشعة اسمها: ",
+     "options": [
+      "une radio",
+      "un pansement",
+      "une ordonnance",
+      "une chute"
+     ],
+     "a": 0,
+     "ex": "radio = أشعة.",
+     "ltr": true
+    },
+    {
+     "id": "b1-05-q6",
+     "q": "«بيوجعك فين؟» = ",
+     "options": [
+      "Vous avez mal où ?",
+      "Vous avez où mal fait ?",
+      "Où vous avez ?",
+      "Quel mal vous ?"
+     ],
+     "a": 0,
+     "ex": "avoir mal où = بيوجعك فين.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "احكي للطبيب: حصل إيه، امتى، بتوجعك فين، وحاجة قديمة حصلت قبل كده.",
+    "hint": "Je suis tombé… · J'ai mal à… · J'avais déjà…",
+    "sample": "Bonjour docteur. Je suis tombé dans l'escalier hier soir. J'ai mal au poignet droit et je ne peux pas le bouger. J'avais déjà eu une fracture au même endroit il y a deux ans. Est-ce que vous pouvez me faire une radio ?",
+    "sampleAr": "صباح الخير يا دكتور. وقعت على السلم امبارح بالليل. كتفي اليمين بيوجعني ومش قادر أحركه. كان جالي كسر في نفس المكان من سنتين. تقدر تعملي أشعة؟"
+   }
+  },
+  {
+   "id": "b1-06",
+   "n": 6,
+   "titleAr": "شكوى في فندق",
+   "titleFr": "Une réclamation à l'hôtel",
+   "goal": "تشتكي رسمياً في فندق وتطلب تعويض بأسلوب مهذب وحاسم.",
+   "situation": {
+    "ar": [
+     "الشكوى الرسمية بتبدأ بذكر الحقائق بهدوء: «La chambre ne correspond pas à la description».",
+     "وبعدها الطلب: «Je souhaiterais un dédommagement» — صيغة الشرط بتخلي الطلب مهذب مش أمر."
+    ],
+    "fr": [
+     {
+      "fr": "La chambre ne correspond pas à la description.",
+      "ar": "الأوضة مش زي الوصف."
+     },
+     {
+      "fr": "La climatisation est en panne.",
+      "ar": "التكييف عطلان."
+     },
+     {
+      "fr": "Je souhaiterais un dédommagement.",
+      "ar": "أرغب في تعويض."
+     },
+     {
+      "fr": "Pourriez-vous me proposer une autre chambre ?",
+      "ar": "تقدر تقترحلي أوضة تانية؟"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une réclamation",
+     "ar": "شكوى",
+     "ex": "faire une réclamation"
+    },
+    {
+     "fr": "un dédommagement",
+     "ar": "تعويض",
+     "ex": "demander un dédommagement"
+    },
+    {
+     "fr": "en panne",
+     "ar": "عطلان",
+     "ex": "L'ascenseur est en panne."
+    },
+    {
+     "fr": "la description",
+     "ar": "الوصف",
+     "ex": "la description de la chambre"
+    },
+    {
+     "fr": "un responsable",
+     "ar": "مسؤول",
+     "ex": "parler au responsable"
+    },
+    {
+     "fr": "correspondre à",
+     "ar": "يطابق",
+     "ex": "correspondre à la description"
+    },
+    {
+     "fr": "proposer",
+     "ar": "يقترح",
+     "ex": "proposer une solution"
+    },
+    {
+     "fr": "un geste commercial",
+     "ar": "تسوية تجارية",
+     "ex": "un geste commercial"
+    }
+   ],
+   "grammar": {
+    "titleAr": "صيغة الشرط للتهذيب",
+    "titleFr": "Le conditionnel de politesse",
+    "bodyAr": "conditionnel = المصدر + نهايات imparfait (ais, ait, ions, iez, aient). بنستخدمه للطلب المهذب: je voudrais، je souhaiterais، pourriez-vous.",
+    "bodyFr": "Infinitif + -ais/-ait/-ions/-iez/-aient. Utilisé pour être poli : je voudrais, pourriez-vous.",
+    "table": [
+     [
+      "المضارع",
+      "الشرط (مهذب)"
+     ],
+     [
+      "je veux",
+      "je voudrais"
+     ],
+     [
+      "je souhaite",
+      "je souhaiterais"
+     ],
+     [
+      "vous pouvez",
+      "vous pourriez"
+     ],
+     [
+      "c'est possible",
+      "ce serait possible"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je souhaiterais un dédommagement.",
+      "ar": "أرغب في تعويض."
+     },
+     {
+      "fr": "Pourriez-vous me proposer une autre chambre ?",
+      "ar": "تقدر تقترحلي أوضة تانية؟"
+     },
+     {
+      "fr": "Ce serait possible de changer de chambre ?",
+      "ar": "ممكن أغير الأوضة؟"
+     },
+     {
+      "fr": "J'aimerais parler au responsable.",
+      "ar": "كنت عايز أكلم المسؤول."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-06-q1",
+     "q": "أكثر صيغة مهذبة: ",
+     "options": [
+      "Je veux un dédommagement.",
+      "Je souhaiterais un dédommagement.",
+      "Donnez-moi un dédommagement.",
+      "Dédommagez-moi."
+     ],
+     "a": 1,
+     "ex": "conditionnel = مهذب.",
+     "ltr": true
+    },
+    {
+     "id": "b1-06-q2",
+     "q": "«التكييف عطلان» = ",
+     "options": [
+      "La climatisation est en panne.",
+      "La climatisation est en marche.",
+      "La climatisation est libre.",
+      "La climatisation est fermée."
+     ],
+     "a": 0,
+     "ex": "en panne = عطلان.",
+     "ltr": true
+    },
+    {
+     "id": "b1-06-q3",
+     "q": "«الأوضة مش زي الوصف» = ",
+     "options": [
+      "La chambre ne correspond pas à la description.",
+      "La chambre correspond la description.",
+      "La chambre est la description.",
+      "La description est la chambre pas."
+     ],
+     "a": 0,
+     "ex": "correspondre à = يطابق.",
+     "ltr": true
+    },
+    {
+     "id": "b1-06-q4",
+     "q": "اختار: ___ -vous me proposer une autre chambre ?",
+     "options": [
+      "Pouvez",
+      "Pourriez",
+      "Voulez",
+      "Devez"
+     ],
+     "a": 1,
+     "ex": "pourriez = مهذب.",
+     "ltr": true
+    },
+    {
+     "id": "b1-06-q5",
+     "q": "التعويض اسمه: ",
+     "options": [
+      "un dédommagement",
+      "une réclamation",
+      "une panne",
+      "une description"
+     ],
+     "a": 0,
+     "ex": "dédommagement = تعويض.",
+     "ltr": true
+    },
+    {
+     "id": "b1-06-q6",
+     "q": "«تسوية تجارية» = ",
+     "options": [
+      "un geste commercial",
+      "une chambre commerciale",
+      "un panne commercial",
+      "un hôtel commercial"
+     ],
+     "a": 0,
+     "ex": "geste commercial = تسوية من الفندق.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب شكوى فندق: المشكلة بالحقائق، المطلوب، وطلب بديل مهذب.",
+    "hint": "La chambre ne correspond pas… · Je souhaiterais… · Pourriez-vous…",
+    "sample": "Bonjour, La chambre ne correspond pas à la description : la climatisation est en panne et la fenêtre ne ferme pas. Je souhaiterais un dédommagement ou une autre chambre. Pourriez-vous me proposer une solution aujourd'hui ? Cordialement.",
+    "sampleAr": "صباح الخير، الأوضة مش زي الوصف: التكييف عطلان والشباك مش بيقفل. أرغب في تعويض أو أوضة تانية. تقدر تقترحلي حل النهاردة؟ مع التحية."
+   }
+  },
+  {
+   "id": "b1-07",
+   "n": 7,
+   "titleAr": "ضاع المحفظة",
+   "titleFr": "Déclarer une perte",
+   "goal": "تبلّغ عن محفظة ضايعة وتفهم إجراءات الشرطة أو البنك.",
+   "situation": {
+    "ar": [
+     "لما تضيع حاجة بتبلّغ الشرطة: «Je voudrais déclarer la perte de mon portefeuille».",
+     "وبتستخدم ضميري y و en كتير: «J'y vais» (رايح هناك)، «J'en ai besoin» (محتاجها)."
+    ],
+    "fr": [
+     {
+      "fr": "Je voudrais déclarer la perte de mon portefeuille.",
+      "ar": "عايز أبلّغ عن ضياع محفظتي."
+     },
+     {
+      "fr": "Il contenait ma carte d'identité et ma carte bancaire.",
+      "ar": "كان فيها بطاقتي الشخصية والبنكية."
+     },
+     {
+      "fr": "J'ai déjà fait opposition sur ma carte.",
+      "ar": "عملت إيقاف للكارت خلاص."
+     },
+     {
+      "fr": "J'en ai besoin rapidement.",
+      "ar": "محتاجها بسرعة."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un portefeuille",
+     "ar": "محفظة",
+     "ex": "mon portefeuille"
+    },
+    {
+     "fr": "une déclaration",
+     "ar": "إقرار / محضر",
+     "ex": "faire une déclaration"
+    },
+    {
+     "fr": "faire opposition",
+     "ar": "يوقف الكارت",
+     "ex": "faire opposition sur la carte"
+    },
+    {
+     "fr": "une carte d'identité",
+     "ar": "بطاقة هوية",
+     "ex": "ma carte d'identité"
+    },
+    {
+     "fr": "un vol",
+     "ar": "سرقة",
+     "ex": "déclarer un vol"
+    },
+    {
+     "fr": "perdre",
+     "ar": "يضيع",
+     "ex": "J'ai perdu mon sac."
+    },
+    {
+     "fr": "un commissariat",
+     "ar": "قسم شرطة",
+     "ex": "aller au commissariat"
+    },
+    {
+     "fr": "un reçu",
+     "ar": "إيصال",
+     "ex": "un reçu de déclaration"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الضميران y و en",
+    "titleFr": "Les pronoms y et en",
+    "bodyAr": "y بتحل محل مكان أو «إلى + حاجة». en بتحل محل «من + حاجة» أو كمية.",
+    "bodyFr": "y remplace un lieu ou «à + chose». en remplace «de + chose» ou une quantité.",
+    "table": [
+     [
+      "الأصل",
+      "بالضمير"
+     ],
+     [
+      "Je vais au commissariat.",
+      "J'y vais."
+     ],
+     [
+      "Je pense à mon portefeuille.",
+      "J'y pense."
+     ],
+     [
+      "J'ai besoin d'aide.",
+      "J'en ai besoin."
+     ],
+     [
+      "Je veux deux copies.",
+      "J'en veux deux."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'y vais maintenant.",
+      "ar": "أنا رايح هناك دلوقتي."
+     },
+     {
+      "fr": "J'en ai besoin rapidement.",
+      "ar": "محتاجها بسرعة."
+     },
+     {
+      "fr": "Tu as une photo ? Oui, j'en ai une.",
+      "ar": "عندك صورة؟ أيوه عندي واحدة."
+     },
+     {
+      "fr": "Il y a un commissariat ici ? Oui, il y en a un.",
+      "ar": "فيه قسم شرطة هنا؟ أيوه فيه واحد."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-07-q1",
+     "q": "«محتاجها بسرعة» (المحفظة) = ",
+     "options": [
+      "J'y ai besoin rapidement.",
+      "J'en ai besoin rapidement.",
+      "Je la ai besoin rapidement.",
+      "J'ai besoin y rapidement."
+     ],
+     "a": 1,
+     "ex": "besoin de ← en.",
+     "ltr": true
+    },
+    {
+     "id": "b1-07-q2",
+     "q": "«أنا رايح هناك» = ",
+     "options": [
+      "J'en vais.",
+      "J'y vais.",
+      "Je la vais.",
+      "Je vais y."
+     ],
+     "a": 1,
+     "ex": "مكان ← y.",
+     "ltr": true
+    },
+    {
+     "id": "b1-07-q3",
+     "q": "«أوقف الكارت» = ",
+     "options": [
+      "faire opposition sur la carte",
+      "faire opposition de la carte",
+      "opposer la carte",
+      "arrêter opposition carte"
+     ],
+     "a": 0,
+     "ex": "faire opposition sur + الكارت.",
+     "ltr": true
+    },
+    {
+     "id": "b1-07-q4",
+     "q": "«عايز أبلّغ عن ضياع محفظتي» = ",
+     "options": [
+      "Je voudrais déclarer la perte de mon portefeuille.",
+      "Je voudrais déclarer mon portefeuille perdu de moi.",
+      "Je veux perdre mon portefeuille.",
+      "Je déclare le portefeuille perdu je."
+     ],
+     "a": 0,
+     "ex": "déclarer la perte de…",
+     "ltr": true
+    },
+    {
+     "id": "b1-07-q5",
+     "q": "قسم الشرطة اسمه: ",
+     "options": [
+      "un commissariat",
+      "un portefeuille",
+      "un reçu",
+      "un vol"
+     ],
+     "a": 0,
+     "ex": "commissariat = قسم شرطة.",
+     "ltr": true
+    },
+    {
+     "id": "b1-07-q6",
+     "q": "اختار: Tu veux des copies ? Oui, j'___ veux deux.",
+     "options": [
+      "y",
+      "en",
+      "les de",
+      "la"
+     ],
+     "a": 1,
+     "ex": "كمية ← en.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل في قسم الشرطة: تبلّغ، تقول إيه اللي كان فيها، تقول إنك أوقفت الكارت، وتطلب إيصال.",
+    "hint": "Je voudrais déclarer… · Il contenait… · J'ai fait opposition… · un reçu",
+    "sample": "Bonjour, je voudrais déclarer la perte de mon portefeuille. Il contenait ma carte d'identité et ma carte bancaire. J'ai déjà fait opposition sur ma carte. Est-ce que vous pouvez me donner un reçu de déclaration ?",
+    "sampleAr": "صباح الخير، عايز أبلّغ عن ضياع محفظتي. كانت فيها بطاقتي الشخصية والبنكية. عملت إيقاف للكارت خلاص. تقدر تديني إيصال بالمحضر؟"
+   }
+  },
+  {
+   "id": "b1-08",
+   "n": 8,
+   "titleAr": "التسجيل في الجامعة",
+   "titleFr": "S'inscrire à l'université",
+   "goal": "تعمل إجراءات تسجيل وتسأل عن الشروط والمواعيد.",
+   "situation": {
+    "ar": [
+     "التسجيل الجامعي في فرنسا بيحتاج ملف (dossier) ووثائق: شهادة، ترجمة، وإثبات سكن.",
+     "والشرط بيُقال بـ si + مضارع ← مستقبل: «Si tu as le bac, tu peux t'inscrire»."
+    ],
+    "fr": [
+     {
+      "fr": "Je voudrais m'inscrire en licence d'économie.",
+      "ar": "عايز أسجل في بكالوريوس اقتصاد."
+     },
+     {
+      "fr": "Quels documents faut-il fournir ?",
+      "ar": "إيه الوثائق المطلوبة؟"
+     },
+     {
+      "fr": "La date limite est le 15 mars.",
+      "ar": "آخر ميعاد ١٥ مارس."
+     },
+     {
+      "fr": "Si tu as le bac, tu peux t'inscrire.",
+      "ar": "لو معاك الثانوية تقدر تسجل."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "s'inscrire",
+     "ar": "يسجل",
+     "ex": "s'inscrire en licence"
+    },
+    {
+     "fr": "un dossier",
+     "ar": "ملف",
+     "ex": "un dossier de candidature"
+    },
+    {
+     "fr": "un diplôme",
+     "ar": "شهادة",
+     "ex": "un diplôme universitaire"
+    },
+    {
+     "fr": "une date limite",
+     "ar": "آخر ميعاد",
+     "ex": "la date limite"
+    },
+    {
+     "fr": "fournir",
+     "ar": "يقدّم / يوفر",
+     "ex": "fournir des documents"
+    },
+    {
+     "fr": "une licence",
+     "ar": "بكالوريوس",
+     "ex": "une licence de droit"
+    },
+    {
+     "fr": "un secrétariat",
+     "ar": "شؤون الطلبة",
+     "ex": "au secrétariat"
+    },
+    {
+     "fr": "une bourse",
+     "ar": "منحة",
+     "ex": "demander une bourse"
+    }
+   ],
+   "grammar": {
+    "titleAr": "si + مضارع ← مستقبل",
+    "titleFr": "Si + présent → futur",
+    "bodyAr": "الشرط الواقعي: si + مضارع في الأولى، ومستقبل أو مضارع أو أمر في التانية. مهم: مش بنستخدم futur بعد si مباشرة.",
+    "bodyFr": "Si + présent, … futur / présent / impératif. Jamais de futur après «si».",
+    "table": [
+     [
+      "si + مضارع",
+      "النتيجة"
+     ],
+     [
+      "Si tu as le bac",
+      "tu peux t'inscrire."
+     ],
+     [
+      "Si tu travailles",
+      "tu réussiras."
+     ],
+     [
+      "S'il pleut",
+      "on reste à la maison."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Si tu as le bac, tu peux t'inscrire.",
+      "ar": "لو معاك الثانوية تقدر تسجل."
+     },
+     {
+      "fr": "Si tu travailles, tu réussiras.",
+      "ar": "لو اشتغلت هتنجح."
+     },
+     {
+      "fr": "S'il pleut, on reste à la maison.",
+      "ar": "لو الدنيا مطرت، نقعد في البيت."
+     },
+     {
+      "fr": "Si tu veux une bourse, dépose le dossier avant mars.",
+      "ar": "لو عايز منحة، قدّم الملف قبل مارس."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-08-q1",
+     "q": "اختار: Si tu ___ le bac, tu peux t'inscrire.",
+     "options": [
+      "auras",
+      "as",
+      "avais",
+      "aies"
+     ],
+     "a": 1,
+     "ex": "بعد si بنستخدم المضارع مش المستقبل.",
+     "ltr": true
+    },
+    {
+     "id": "b1-08-q2",
+     "q": "اختار: Si tu travailles, tu ___ .",
+     "options": [
+      "réussis",
+      "réussiras",
+      "réussirais",
+      "réussissais"
+     ],
+     "a": 1,
+     "ex": "النتيجة في المستقبل.",
+     "ltr": true
+    },
+    {
+     "id": "b1-08-q3",
+     "q": "«إيه الوثائق المطلوبة؟» = ",
+     "options": [
+      "Quels documents faut-il fournir ?",
+      "Quels documents fournir il ?",
+      "Qui documents faut ?",
+      "Où documents fournir ?"
+     ],
+     "a": 0,
+     "ex": "faut-il fournir = مطلوب تقديمه.",
+     "ltr": true
+    },
+    {
+     "id": "b1-08-q4",
+     "q": "«آخر ميعاد ١٥ مارس» = ",
+     "options": [
+      "La date limite est le 15 mars.",
+      "La date dernier est 15 mars.",
+      "Le temps fini est 15 mars.",
+      "La limite date est 15 mars."
+     ],
+     "a": 0,
+     "ex": "date limite = آخر ميعاد.",
+     "ltr": true
+    },
+    {
+     "id": "b1-08-q5",
+     "q": "«أسجل في البكالوريوس» = ",
+     "options": [
+      "Je m'inscris en licence.",
+      "Je inscris une licence.",
+      "Je m'inscris à licence de.",
+      "J'inscris en licence moi."
+     ],
+     "a": 0,
+     "ex": "s'inscrire en + التخصص.",
+     "ltr": true
+    },
+    {
+     "id": "b1-08-q6",
+     "q": "المنحة الدراسية اسمها: ",
+     "options": [
+      "une bourse",
+      "un dossier",
+      "un diplôme",
+      "une licence"
+     ],
+     "a": 0,
+     "ex": "bourse = منحة.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل في شؤون الطلبة: عايز تسجل، تسأل عن الوثائق، تسأل عن آخر ميعاد، وتسأل عن المنحة.",
+    "hint": "Je voudrais m'inscrire… · Quels documents… ? · La date limite… · une bourse",
+    "sample": "Bonjour, je voudrais m'inscrire en licence d'économie. Quels documents faut-il fournir ? Quelle est la date limite ? Et si j'ai besoin d'une bourse, où est-ce que je dois déposer le dossier ?",
+    "sampleAr": "صباح الخير، عايز أسجل في بكالوريوس اقتصاد. إيه الوثائق المطلوبة؟ آخر ميعاد امتى؟ ولو محتاج منحة، أقدّم الملف فين؟"
+   }
+  },
+  {
+   "id": "b1-09",
+   "n": 9,
+   "titleAr": "البيئة والنقاش",
+   "titleFr": "L'environnement",
+   "goal": "تناقش موضوع عام وتدي رأي مدعوم بأرقام وأمثلة.",
+   "situation": {
+    "ar": [
+     "في النقاش العام بتحتاج تقول المشكلة والحل: «le problème, c'est que…» و«il faut que…».",
+     "و«il faut que» بيتبعها subjonctif — دي حاجة لازم تتعلمها عشان كلامك يبقى صح."
+    ],
+    "fr": [
+     {
+      "fr": "Le problème, c'est que les transports coûtent cher.",
+      "ar": "المشكلة إن المواصلات غالية."
+     },
+     {
+      "fr": "Il faut que nous changions nos habitudes.",
+      "ar": "لازم نغيّر عاداتنا."
+     },
+     {
+      "fr": "Par exemple, on peut prendre le vélo.",
+      "ar": "مثلاً، نقدر ناخد العجلة."
+     },
+     {
+      "fr": "Je suis convaincu que c'est possible.",
+      "ar": "أنا مقتنع إن ده ممكن."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'environnement",
+     "ar": "البيئة",
+     "ex": "protéger l'environnement"
+    },
+    {
+     "fr": "la pollution",
+     "ar": "التلوث",
+     "ex": "la pollution de l'air"
+    },
+    {
+     "fr": "les déchets",
+     "ar": "المخلفات",
+     "ex": "trier les déchets"
+    },
+    {
+     "fr": "réduire",
+     "ar": "يقلل",
+     "ex": "réduire la consommation"
+    },
+    {
+     "fr": "une habitude",
+     "ar": "عادة",
+     "ex": "changer ses habitudes"
+    },
+    {
+     "fr": "convaincu",
+     "ar": "مقتنع",
+     "ex": "Je suis convaincu."
+    },
+    {
+     "fr": "un exemple",
+     "ar": "مثال",
+     "ex": "par exemple"
+    },
+    {
+     "fr": "un défi",
+     "ar": "تحدي",
+     "ex": "un grand défi"
+    }
+   ],
+   "grammar": {
+    "titleAr": "subjonctif بعد il faut que",
+    "titleFr": "Le subjonctif après il faut que",
+    "bodyAr": "«il faut que» + ضمير + subjonctif. التكوين: من صيغة ils في المضارع، تشيل -ent وتضيف e, es, e, ions, iez, ent.",
+    "bodyFr": "Radical de «ils» au présent + e/es/e/ions/iez/ent. Il faut que je change, que nous changions.",
+    "table": [
+     [
+      "الضمير",
+      "changer",
+      "être"
+     ],
+     [
+      "que je",
+      "change",
+      "sois"
+     ],
+     [
+      "que tu",
+      "changes",
+      "sois"
+     ],
+     [
+      "qu'il",
+      "change",
+      "soit"
+     ],
+     [
+      "que nous",
+      "changions",
+      "soyons"
+     ],
+     [
+      "que vous",
+      "changiez",
+      "soyez"
+     ],
+     [
+      "qu'ils",
+      "changent",
+      "soient"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Il faut que nous changions nos habitudes.",
+      "ar": "لازم نغيّر عاداتنا."
+     },
+     {
+      "fr": "Il faut que tu sois prudent.",
+      "ar": "لازم تكون حريص."
+     },
+     {
+      "fr": "Je ne pense pas qu'il soit d'accord.",
+      "ar": "مش شايف إنه موافق."
+     },
+     {
+      "fr": "Il faut que vous veniez demain.",
+      "ar": "لازم تيجي بكرة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-09-q1",
+     "q": "اختار: Il faut que nous ___ nos habitudes.",
+     "options": [
+      "changeons",
+      "changions",
+      "changerons",
+      "changions pas"
+     ],
+     "a": 1,
+     "ex": "subjonctif مع nous: changions.",
+     "ltr": true
+    },
+    {
+     "id": "b1-09-q2",
+     "q": "اختار: Il faut que tu ___ prudent.",
+     "options": [
+      "es",
+      "sois",
+      "seras",
+      "serais"
+     ],
+     "a": 1,
+     "ex": "être في subjonctif: sois.",
+     "ltr": true
+    },
+    {
+     "id": "b1-09-q3",
+     "q": "«المشكلة إن المواصلات غالية» = ",
+     "options": [
+      "Le problème, c'est que les transports coûtent cher.",
+      "Le problème est les transports chers.",
+      "Le problème, c'est les transports cher coûtent.",
+      "La problème, c'est que transports coûtent."
+     ],
+     "a": 0,
+     "ex": "c'est que + جملة.",
+     "ltr": true
+    },
+    {
+     "id": "b1-09-q4",
+     "q": "«التلوث» = ",
+     "options": [
+      "la pollution",
+      "les déchets",
+      "l'environnement",
+      "la réduction"
+     ],
+     "a": 0,
+     "ex": "pollution = تلوث.",
+     "ltr": true
+    },
+    {
+     "id": "b1-09-q5",
+     "q": "«أنا مقتنع» = ",
+     "options": [
+      "Je suis convaincu.",
+      "Je suis convaincre.",
+      "Je convaincs.",
+      "J'ai convaincu."
+     ],
+     "a": 0,
+     "ex": "convaincu = مقتنع.",
+     "ltr": true
+    },
+    {
+     "id": "b1-09-q6",
+     "q": "«تحدي» = ",
+     "options": [
+      "un défi",
+      "un exemple",
+      "une habitude",
+      "un déchet"
+     ],
+     "a": 0,
+     "ex": "défi = تحدي.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل عن مشكلة بيئية: المشكلة، السبب، الحل، ورأيك.",
+    "hint": "Le problème, c'est que… · parce que… · Il faut que… · Je suis convaincu…",
+    "sample": "Le problème, c'est que la pollution de l'air augmente dans les villes. C'est en partie parce que trop de gens prennent la voiture. Il faut que nous changions nos habitudes et que nous prenions les transports en commun. Je suis convaincu que c'est possible.",
+    "sampleAr": "المشكلة إن تلوث الهوا بيزيد في المدن. ده جزئياً لأن ناس كتير بتاخد العربية. لازم نغيّر عاداتنا وناخد المواصلات العامة. أنا مقتنع إن ده ممكن."
+   }
+  },
+  {
+   "id": "b1-10",
+   "n": 10,
+   "titleAr": "حكاية سيرتي",
+   "titleFr": "Raconter son parcours",
+   "goal": "تحكي مسيرتك في الحياة: اتولدت فين، درست إيه، واشتغلت فين.",
+   "situation": {
+    "ar": [
+     "لما تحكي مسيرتك، الترتيب مهم: بدايات بـ imparfait للخلفية، وأحداث بـ passé composé.",
+     "وبتستخدم depuis و pendant و il y a عشان تحدد الزمن بدقة."
+    ],
+    "fr": [
+     {
+      "fr": "Je suis né au Caire en 1998.",
+      "ar": "اتولدت في القاهرة سنة ١٩٩٨."
+     },
+     {
+      "fr": "J'ai étudié l'économie à l'université.",
+      "ar": "درست اقتصاد في الجامعة."
+     },
+     {
+      "fr": "Ensuite, j'ai travaillé dans une banque pendant deux ans.",
+      "ar": "بعدها اشتغلت في بنك لمدة سنتين."
+     },
+     {
+      "fr": "Depuis 2023, je travaille comme analyste.",
+      "ar": "من ٢٠٢٣ بشتغل محلل."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "naître",
+     "ar": "يتولد",
+     "ex": "Je suis né au Caire."
+    },
+    {
+     "fr": "grandir",
+     "ar": "يكبر",
+     "ex": "J'ai grandi à Alexandrie."
+    },
+    {
+     "fr": "un parcours",
+     "ar": "مسار",
+     "ex": "mon parcours professionnel"
+    },
+    {
+     "fr": "obtenir",
+     "ar": "يحصل على",
+     "ex": "obtenir un diplôme"
+    },
+    {
+     "fr": "ensuite",
+     "ar": "بعدها",
+     "ex": "Ensuite, j'ai déménagé."
+    },
+    {
+     "fr": "enfin",
+     "ar": "أخيراً",
+     "ex": "Enfin, j'ai trouvé un poste."
+    },
+    {
+     "fr": "déménager",
+     "ar": "يتنقل",
+     "ex": "déménager à Paris"
+    },
+    {
+     "fr": "une étape",
+     "ar": "مرحلة",
+     "ex": "une étape importante"
+    }
+   ],
+   "grammar": {
+    "titleAr": "ترتيب الحكاية: الخلفية والحدث",
+    "titleFr": "Alterner imparfait et passé composé",
+    "bodyAr": "في الحكاية: imparfait للخلفية والوصف، وpassé composé للأحداث اللي بتقدّم الحكاية. والروابط ensuite و puis و enfin بترتب الأحداث.",
+    "bodyFr": "Imparfait = décor. Passé composé = actions. Ensuite, puis, enfin = l'ordre.",
+    "table": [
+     [
+      "الوظيفة",
+      "الزمن"
+     ],
+     [
+      "وصف/خلفية",
+      "imparfait"
+     ],
+     [
+      "حدث يقدم الحكاية",
+      "passé composé"
+     ],
+     [
+      "حدث أسبق",
+      "plus-que-parfait"
+     ],
+     [
+      "ترتيب",
+      "ensuite / puis / enfin"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'étais étudiant à l'université du Caire.",
+      "ar": "كنت طالب في جامعة القاهرة."
+     },
+     {
+      "fr": "J'ai obtenu mon diplôme en 2020.",
+      "ar": "خدت شهادتي سنة ٢٠٢٠."
+     },
+     {
+      "fr": "Puis j'ai déménagé à Alexandrie.",
+      "ar": "بعدها اتنقلت إسكندرية."
+     },
+     {
+      "fr": "Enfin, j'ai trouvé un poste d'analyste.",
+      "ar": "أخيراً لقيت وظيفة محلل."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "b1-10-q1",
+     "q": "«اتولدت في القاهرة» = ",
+     "options": [
+      "Je nais au Caire.",
+      "Je suis né au Caire.",
+      "J'ai né au Caire.",
+      "Je naissais au Caire."
+     ],
+     "a": 1,
+     "ex": "naître بياخد être: je suis né.",
+     "ltr": true
+    },
+    {
+     "id": "b1-10-q2",
+     "q": "«درست اقتصاد في الجامعة» = ",
+     "options": [
+      "J'étudiais l'économie à l'université.",
+      "J'ai étudié l'économie à l'université.",
+      "Je suis étudié l'économie.",
+      "J'étudie l'économie hier."
+     ],
+     "a": 1,
+     "ex": "حدث خلص ← passé composé.",
+     "ltr": true
+    },
+    {
+     "id": "b1-10-q3",
+     "q": "«كنت طالب» (خلفية) = ",
+     "options": [
+      "J'ai été étudiant.",
+      "J'étais étudiant.",
+      "Je suis étudiant.",
+      "Je serai étudiant."
+     ],
+     "a": 1,
+     "ex": "خلفية ← imparfait.",
+     "ltr": true
+    },
+    {
+     "id": "b1-10-q4",
+     "q": "«لمدة سنتين» = ",
+     "options": [
+      "pendant deux ans",
+      "depuis deux ans",
+      "il y a deux ans",
+      "dans deux ans"
+     ],
+     "a": 0,
+     "ex": "مدة خلصت ← pendant.",
+     "ltr": true
+    },
+    {
+     "id": "b1-10-q5",
+     "q": "«بعدها اتنقلت» = ",
+     "options": [
+      "Ensuite, j'ai déménagé.",
+      "Ensuite, je déménageais.",
+      "Avant, j'ai déménagé.",
+      "Enfin, je déménagerai."
+     ],
+     "a": 0,
+     "ex": "ensuite = بعدها + حدث.",
+     "ltr": true
+    },
+    {
+     "id": "b1-10-q6",
+     "q": "«مسار مهني» = ",
+     "options": [
+      "un parcours professionnel",
+      "une étape professionnelle",
+      "un diplôme professionnel",
+      "un poste professionnel"
+     ],
+     "a": 0,
+     "ex": "parcours = مسار.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٥ جمل عن مسيرتك: الولادة، الدراسة، أول شغل، النقل، والوضع الحالي.",
+    "hint": "Je suis né… · J'ai étudié… · Ensuite… · Depuis…",
+    "sample": "Je suis né au Caire en 1998 et j'ai grandi à Alexandrie. J'ai étudié l'économie à l'université et j'ai obtenu mon diplôme en 2020. Ensuite, j'ai travaillé dans une banque pendant deux ans. Puis j'ai déménagé au Caire. Depuis 2023, je travaille comme analyste de données.",
+    "sampleAr": "اتولدت في القاهرة سنة ١٩٩٨ وكبرت في إسكندرية. درست اقتصاد في الجامعة وخدت شهادتي سنة ٢٠٢٠. بعدها اشتغلت في بنك لمدة سنتين. بعدين اتنقلت القاهرة. من ٢٠٢٣ بشتغل محلل بيانات."
+   }
+  }
+ ]
+}
