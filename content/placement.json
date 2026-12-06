@@ -1,0 +1,548 @@
+{
+ "areas": [
+  {
+   "id": "gram",
+   "ar": "القواعد",
+   "units": [
+    {
+     "level": "starter",
+     "unit": "starter-02",
+     "label": "starter-02 التعريف بالنفس"
+    },
+    {
+     "level": "a1",
+     "unit": "a1-01",
+     "label": "a1-01 في المطار"
+    },
+    {
+     "level": "a2",
+     "unit": "a2-09",
+     "label": "a2-09 الخطط المستقبلية"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-03",
+     "label": "b1-03 التعبير عن الرأي"
+    },
+    {
+     "level": "b2",
+     "unit": "b2-03",
+     "label": "b2-03 العقد والشروط"
+    },
+    {
+     "level": "c1",
+     "unit": "c1-04",
+     "label": "c1-04 التراكيب المؤكدة"
+    },
+    {
+     "level": "c2",
+     "unit": "c2-01",
+     "label": "c2-01 البلاغة"
+    }
+   ]
+  },
+  {
+   "id": "vocab",
+   "ar": "المفردات",
+   "units": [
+    {
+     "level": "starter",
+     "unit": "starter-04",
+     "label": "starter-04 في القهوة"
+    },
+    {
+     "level": "a1",
+     "unit": "a1-04",
+     "label": "a1-04 التسوق"
+    },
+    {
+     "level": "a2",
+     "unit": "a2-04",
+     "label": "a2-04 شراء الهدوم"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-09",
+     "label": "b1-09 البيئة والنقاش"
+    },
+    {
+     "level": "b2",
+     "unit": "b2-04",
+     "label": "b2-04 التأمين الصحي"
+    },
+    {
+     "level": "c1",
+     "unit": "c1-01",
+     "label": "c1-01 التفاوض"
+    },
+    {
+     "level": "c2",
+     "unit": "c2-09",
+     "label": "c2-09 الترجمة والفروق"
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "ar": "القراءة",
+   "units": [
+    {
+     "level": "starter",
+     "unit": "starter-01",
+     "label": "starter-01 التحيات"
+    },
+    {
+     "level": "a1",
+     "unit": "a1-05",
+     "label": "a1-05 في المدينة والمواصلات"
+    },
+    {
+     "level": "a2",
+     "unit": "a2-08",
+     "label": "a2-08 الشكوى"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-07",
+     "label": "b1-07 ضاع المحفظة"
+    },
+    {
+     "level": "b2",
+     "unit": "b2-07",
+     "label": "b2-07 قراءة نص"
+    },
+    {
+     "level": "c1",
+     "unit": "c1-06",
+     "label": "c1-06 المقال والتحليل"
+    },
+    {
+     "level": "c2",
+     "unit": "c2-07",
+     "label": "c2-07 الصحافة والتحليل"
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "ar": "الاستماع",
+   "units": [
+    {
+     "level": "starter",
+     "unit": "starter-03",
+     "label": "starter-03 الأرقام والعمر"
+    },
+    {
+     "level": "a1",
+     "unit": "a1-03",
+     "label": "a1-03 في المطعم"
+    },
+    {
+     "level": "a2",
+     "unit": "a2-03",
+     "label": "a2-03 القطر والسفر"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-05",
+     "label": "b1-05 في الطوارئ"
+    },
+    {
+     "level": "b2",
+     "unit": "b2-08",
+     "label": "b2-08 مشكلة في المطار"
+    },
+    {
+     "level": "c1",
+     "unit": "c1-05",
+     "label": "c1-05 النبرة والسخرية"
+    },
+    {
+     "level": "c2",
+     "unit": "c2-04",
+     "label": "c2-04 الخطاب السياسي"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "area": "gram",
+   "level": "starter",
+   "q": "إزاي تقول «اسمي سامي» بالفرنساوي؟",
+   "options": [
+    "J'ai Sami.",
+    "Je m'appelle Sami.",
+    "Je suis appelle Sami.",
+    "Moi Sami est."
+   ],
+   "a": 1,
+   "ex": "الفعل s'appeler معناه «يتسمى»، فبنقول Je m'appelle + الاسم."
+  },
+  {
+   "area": "gram",
+   "level": "a1",
+   "q": "اختار الشكل الصح: Je ___ à Paris.",
+   "options": [
+    "habite",
+    "habites",
+    "habitons",
+    "habiter"
+   ],
+   "a": 0,
+   "ex": "مع je بنستخدم habite من غير حرف s، لأن s بتيجي مع tu بس."
+  },
+  {
+   "area": "gram",
+   "level": "a2",
+   "q": "اختار الماضي الصح: Hier, j'___ mangé au restaurant.",
+   "options": [
+    "suis",
+    "ai",
+    "avais",
+    "a"
+   ],
+   "a": 1,
+   "ex": "manger بياخد الفعل المساعد avoir، فبنقول j'ai mangé."
+  },
+  {
+   "area": "gram",
+   "level": "b1",
+   "q": "لو الكلام على حاجة مش واقعية: Si j'avais le temps, je ___.",
+   "options": [
+    "viendrai",
+    "viendrais",
+    "venais",
+    "viens"
+   ],
+   "a": 1,
+   "ex": "بعد si + الماضي الناقص، التاني بيبقى شرطي: je viendrais."
+  },
+  {
+   "area": "gram",
+   "level": "b2",
+   "q": "اختار الصح: Il faut que tu ___ prêt à huit heures.",
+   "options": [
+    "es",
+    "sois",
+    "seras",
+    "être"
+   ],
+   "a": 1,
+   "ex": "بعد il faut que بيجي subjonctif، و sois هي تصريف être مع tu."
+  },
+  {
+   "area": "gram",
+   "level": "c1",
+   "q": "اختار الصح: Bien qu'il ___ tard, il est sorti.",
+   "options": [
+    "est",
+    "soit",
+    "était",
+    "sera"
+   ],
+   "a": 1,
+   "ex": "bien que بياخد subjonctif دايماً، فبنقول bien qu'il soit."
+  },
+  {
+   "area": "gram",
+   "level": "c2",
+   "q": "اختار الصح: Il a réussi ___ travaillant dur.",
+   "options": [
+    "à",
+    "en",
+    "par",
+    "pour"
+   ],
+   "a": 1,
+   "ex": "en + اسم الفاعل (gérondif) بيوضح الوسيلة أو الطريقة: en travaillant."
+  },
+  {
+   "area": "vocab",
+   "level": "starter",
+   "q": "كلمة «merci» معناها إيه؟",
+   "options": [
+    "لو سمحت",
+    "شكراً",
+    "صباح الخير",
+    "مع السلامة"
+   ],
+   "a": 1,
+   "ex": "merci = شكراً. و s'il vous plaît هي «لو سمحت»."
+  },
+  {
+   "area": "vocab",
+   "level": "a1",
+   "q": "في المطار، «la porte d'embarquement» يعني إيه؟",
+   "options": [
+    "بوابة الصعود",
+    "حزام الأمان",
+    "صالة الوصول",
+    "تذكرة الطيارة"
+   ],
+   "a": 0,
+   "ex": "embarquement = الصعود للطيارة، و porte = بوابة."
+  },
+  {
+   "area": "vocab",
+   "level": "a2",
+   "q": "لما نتكلم عن شقة، «le loyer» معناه؟",
+   "options": [
+    "التأمين",
+    "المفتاح",
+    "الإيجار",
+    "الجيران"
+   ],
+   "a": 2,
+   "ex": "loyer = الإيجار الشهري للشقة."
+  },
+  {
+   "area": "vocab",
+   "level": "b1",
+   "q": "في سياق الشغل، «un stage» يعني؟",
+   "options": [
+    "تدريب",
+    "وظيفة دائمة",
+    "اجتماع",
+    "مرتّب"
+   ],
+   "a": 0,
+   "ex": "stage = تدريب عملي، وغالباً لفترة محددة."
+  },
+  {
+   "area": "vocab",
+   "level": "b2",
+   "q": "في التأمين الصحي، «la franchise» معناها؟",
+   "options": [
+    "قسط التأمين الشهري",
+    "المبلغ اللي بتدفعه قبل ما التأمين يغطي",
+    "مدة العقد",
+    "شرط الإلغاء"
+   ],
+   "a": 1,
+   "ex": "franchise هي الجزء اللي بيدفعه العميل قبل ما شركة التأمين تبدأ تغطي."
+  },
+  {
+   "area": "vocab",
+   "level": "c1",
+   "q": "الفعل «nuancer» معناه إيه؟",
+   "options": [
+    "يكرر نفس الكلام",
+    "يوضّح الفرق بدقة",
+    "يبالغ",
+    "يختصر"
+   ],
+   "a": 1,
+   "ex": "nuancer = تدّي فرق دقيق في المعنى أو النبرة."
+  },
+  {
+   "area": "vocab",
+   "level": "c2",
+   "q": "«une litote» أسلوب معناه؟",
+   "options": [
+    "مبالغة للتأكيد",
+    "تقليل مقصود بيدي معنى أقوى",
+    "سخرية مباشرة",
+    "استعارة طويلة"
+   ],
+   "a": 1,
+   "ex": "litote إنك تقلل من حاجة عشان تأكدها، زي «مش وحش» يعني «حلو»."
+  },
+  {
+   "area": "read",
+   "level": "starter",
+   "q": "لينا عندها كام سنة؟",
+   "options": [
+    "عشرين",
+    "اتنين",
+    "اتنين وعشرين",
+    "عشرة"
+   ],
+   "a": 0,
+   "ex": "vingt = عشرين، والجملة بتقول J'ai vingt ans.",
+   "qFr": "Bonjour, je m'appelle Lina. J'ai vingt ans et j'habite au Caire."
+  },
+  {
+   "area": "read",
+   "level": "a1",
+   "q": "القطر بيقوم الساعة كام؟",
+   "options": [
+    "تلاتة العصر",
+    "تمانية الصبح",
+    "تمانية بالليل",
+    "اتناشر الضهر"
+   ],
+   "a": 1,
+   "ex": "huit heures du matin = تمانية الصبح.",
+   "qFr": "Le train part à huit heures du matin, quai numéro trois."
+  },
+  {
+   "area": "read",
+   "level": "a2",
+   "q": "هو بيدور على إيه؟",
+   "options": [
+    "شقة غرفتين",
+    "شقة تلات غرف",
+    "بيت مستقل",
+    "أوضة في سكن"
+   ],
+   "a": 0,
+   "ex": "deux pièces = شقتين أوض (غرفتين).",
+   "qFr": "Je cherche un appartement de deux pièces, pas trop loin du centre."
+  },
+  {
+   "area": "read",
+   "level": "b1",
+   "q": "إيه اللي حصل بعد ما بعت السي في؟",
+   "options": [
+    "اترفض على طول",
+    "لسه مجالهوش رد",
+    "اتحددله مقابلة",
+    "مبعتوش أصلاً"
+   ],
+   "a": 1,
+   "ex": "je n'ai toujours pas de réponse = لسه مفيش رد.",
+   "qFr": "J'ai envoyé mon CV lundi, mais je n'ai toujours pas de réponse."
+  },
+  {
+   "area": "read",
+   "level": "b2",
+   "q": "مدة فترة التجربة في العقد؟",
+   "options": [
+    "تلات شهور بس",
+    "ستة شهور",
+    "تلات شهور وقابلة للتجديد مرة",
+    "شهر واحد"
+   ],
+   "a": 2,
+   "ex": "période d'essai de trois mois, renouvelable une fois = تلات شهور وتتجدد مرة.",
+   "qFr": "Le contrat prévoit une période d'essai de trois mois, renouvelable une fois."
+  },
+  {
+   "area": "read",
+   "level": "c1",
+   "q": "موقف اللجنة من القرار؟",
+   "options": [
+    "وافقت فوراً",
+    "مش مقتنعة وأجّلت القرار",
+    "رفضت نهائي",
+    "ماكانش عندها وقت"
+   ],
+   "a": 1,
+   "ex": "loin d'être convaincu = بعيد عن الاقتناع، و renvoyer la décision = تأجيل القرار.",
+   "qFr": "Loin d'être convaincu, le comité a préféré renvoyer la décision à la semaine suivante."
+  },
+  {
+   "area": "read",
+   "level": "c2",
+   "q": "المعنى الأقرب للجملة؟",
+   "options": [
+    "عنده موهبة، بس كان محتاج وقت",
+    "ماعندوش موهبة خالص",
+    "رفضوا موهبته",
+    "الوقت مش مهم أصلاً"
+   ],
+   "a": 0,
+   "ex": "الأسلوب هنا litote مع صيغة شرطية قديمة: مش ناقصه موهبة، بس كان لازم يدّوه وقت.",
+   "qFr": "Ce n'est pas qu'il manquât de talent ; encore eût-il fallu qu'on lui en laissât le temps."
+  },
+  {
+   "area": "listen",
+   "level": "starter",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Bonjour, madame.",
+    "Bonsoir, madame.",
+    "Bonne nuit, madame.",
+    "Au revoir, madame."
+   ],
+   "a": 0,
+   "ex": "bonjour بتتقال من الصبح للمغرب، bonsoir بعد المغرب.",
+   "audio": "Bonjour, madame."
+  },
+  {
+   "area": "listen",
+   "level": "a1",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Je voudrais un café, s'il vous plaît.",
+    "Je voudrais l'addition, s'il vous plaît.",
+    "Je voudrais un verre d'eau, s'il vous plaît.",
+    "Je voudrais réserver une table."
+   ],
+   "a": 0,
+   "ex": "un café = قهوة، و l'addition = الحساب.",
+   "audio": "Je voudrais un café, s'il vous plaît."
+  },
+  {
+   "area": "listen",
+   "level": "a2",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Le train pour Lyon part à neuf heures.",
+    "Le train pour Lyon part à dix heures.",
+    "Le train pour Lille part à neuf heures.",
+    "Le train pour Lyon arrive à neuf heures."
+   ],
+   "a": 0,
+   "ex": "part = بيقوم، و neuf = تسعة.",
+   "audio": "Le train pour Lyon part à neuf heures."
+  },
+  {
+   "area": "listen",
+   "level": "b1",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "J'ai perdu mon portefeuille dans le bus.",
+    "J'ai oublié mon portefeuille à la maison.",
+    "On m'a volé mon portefeuille dans le bus.",
+    "J'ai trouvé un portefeuille dans le bus."
+   ],
+   "a": 0,
+   "ex": "j'ai perdu = ضيّعت، و j'ai oublié = نسيت.",
+   "audio": "J'ai perdu mon portefeuille dans le bus."
+  },
+  {
+   "area": "listen",
+   "level": "b2",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Mon vol a été annulé à cause de la météo.",
+    "Mon vol a été retardé à cause de la météo.",
+    "Mon vol a été annulé à cause d'une grève.",
+    "Ma réservation a été annulée à cause de la météo."
+   ],
+   "a": 0,
+   "ex": "annulé = اتلغى، و retardé = اتأخر.",
+   "audio": "Mon vol a été annulé à cause de la météo."
+  },
+  {
+   "area": "listen",
+   "level": "c1",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite.",
+    "Franchement, c'est une vraie réussite.",
+    "Franchement, on pouvait faire mieux, mais c'est bien.",
+    "Franchement, je ne m'attendais pas à un échec."
+   ],
+   "a": 0,
+   "ex": "الأسلوب هنا تهكمي: «مش ده اللي نسميه نجاح» يعني فشل.",
+   "audio": "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite."
+  },
+  {
+   "area": "listen",
+   "level": "c2",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Nous devons agir, non par précipitation, mais par devoir.",
+    "Nous devons agir, non par devoir, mais par plaisir.",
+    "Nous devons agir vite, par précipitation.",
+    "Nous ne devons pas agir, par devoir."
+   ],
+   "a": 0,
+   "ex": "التركيب non par… mais par… بيصحح التوقع: مش بسبب العجلة، لكن بسبب الواجب.",
+   "audio": "Nous devons agir, non par précipitation, mais par devoir."
+  }
+ ]
+}
