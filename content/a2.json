@@ -1,0 +1,2068 @@
+{
+ "level": "a2",
+ "units": [
+  {
+   "id": "a2-01",
+   "n": 1,
+   "titleAr": "إيجار شقة",
+   "titleFr": "Louer un appartement",
+   "goal": "تسأل عن شقة، تفهم شروط الإيجار، وتتفق مع صاحب المكان.",
+   "situation": {
+    "ar": [
+     "الإيجار في فرنسا فيه كلمات لازم تعرفها: loyer (الإيجار الشهري)، charges (مصاريف العمارة)، caution (تأمين)، bail (العقد).",
+     "ولو عايز تسأل عن حاجة مستمرة من مدة، بتستخدم depuis: j'habite ici depuis deux ans."
+    ],
+    "fr": [
+     {
+      "fr": "Je cherche un appartement de deux pièces.",
+      "ar": "بدوّر على شقة أوضتين."
+     },
+     {
+      "fr": "Le loyer est de combien par mois ?",
+      "ar": "الإيجار الشهري كام؟"
+     },
+     {
+      "fr": "Les charges sont comprises ?",
+      "ar": "مصاريف العمارة داخلة؟"
+     },
+     {
+      "fr": "J'habite ici depuis deux ans.",
+      "ar": "ساكن هنا من سنتين."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un appartement",
+     "ar": "شقة",
+     "ex": "un appartement de deux pièces"
+    },
+    {
+     "fr": "le loyer",
+     "ar": "الإيجار",
+     "ex": "payer le loyer"
+    },
+    {
+     "fr": "les charges",
+     "ar": "مصاريف العمارة",
+     "ex": "charges comprises"
+    },
+    {
+     "fr": "une caution",
+     "ar": "تأمين",
+     "ex": "une caution de deux mois"
+    },
+    {
+     "fr": "un bail",
+     "ar": "عقد الإيجار",
+     "ex": "signer le bail"
+    },
+    {
+     "fr": "meublé",
+     "ar": "مفروش",
+     "ex": "un studio meublé"
+    },
+    {
+     "fr": "le propriétaire",
+     "ar": "صاحب المكان",
+     "ex": "parler au propriétaire"
+    },
+    {
+     "fr": "une pièce",
+     "ar": "أوضة",
+     "ex": "un deux-pièces"
+    }
+   ],
+   "grammar": {
+    "titleAr": "depuis و pendant",
+    "titleFr": "Depuis et pendant",
+    "bodyAr": "depuis = من مدة ولسه مستمر (j'habite ici depuis deux ans). pendant = لمدة خلصت (j'ai habité là pendant deux ans). ومهم: مع depuis بنستخدم المضارع مش الماضي.",
+    "table": [
+     [
+      "الصيغة",
+      "المعنى"
+     ],
+     [
+      "depuis deux ans",
+      "من سنتين ولسه"
+     ],
+     [
+      "pendant deux ans",
+      "لمدة سنتين (خلصت)"
+     ],
+     [
+      "il y a deux ans",
+      "من سنتين (حدث في الماضي)"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'habite ici depuis deux ans.",
+      "ar": "ساكن هنا من سنتين."
+     },
+     {
+      "fr": "J'ai vécu à Paris pendant un an.",
+      "ar": "عشت في باريس سنة."
+     },
+     {
+      "fr": "Je travaille ici depuis janvier.",
+      "ar": "بشتغل هنا من يناير."
+     },
+     {
+      "fr": "Il y a deux ans, j'ai déménagé.",
+      "ar": "من سنتين اتنقلت."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-01-q1",
+     "q": "«ساكن هنا من سنتين» = ",
+     "options": [
+      "J'habite ici depuis deux ans.",
+      "J'habite ici pendant deux ans.",
+      "J'ai habité ici depuis deux ans.",
+      "J'habite ici il y a deux ans."
+     ],
+     "a": 0,
+     "ex": "depuis + المضارع للحاجة المستمرة.",
+     "ltr": true
+    },
+    {
+     "id": "a2-01-q2",
+     "q": "«عشت في باريس سنة» (خلصت) = ",
+     "options": [
+      "Je vis à Paris depuis un an.",
+      "J'ai vécu à Paris pendant un an.",
+      "Je vais vivre à Paris pendant un an.",
+      "J'habite à Paris depuis un an."
+     ],
+     "a": 1,
+     "ex": "pendant + الماضي = مدة خلصت.",
+     "ltr": true
+    },
+    {
+     "id": "a2-01-q3",
+     "q": "الإيجار الشهري اسمه:",
+     "options": [
+      "le bail",
+      "le loyer",
+      "la caution",
+      "les charges"
+     ],
+     "a": 1,
+     "ex": "loyer = الإيجار.",
+     "ltr": true
+    },
+    {
+     "id": "a2-01-q4",
+     "q": "«مصاريف العمارة داخلة؟» = ",
+     "options": [
+      "Les charges sont comprises ?",
+      "Le loyer est compris ?",
+      "La caution est comprise ?",
+      "Le bail est compris ?"
+     ],
+     "a": 0,
+     "ex": "charges comprises = المصاريف داخلة.",
+     "ltr": true
+    },
+    {
+     "id": "a2-01-q5",
+     "q": "التأمين اللي بتدفعه قبل السكن:",
+     "options": [
+      "une caution",
+      "un loyer",
+      "un bail",
+      "une pièce"
+     ],
+     "a": 0,
+     "ex": "caution = تأمين.",
+     "ltr": true
+    },
+    {
+     "id": "a2-01-q6",
+     "q": "اختار: Je travaille ici ___ janvier.",
+     "options": [
+      "pendant",
+      "depuis",
+      "il y a",
+      "pour"
+     ],
+     "a": 1,
+     "ex": "من يناير ولسه: depuis.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل: بتدوّر على إيه، الإيجار المتوقع، تسأل عن المصاريف، ومن إمتى ساكن في مكانك الحالي.",
+    "hint": "Je cherche… · Le loyer est de… · Est-ce que… · J'habite ici depuis…",
+    "sample": "Je cherche un appartement de deux pièces, meublé. Le loyer est de combien par mois ? Est-ce que les charges sont comprises ? J'habite ici depuis deux ans.",
+    "sampleAr": "بدوّر على شقة أوضتين مفروشة. الإيجار الشهري كام؟ المصاريف داخلة؟ ساكن هنا من سنتين."
+   }
+  },
+  {
+   "id": "a2-02",
+   "n": 2,
+   "titleAr": "عند الدكتور",
+   "titleFr": "Chez le médecin",
+   "goal": "توصف تعبك للدكتور وتفهم الروشتة.",
+   "situation": {
+    "ar": [
+     "عند الدكتور بتقول الأعراض: j'ai mal à la tête (صداع)، j'ai de la fièvre (سخونية)، je tousse (بكح).",
+     "ولو بتشتكي من حاجة مستمرة من مدة: depuis trois jours = من تلات أيام."
+    ],
+    "fr": [
+     {
+      "fr": "J'ai mal à la tête depuis trois jours.",
+      "ar": "عندي صداع من تلات أيام."
+     },
+     {
+      "fr": "J'ai de la fièvre et je tousse.",
+      "ar": "عندي سخونية وبكح."
+     },
+     {
+      "fr": "Est-ce que c'est grave ?",
+      "ar": "ده خطير؟"
+     },
+     {
+      "fr": "Vous pouvez me faire une ordonnance ?",
+      "ar": "تقدر تكتبلي روشتة؟"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "avoir mal à",
+     "ar": "يحس بألم في",
+     "ex": "J'ai mal au dos."
+    },
+    {
+     "fr": "la fièvre",
+     "ar": "سخونية",
+     "ex": "avoir de la fièvre"
+    },
+    {
+     "fr": "tousser",
+     "ar": "يكح",
+     "ex": "Je tousse beaucoup."
+    },
+    {
+     "fr": "un médicament",
+     "ar": "دوا",
+     "ex": "prendre un médicament"
+    },
+    {
+     "fr": "une ordonnance",
+     "ar": "روشتة",
+     "ex": "une ordonnance pour la pharmacie"
+    },
+    {
+     "fr": "la gorge",
+     "ar": "الزور",
+     "ex": "J'ai mal à la gorge."
+    },
+    {
+     "fr": "un rendez-vous",
+     "ar": "ميعاد",
+     "ex": "prendre un rendez-vous"
+    },
+    {
+     "fr": "guérir",
+     "ar": "يتشفي",
+     "ex": "Je vais guérir vite."
+    }
+   ],
+   "grammar": {
+    "titleAr": "avoir mal à",
+    "titleFr": "Avoir mal à + partie du corps",
+    "bodyAr": "avoir mal à + العضو اللي بيوجعك. و à بتندمج مع le/la/les: au dos، à la tête، aux dents، à l'estomac.",
+    "table": [
+     [
+      "العضو",
+      "الصيغة"
+     ],
+     [
+      "la tête",
+      "j'ai mal à la tête"
+     ],
+     [
+      "le dos",
+      "j'ai mal au dos"
+     ],
+     [
+      "les dents",
+      "j'ai mal aux dents"
+     ],
+     [
+      "la gorge",
+      "j'ai mal à la gorge"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'ai mal à la tête.",
+      "ar": "عندي صداع."
+     },
+     {
+      "fr": "J'ai mal au dos.",
+      "ar": "ظهري بيوجعني."
+     },
+     {
+      "fr": "J'ai mal aux dents.",
+      "ar": "سناني بتوجعني."
+     },
+     {
+      "fr": "Elle a mal à la gorge.",
+      "ar": "زورها بيوجعها."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-02-q1",
+     "q": "«ظهري بيوجعني» = ",
+     "options": [
+      "J'ai mal à le dos.",
+      "J'ai mal au dos.",
+      "J'ai mal à la dos.",
+      "J'ai mal dos."
+     ],
+     "a": 1,
+     "ex": "le dos ← au dos.",
+     "ltr": true
+    },
+    {
+     "id": "a2-02-q2",
+     "q": "«سناني بتوجعني» = ",
+     "options": [
+      "J'ai mal aux dents.",
+      "J'ai mal à les dents.",
+      "J'ai mal les dents.",
+      "J'ai mal de dents."
+     ],
+     "a": 0,
+     "ex": "les dents ← aux dents.",
+     "ltr": true
+    },
+    {
+     "id": "a2-02-q3",
+     "q": "الروشتة اسمها:",
+     "options": [
+      "une ordonnance",
+      "une réunion",
+      "une caution",
+      "une pièce"
+     ],
+     "a": 0,
+     "ex": "ordonnance = روشتة.",
+     "ltr": true
+    },
+    {
+     "id": "a2-02-q4",
+     "q": "«عندي سخونية» = ",
+     "options": [
+      "J'ai de la fièvre.",
+      "J'ai la fièvre mal.",
+      "Je suis fièvre.",
+      "J'ai du fièvre."
+     ],
+     "a": 0,
+     "ex": "avoir de la fièvre.",
+     "ltr": true
+    },
+    {
+     "id": "a2-02-q5",
+     "q": "تسأل الدكتور إذا كان خطير:",
+     "options": [
+      "Est-ce que c'est grave ?",
+      "Est-ce que c'est cher ?",
+      "Est-ce que c'est loin ?",
+      "Est-ce que c'est ouvert ?"
+     ],
+     "a": 0,
+     "ex": "grave = خطير.",
+     "ltr": true
+    },
+    {
+     "id": "a2-02-q6",
+     "q": "اختار: Je tousse ___ trois jours.",
+     "options": [
+      "pendant",
+      "depuis",
+      "il y a",
+      "dans"
+     ],
+     "a": 1,
+     "ex": "مستمر من ٣ أيام: depuis.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل للدكتور: إيه اللي وجعك، من إمتى، أعراض تانية، وتطلب روشتة.",
+    "hint": "J'ai mal à… depuis… · J'ai de la fièvre… · Est-ce que… · une ordonnance",
+    "sample": "Bonjour docteur. J'ai mal à la tête et j'ai mal à la gorge depuis trois jours. J'ai de la fièvre et je tousse. Vous pouvez me faire une ordonnance ?",
+    "sampleAr": "صباح الخير يا دكتور. عندي صداع وزوري بيوجعني من تلات أيام. عندي سخونية وبكح. تقدر تكتبلي روشتة؟"
+   }
+  },
+  {
+   "id": "a2-03",
+   "n": 3,
+   "titleAr": "القطر والسفر",
+   "titleFr": "Prendre le train",
+   "goal": "تشتري تذكرة قطر وتحجز مقعد وتفهم الإعلانات.",
+   "situation": {
+    "ar": [
+     "في محطة القطر: guichet (شباك التذاكر)، aller simple (ذهاب فقط)، aller-retour (ذهاب وعودة)، voie (رصيف).",
+     "وبتسمع إعلانات زي «Le train part de la voie 7» يعني القطر بيقوم من رصيف ٧."
+    ],
+    "fr": [
+     {
+      "fr": "Un aller-retour pour Lyon, s'il vous plaît.",
+      "ar": "ذهاب وعودة لليون لو سمحت."
+     },
+     {
+      "fr": "Le train part à quelle heure ?",
+      "ar": "القطر بيقوم الساعة كام؟"
+     },
+     {
+      "fr": "Est-ce qu'il faut changer ?",
+      "ar": "محتاج أغيّر؟"
+     },
+     {
+      "fr": "Le train part de la voie 7.",
+      "ar": "القطر بيقوم من رصيف ٧."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un aller simple",
+     "ar": "ذهاب فقط",
+     "ex": "un aller simple pour Paris"
+    },
+    {
+     "fr": "un aller-retour",
+     "ar": "ذهاب وعودة",
+     "ex": "un aller-retour pour Lyon"
+    },
+    {
+     "fr": "un quai",
+     "ar": "رصيف",
+     "ex": "sur le quai"
+    },
+    {
+     "fr": "la voie",
+     "ar": "رصيف القطر",
+     "ex": "voie 7"
+    },
+    {
+     "fr": "un horaire",
+     "ar": "جدول المواعيد",
+     "ex": "consulter les horaires"
+    },
+    {
+     "fr": "un changement",
+     "ar": "تغيير",
+     "ex": "un changement à Dijon"
+    },
+    {
+     "fr": "réserver",
+     "ar": "يحجز",
+     "ex": "réserver une place"
+    },
+    {
+     "fr": "en retard",
+     "ar": "متأخر",
+     "ex": "Le train est en retard."
+    }
+   ],
+   "grammar": {
+    "titleAr": "il faut و il faut + المصدر",
+    "titleFr": "Il faut + infinitif",
+    "bodyAr": "il faut = لازم. بعدها الفعل في المصدر أو الاسم: il faut changer (لازم تغيّر)، il faut un billet (لازم تذكرة). وللسؤال: est-ce qu'il faut… ?",
+    "table": [
+     [
+      "الصيغة",
+      "المعنى"
+     ],
+     [
+      "il faut changer",
+      "لازم تغيّر"
+     ],
+     [
+      "il faut réserver",
+      "لازم تحجز"
+     ],
+     [
+      "il ne faut pas fumer",
+      "ممنوع التدخين"
+     ],
+     [
+      "est-ce qu'il faut… ?",
+      "لازم…؟"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Est-ce qu'il faut changer ?",
+      "ar": "محتاج أغيّر؟"
+     },
+     {
+      "fr": "Il faut réserver une place.",
+      "ar": "لازم تحجز مكان."
+     },
+     {
+      "fr": "Il faut arriver tôt.",
+      "ar": "لازم توصل بدرّي."
+     },
+     {
+      "fr": "Il ne faut pas fumer ici.",
+      "ar": "ممنوع التدخين هنا."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-03-q1",
+     "q": "«لازم تغيّر» = ",
+     "options": [
+      "Il faut change.",
+      "Il faut changer.",
+      "Il faut changes.",
+      "Il faut changé."
+     ],
+     "a": 1,
+     "ex": "il faut + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "a2-03-q2",
+     "q": "«ذهاب وعودة» = ",
+     "options": [
+      "un aller simple",
+      "un aller-retour",
+      "un quai",
+      "un horaire"
+     ],
+     "a": 1,
+     "ex": "aller-retour = ذهاب وعودة.",
+     "ltr": true
+    },
+    {
+     "id": "a2-03-q3",
+     "q": "«القطر متأخر» = ",
+     "options": [
+      "Le train est en retard.",
+      "Le train est en avance.",
+      "Le train est parti.",
+      "Le train est libre."
+     ],
+     "a": 0,
+     "ex": "en retard = متأخر.",
+     "ltr": true
+    },
+    {
+     "id": "a2-03-q4",
+     "q": "رصيف القطر في المحطة اسمه:",
+     "options": [
+      "la voie",
+      "le quai",
+      "le guichet",
+      "l'horaire"
+     ],
+     "a": 0,
+     "ex": "voie = رصيف القطر (في الإعلانات).",
+     "ltr": true
+    },
+    {
+     "id": "a2-03-q5",
+     "q": "«لازم أحجز مكان» = ",
+     "options": [
+      "Il faut réserver une place.",
+      "Il faut réserves une place.",
+      "Il faut une place réserver.",
+      "Il faut que réserver."
+     ],
+     "a": 0,
+     "ex": "il faut + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "a2-03-q6",
+     "q": "عايز تذكرة رايح جاي لليون:",
+     "options": [
+      "Un aller-retour pour Lyon, s'il vous plaît.",
+      "Un aller simple de Lyon.",
+      "Un quai pour Lyon.",
+      "Un horaire pour Lyon."
+     ],
+     "a": 0,
+     "ex": "aller-retour pour + المكان.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل في شباك التذاكر: تطلب تذكرة، تسأل عن الميعاد، تسأل عن التغيير، وتشكر.",
+    "hint": "Un aller-retour pour… · à quelle heure… · Est-ce qu'il faut changer ?",
+    "sample": "Bonjour, un aller-retour pour Lyon, s'il vous plaît. Le train part à quelle heure ? Est-ce qu'il faut changer ? Merci beaucoup.",
+    "sampleAr": "صباح الخير، ذهاب وعودة لليون لو سمحت. القطر بيقوم الساعة كام؟ محتاج أغيّر؟ شكراً جزيلاً."
+   }
+  },
+  {
+   "id": "a2-04",
+   "n": 4,
+   "titleAr": "شراء الهدوم",
+   "titleFr": "Acheter des vêtements",
+   "goal": "تشتري هدوم بالمقاس وتجربها وتعرف ترجعها.",
+   "situation": {
+    "ar": [
+     "في محل الهدوم: taille (مقاس)، essayer (يجرب)، cabine (غرفة القياس)، échange (استبدال).",
+     "والأسئلة اللي هتسمعها: Quelle taille faites-vous ? (مقاسك كام؟) و Ça vous va ? (مقاسك؟ / بيجي عليك؟)"
+    ],
+    "fr": [
+     {
+      "fr": "Je voudrais essayer cette chemise.",
+      "ar": "عايز أجرب القميص ده."
+     },
+     {
+      "fr": "Quelle taille faites-vous ?",
+      "ar": "مقاسك كام؟"
+     },
+     {
+      "fr": "Ça ne me va pas.",
+      "ar": "ده مش على مقاسي."
+     },
+     {
+      "fr": "Est-ce que je peux l'échanger ?",
+      "ar": "أقدر أستبدله؟"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une chemise",
+     "ar": "قميص",
+     "ex": "une chemise blanche"
+    },
+    {
+     "fr": "un pantalon",
+     "ar": "بنطلون",
+     "ex": "un pantalon noir"
+    },
+    {
+     "fr": "une taille",
+     "ar": "مقاس",
+     "ex": "taille 40"
+    },
+    {
+     "fr": "essayer",
+     "ar": "يجرب",
+     "ex": "essayer une robe"
+    },
+    {
+     "fr": "une cabine",
+     "ar": "غرفة القياس",
+     "ex": "la cabine d'essayage"
+    },
+    {
+     "fr": "un échange",
+     "ar": "استبدال",
+     "ex": "un échange sous 30 jours"
+    },
+    {
+     "fr": "cher",
+     "ar": "غالي",
+     "ex": "C'est trop cher."
+    },
+    {
+     "fr": "la caisse",
+     "ar": "الكاشير",
+     "ex": "payer à la caisse"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الضمائر COD: le, la, les",
+    "titleFr": "Les pronoms compléments le, la, les",
+    "bodyAr": "عشان متكررش الاسم، بتحط ضمير: le (مذكر)، la (مؤنث)، les (جمع) قبل الفعل. Je prends la chemise ← Je la prends. وفي الماضي: Je l'ai achetée.",
+    "table": [
+     [
+      "الاسم",
+      "الضمير",
+      "مثال"
+     ],
+     [
+      "le pantalon",
+      "le",
+      "Je le prends."
+     ],
+     [
+      "la chemise",
+      "la",
+      "Je la prends."
+     ],
+     [
+      "les chaussures",
+      "les",
+      "Je les prends."
+     ],
+     [
+      "l'appartement",
+      "l'",
+      "Je l'aime bien."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je la prends.",
+      "ar": "هاخدها (القميص)."
+     },
+     {
+      "fr": "Je le prends.",
+      "ar": "هاخده (البنطلون)."
+     },
+     {
+      "fr": "Je les prends.",
+      "ar": "هاخدهم."
+     },
+     {
+      "fr": "Je l'ai achetée hier.",
+      "ar": "اشتريتها امبارح."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-04-q1",
+     "q": "عايز تستبدل حاجة، تقول:",
+     "options": [
+      "Est-ce que je peux l'échanger ?",
+      "Est-ce que je peux l'essayer ?",
+      "Est-ce que je peux le payer ?",
+      "Est-ce que je peux le laver ?"
+     ],
+     "a": 0,
+     "ex": "échanger = يستبدل.",
+     "ltr": true
+    },
+    {
+     "id": "a2-04-q2",
+     "q": "«عايز أجرب القميص ده» = ",
+     "options": [
+      "Je voudrais essayer cette chemise.",
+      "Je voudrais acheter cette chemise.",
+      "Je voudrais échanger cette chemise.",
+      "Je voudrais payer cette chemise."
+     ],
+     "a": 0,
+     "ex": "essayer = يجرب.",
+     "ltr": true
+    },
+    {
+     "id": "a2-04-q3",
+     "q": "عشان تقول «هاخدها» (القميص):",
+     "options": [
+      "Je le prends.",
+      "Je la prends.",
+      "Je les prends.",
+      "Je lui prends."
+     ],
+     "a": 1,
+     "ex": "chemise مؤنث ← la.",
+     "ltr": true
+    },
+    {
+     "id": "a2-04-q4",
+     "q": "عشان تقول «هاخدهم» (الجزم):",
+     "options": [
+      "Je le prends.",
+      "Je la prends.",
+      "Je les prends.",
+      "Je l'prends."
+     ],
+     "a": 2,
+     "ex": "جمع ← les.",
+     "ltr": true
+    },
+    {
+     "id": "a2-04-q5",
+     "q": "«مقاسك كام؟» = ",
+     "options": [
+      "Quelle taille faites-vous ?",
+      "Quel prix faites-vous ?",
+      "Quelle heure est-il ?",
+      "Quelle chemise aimez-vous ?"
+     ],
+     "a": 0,
+     "ex": "taille = مقاس.",
+     "ltr": true
+    },
+    {
+     "id": "a2-04-q6",
+     "q": "غرفة القياس اسمها:",
+     "options": [
+      "la cabine",
+      "la caisse",
+      "la taille",
+      "la chemise"
+     ],
+     "a": 0,
+     "ex": "cabine d'essayage.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل في محل هدوم: تطلب حاجة، تسأل عن المقاس، تقول إنها مش على مقاسك، وتسأل عن الاستبدال.",
+    "hint": "Je voudrais… · Quelle taille… ? · Ça ne me va pas. · Est-ce que je peux… ?",
+    "sample": "Bonjour, je voudrais essayer cette chemise en taille 40. Elle est trop petite, ça ne me va pas. Est-ce que je peux l'échanger ? Merci !",
+    "sampleAr": "صباح الخير، عايز أجرب القميص ده مقاس ٤٠. صغير عليّ، مش على مقاسي. أقدر أستبدله؟ شكراً!"
+   }
+  },
+  {
+   "id": "a2-05",
+   "n": 5,
+   "titleAr": "وصف شخص",
+   "titleFr": "Décrire quelqu'un",
+   "goal": "توصف شكل شخص وشخصيته وتقارن بين اتنين.",
+   "situation": {
+    "ar": [
+     "الوصف بيبدأ بالطول والسن: il est grand (طويل)، elle est petite (قصيرة)، il a trente ans.",
+     "وبعدها الشخصية: sympa (لطيف)، sérieux (جاد)، timide (خجول)."
+    ],
+    "fr": [
+     {
+      "fr": "Il est grand et mince.",
+      "ar": "هو طويل ونحيف."
+     },
+     {
+      "fr": "Elle a les cheveux longs.",
+      "ar": "شعرها طويل."
+     },
+     {
+      "fr": "Il est très sympa mais un peu timide.",
+      "ar": "هو لطيف جداً بس خجول شوية."
+     },
+     {
+      "fr": "Elle est plus âgée que moi.",
+      "ar": "هي أكبر مني."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "grand",
+     "ar": "طويل",
+     "ex": "un homme grand"
+    },
+    {
+     "fr": "petit",
+     "ar": "قصير",
+     "ex": "une femme petite"
+    },
+    {
+     "fr": "mince",
+     "ar": "نحيف",
+     "ex": "Il est mince."
+    },
+    {
+     "fr": "les cheveux",
+     "ar": "الشعر",
+     "ex": "les cheveux longs"
+    },
+    {
+     "fr": "sympa",
+     "ar": "لطيف",
+     "ex": "un collègue sympa"
+    },
+    {
+     "fr": "sérieux",
+     "ar": "جاد",
+     "ex": "un étudiant sérieux"
+    },
+    {
+     "fr": "timide",
+     "ar": "خجول",
+     "ex": "Elle est timide."
+    },
+    {
+     "fr": "âgé",
+     "ar": "كبير في السن",
+     "ex": "Il est plus âgé."
+    }
+   ],
+   "grammar": {
+    "titleAr": "المقارنة",
+    "titleFr": "Le comparatif",
+    "bodyAr": "plus + صفة + que = أكتر من. moins + صفة + que = أقل من. aussi + صفة + que = زي. وفيه شواذ: bon ← meilleur، bien ← mieux.",
+    "table": [
+     [
+      "الصيغة",
+      "مثال"
+     ],
+     [
+      "plus … que",
+      "Elle est plus grande que moi."
+     ],
+     [
+      "moins … que",
+      "Il est moins timide que son frère."
+     ],
+     [
+      "aussi … que",
+      "Je suis aussi rapide que toi."
+     ],
+     [
+      "meilleur",
+      "C'est le meilleur restaurant."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Elle est plus âgée que moi.",
+      "ar": "هي أكبر مني."
+     },
+     {
+      "fr": "Il est moins timide que son frère.",
+      "ar": "هو أقل خجل من أخوه."
+     },
+     {
+      "fr": "Je suis aussi grand que toi.",
+      "ar": "أنا بطولك."
+     },
+     {
+      "fr": "C'est le meilleur café ici.",
+      "ar": "ده أحسن قهوة هنا."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-05-q1",
+     "q": "«هي أكبر مني» = ",
+     "options": [
+      "Elle est plus âgée que moi.",
+      "Elle est plus âgée de moi.",
+      "Elle est âgée plus que moi.",
+      "Elle est plus âgée comme moi."
+     ],
+     "a": 0,
+     "ex": "plus + صفة + que.",
+     "ltr": true
+    },
+    {
+     "id": "a2-05-q2",
+     "q": "«أنا بطولك» = ",
+     "options": [
+      "Je suis plus grand que toi.",
+      "Je suis aussi grand que toi.",
+      "Je suis moins grand que toi.",
+      "Je suis grand comme toi."
+     ],
+     "a": 1,
+     "ex": "aussi … que = زي.",
+     "ltr": true
+    },
+    {
+     "id": "a2-05-q3",
+     "q": "مقارنة bon:",
+     "options": [
+      "plus bon",
+      "meilleur",
+      "mieux",
+      "bonnement"
+     ],
+     "a": 1,
+     "ex": "bon ← meilleur.",
+     "ltr": true
+    },
+    {
+     "id": "a2-05-q4",
+     "q": "«شعرها طويل» = ",
+     "options": [
+      "Elle a les cheveux longs.",
+      "Elle est les cheveux longs.",
+      "Elle a les cheveux long.",
+      "Elle a le cheveux longs."
+     ],
+     "a": 0,
+     "ex": "جمع cheveux + longs.",
+     "ltr": true
+    },
+    {
+     "id": "a2-05-q5",
+     "q": "«هو لطيف بس خجول شوية» = ",
+     "options": [
+      "Il est sympa mais un peu timide.",
+      "Il est sympa et très timide.",
+      "Il est timide mais un peu sympa.",
+      "Il est sympa mais beaucoup timide."
+     ],
+     "a": 0,
+     "ex": "un peu = شوية.",
+     "ltr": true
+    },
+    {
+     "id": "a2-05-q6",
+     "q": "عكس grand في الوصف:",
+     "options": [
+      "mince",
+      "petit",
+      "âgé",
+      "sérieux"
+     ],
+     "a": 1,
+     "ex": "grand ≠ petit.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اوصف صاحبك في ٤ جمل: الشكل، السن، الشخصية، ومقارنة بينك وبينه.",
+    "hint": "Il est… · Il a… ans · Il est… · Il est plus/moins… que moi",
+    "sample": "Mon ami Karim est grand et mince. Il a trente ans. Il est très sympa mais un peu timide. Il est plus sérieux que moi.",
+    "sampleAr": "صاحبي كريم طويل ونحيف. عنده ٣٠ سنة. لطيف جداً بس خجول شوية. هو أجد مني."
+   }
+  },
+  {
+   "id": "a2-06",
+   "n": 6,
+   "titleAr": "العزايم",
+   "titleFr": "Les invitations",
+   "goal": "تعزم حد وتقبل أو تعتذر بأدب.",
+   "situation": {
+    "ar": [
+     "العزومة في فرنسا بتبدأ بسؤال: Ça te dit de… ? (تحب…؟) أو Tu es libre samedi ? (فاضي السبت؟)",
+     "والقبول: avec plaisir (بكل سرور). والرفض المهذب: je suis désolé, je ne peux pas (آسف مش هقدر)."
+    ],
+    "fr": [
+     {
+      "fr": "Ça te dit de venir dîner samedi ?",
+      "ar": "تحب تيجي تتعشى السبت؟"
+     },
+     {
+      "fr": "Avec plaisir, merci !",
+      "ar": "بكل سرور، شكراً!"
+     },
+     {
+      "fr": "Je suis désolé, je ne peux pas.",
+      "ar": "آسف، مش هقدر."
+     },
+     {
+      "fr": "Je t'invite chez moi.",
+      "ar": "أنا عازمك عندي."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "inviter",
+     "ar": "يعزم",
+     "ex": "inviter des amis"
+    },
+    {
+     "fr": "un dîner",
+     "ar": "عشا",
+     "ex": "un dîner chez moi"
+    },
+    {
+     "fr": "être libre",
+     "ar": "يبقى فاضي",
+     "ex": "Tu es libre samedi ?"
+    },
+    {
+     "fr": "avec plaisir",
+     "ar": "بكل سرور",
+     "ex": "Avec plaisir !"
+    },
+    {
+     "fr": "être désolé",
+     "ar": "يكون آسف",
+     "ex": "Je suis désolé."
+    },
+    {
+     "fr": "annuler",
+     "ar": "يلغي",
+     "ex": "annuler le dîner"
+    },
+    {
+     "fr": "apporter",
+     "ar": "يجيب معاه",
+     "ex": "apporter un dessert"
+    },
+    {
+     "fr": "chez moi",
+     "ar": "عندي في البيت",
+     "ex": "Viens chez moi."
+    }
+   ],
+   "grammar": {
+    "titleAr": "الضمائر COI: lui, leur + me, te, nous, vous",
+    "titleFr": "Les pronoms lui, leur",
+    "bodyAr": "لما الفعل بياخد à + شخص (parler à, téléphoner à, offrir à)، بنستبدله بـ lui (مفرد) أو leur (جمع) قبل الفعل.",
+    "table": [
+     [
+      "الأصل",
+      "بالضمير"
+     ],
+     [
+      "Je parle à Karim.",
+      "Je lui parle."
+     ],
+     [
+      "Je parle aux enfants.",
+      "Je leur parle."
+     ],
+     [
+      "Je téléphone à ma mère.",
+      "Je lui téléphone."
+     ],
+     [
+      "J'offre un livre à mes amis.",
+      "Je leur offre un livre."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je lui parle demain.",
+      "ar": "هكلمه بكرة."
+     },
+     {
+      "fr": "Je leur téléphone.",
+      "ar": "هرن عليهم."
+     },
+     {
+      "fr": "Ça te dit de venir ?",
+      "ar": "تحب تيجي؟"
+     },
+     {
+      "fr": "Je t'invite chez moi.",
+      "ar": "أنا عازمك عندي."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-06-q1",
+     "q": "«تحب تيجي تتعشى السبت؟» = ",
+     "options": [
+      "Ça te dit de venir dîner samedi ?",
+      "Ça te dit venir dîner samedi ?",
+      "Tu dis de venir dîner ?",
+      "Ça dit te venir dîner ?"
+     ],
+     "a": 0,
+     "ex": "ça te dit de + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "a2-06-q2",
+     "q": "بدل «Je parle à Karim»:",
+     "options": [
+      "Je le parle.",
+      "Je lui parle.",
+      "Je leur parle.",
+      "Je la parle."
+     ],
+     "a": 1,
+     "ex": "à + شخص مفرد ← lui.",
+     "ltr": true
+    },
+    {
+     "id": "a2-06-q3",
+     "q": "بدل «Je téléphone à mes parents»:",
+     "options": [
+      "Je les téléphone.",
+      "Je leur téléphone.",
+      "Je lui téléphone.",
+      "Je téléphone leur."
+     ],
+     "a": 1,
+     "ex": "جمع ← leur.",
+     "ltr": true
+    },
+    {
+     "id": "a2-06-q4",
+     "q": "الرفض المهذب:",
+     "options": [
+      "Non !",
+      "Je suis désolé, je ne peux pas.",
+      "Je ne veux pas.",
+      "Pas possible, non."
+     ],
+     "a": 1,
+     "ex": "désolé + ne peux pas = رفض مهذب.",
+     "ltr": true
+    },
+    {
+     "id": "a2-06-q5",
+     "q": "القبول بحماس:",
+     "options": [
+      "Avec plaisir !",
+      "Je ne sais pas.",
+      "Peut-être pas.",
+      "Je suis occupé."
+     ],
+     "a": 0,
+     "ex": "avec plaisir = بكل سرور.",
+     "ltr": true
+    },
+    {
+     "id": "a2-06-q6",
+     "q": "«هات معاك حلو» = ",
+     "options": [
+      "Apporte un dessert.",
+      "Apportes un dessert.",
+      "Apporter un dessert.",
+      "Tu apportes dessert un."
+     ],
+     "a": 0,
+     "ex": "الأمر مع tu: apporte.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب عزومة: تعزم صاحبك على العشا، تقول هو يجيب إيه، وتستنى رده.",
+    "hint": "Ça te dit de… ? · Tu es libre… ? · Apporte… · Avec plaisir",
+    "sample": "Salut Karim ! Ça te dit de venir dîner samedi chez moi ? Tu es libre à huit heures ? Apporte un dessert, s'il te plaît. À samedi !",
+    "sampleAr": "أهلاً كريم! تحب تيجي تتعشى السبت عندي؟ فاضي الساعة ٨؟ هات معاك حلو لو سمحت. أشوفك السبت!"
+   }
+  },
+  {
+   "id": "a2-07",
+   "n": 7,
+   "titleAr": "البنك والفلوس",
+   "titleFr": "À la banque",
+   "goal": "تفتح حساب، تسأل عن البطاقة، وتحوّل فلوس.",
+   "situation": {
+    "ar": [
+     "في البنك: un compte (حساب)، un virement (تحويل)، un retrait (سحب)، des frais (مصاريف).",
+     "ولو عايز تسأل عن حاجة ممكنة: est-ce que je peux… ? ولو محتاج توضيح: qu'est-ce que ça veut dire ?"
+    ],
+    "fr": [
+     {
+      "fr": "Je voudrais ouvrir un compte.",
+      "ar": "عايز أفتح حساب."
+     },
+     {
+      "fr": "Est-ce que je peux faire un virement ?",
+      "ar": "أقدر أعمل تحويل؟"
+     },
+     {
+      "fr": "Quels sont les frais ?",
+      "ar": "المصاريف كام؟"
+     },
+     {
+      "fr": "Ma carte ne marche pas.",
+      "ar": "الكارت بتاعي مش شغال."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un compte",
+     "ar": "حساب",
+     "ex": "ouvrir un compte"
+    },
+    {
+     "fr": "un virement",
+     "ar": "تحويل",
+     "ex": "faire un virement"
+    },
+    {
+     "fr": "un retrait",
+     "ar": "سحب",
+     "ex": "un retrait au distributeur"
+    },
+    {
+     "fr": "des frais",
+     "ar": "مصاريف",
+     "ex": "les frais bancaires"
+    },
+    {
+     "fr": "une carte bancaire",
+     "ar": "بطاقة بنكية",
+     "ex": "une carte bancaire"
+    },
+    {
+     "fr": "un guichet",
+     "ar": "شباك",
+     "ex": "au guichet"
+    },
+    {
+     "fr": "signer",
+     "ar": "يوقّع",
+     "ex": "signer un document"
+    },
+    {
+     "fr": "un distributeur",
+     "ar": "ماكينة ATM",
+     "ex": "au distributeur"
+    }
+   ],
+   "grammar": {
+    "titleAr": "السؤال المهذب: est-ce que je peux…",
+    "titleFr": "Est-ce que je peux… ?",
+    "bodyAr": "أسهل طريقة تطلب حاجة في البنك أو أي مكان: Est-ce que je peux + المصدر؟ وللسؤال عن المعنى: Qu'est-ce que ça veut dire ?",
+    "table": [
+     [
+      "السؤال",
+      "المعنى"
+     ],
+     [
+      "Est-ce que je peux ouvrir un compte ?",
+      "أقدر أفتح حساب؟"
+     ],
+     [
+      "Est-ce que je peux payer par carte ?",
+      "أقدر أدفع بالكارت؟"
+     ],
+     [
+      "Qu'est-ce que ça veut dire ?",
+      "ده معناه إيه؟"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Est-ce que je peux faire un virement ?",
+      "ar": "أقدر أعمل تحويل؟"
+     },
+     {
+      "fr": "Qu'est-ce que ça veut dire ?",
+      "ar": "ده معناه إيه؟"
+     },
+     {
+      "fr": "Je voudrais ouvrir un compte.",
+      "ar": "عايز أفتح حساب."
+     },
+     {
+      "fr": "Ma carte ne marche pas.",
+      "ar": "الكارت مش شغال."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-07-q1",
+     "q": "«أقدر أعمل تحويل؟» = ",
+     "options": [
+      "Est-ce que je peux faire un virement ?",
+      "Est-ce que je fais un virement ?",
+      "Je peux un virement faire ?",
+      "Est-ce que je veux un virement ?"
+     ],
+     "a": 0,
+     "ex": "est-ce que je peux + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "a2-07-q2",
+     "q": "التحويل البنكي اسمه:",
+     "options": [
+      "un retrait",
+      "un virement",
+      "un compte",
+      "un guichet"
+     ],
+     "a": 1,
+     "ex": "virement = تحويل.",
+     "ltr": true
+    },
+    {
+     "id": "a2-07-q3",
+     "q": "«الكارت مش شغال» = ",
+     "options": [
+      "Ma carte ne marche pas.",
+      "Ma carte ne marche pas bien.",
+      "Ma carte est cassée pas.",
+      "Ma carte marche ne pas."
+     ],
+     "a": 0,
+     "ex": "ne marche pas = مش شغال.",
+     "ltr": true
+    },
+    {
+     "id": "a2-07-q4",
+     "q": "السحب من الماكينة:",
+     "options": [
+      "un virement",
+      "un retrait",
+      "un compte",
+      "des frais"
+     ],
+     "a": 1,
+     "ex": "retrait = سحب.",
+     "ltr": true
+    },
+    {
+     "id": "a2-07-q5",
+     "q": "«ده معناه إيه؟» = ",
+     "options": [
+      "Qu'est-ce que ça coûte ?",
+      "Qu'est-ce que ça veut dire ?",
+      "Qu'est-ce que c'est ?",
+      "Qui est-ce ?"
+     ],
+     "a": 1,
+     "ex": "ça veut dire = معناه.",
+     "ltr": true
+    },
+    {
+     "id": "a2-07-q6",
+     "q": "المصاريف البنكية اسمها:",
+     "options": [
+      "les frais",
+      "les comptes",
+      "les guichets",
+      "les cartes"
+     ],
+     "a": 0,
+     "ex": "frais = مصاريف.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل في البنك: عايز تفتح حساب، تسأل عن المصاريف، تسأل عن التحويل، وتقول إن الكارت مش شغال.",
+    "hint": "Je voudrais… · Quels sont… ? · Est-ce que je peux… ? · Ma carte…",
+    "sample": "Bonjour, je voudrais ouvrir un compte. Quels sont les frais par mois ? Est-ce que je peux faire un virement depuis mon téléphone ? Et ma carte ne marche pas au distributeur.",
+    "sampleAr": "صباح الخير، عايز أفتح حساب. المصاريف الشهرية كام؟ أقدر أعمل تحويل من الموبايل؟ وكمان الكارت بتاعي مش شغال على الماكينة."
+   }
+  },
+  {
+   "id": "a2-08",
+   "n": 8,
+   "titleAr": "الشكوى",
+   "titleFr": "Se plaindre",
+   "goal": "تشتكي من خدمة أو منتج وتطلب حل.",
+   "situation": {
+    "ar": [
+     "الشكوى في فرنسا بتبدأ بهدوء: excusez-moi, il y a un problème (لو سمحت، فيه مشكلة).",
+     "وبعدها تشرح المشكلة وتطلب حل: je voudrais un remboursement (عايز استرداد) أو un échange."
+    ],
+    "fr": [
+     {
+      "fr": "Excusez-moi, il y a un problème avec ma chambre.",
+      "ar": "لو سمحت، فيه مشكلة في أوضتي."
+     },
+     {
+      "fr": "La climatisation ne marche pas.",
+      "ar": "التكييف مش شغال."
+     },
+     {
+      "fr": "Je voudrais parler au responsable.",
+      "ar": "عايز أكلم المسؤول."
+     },
+     {
+      "fr": "Je voudrais un remboursement.",
+      "ar": "عايز استرداد فلوسي."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un problème",
+     "ar": "مشكلة",
+     "ex": "un problème avec la chambre"
+    },
+    {
+     "fr": "la climatisation",
+     "ar": "التكييف",
+     "ex": "La clim ne marche pas."
+    },
+    {
+     "fr": "le responsable",
+     "ar": "المسؤول",
+     "ex": "parler au responsable"
+    },
+    {
+     "fr": "un remboursement",
+     "ar": "استرداد",
+     "ex": "demander un remboursement"
+    },
+    {
+     "fr": "se plaindre",
+     "ar": "يشتكي",
+     "ex": "se plaindre poliment"
+    },
+    {
+     "fr": "réparer",
+     "ar": "يصلّح",
+     "ex": "réparer la douche"
+    },
+    {
+     "fr": "inacceptable",
+     "ar": "غير مقبول",
+     "ex": "C'est inacceptable."
+    },
+    {
+     "fr": "une solution",
+     "ar": "حل",
+     "ex": "trouver une solution"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الأمر مع الضمائر + الطلب المهذب",
+    "titleFr": "Demander poliment",
+    "bodyAr": "في الشكوى بنستخدم صيغ مهذبة: je voudrais، pourriez-vous… ? (تقدر…؟)، je serais reconnaissant (هكون شاكر). والأهم إنك تفضل هادي: النبرة الهادية بتجيب نتيجة أكتر.",
+    "table": [
+     [
+      "مهذب",
+      "مباشر"
+     ],
+     [
+      "Je voudrais un remboursement.",
+      "Je veux un remboursement."
+     ],
+     [
+      "Pourriez-vous m'aider ?",
+      "Aidez-moi !"
+     ],
+     [
+      "Ce serait possible de changer ?",
+      "Changez la chambre."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Pourriez-vous m'aider ?",
+      "ar": "تقدر تساعدني؟"
+     },
+     {
+      "fr": "Je voudrais parler au responsable.",
+      "ar": "عايز أكلم المسؤول."
+     },
+     {
+      "fr": "Ce serait possible de changer de chambre ?",
+      "ar": "ممكن أغير الأوضة؟"
+     },
+     {
+      "fr": "Je voudrais un remboursement.",
+      "ar": "عايز استرداد."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-08-q1",
+     "q": "«التكييف مش شغال» = ",
+     "options": [
+      "La climatisation ne marche pas.",
+      "La climatisation ne marche pas bien.",
+      "La climatisation est cassé.",
+      "La climatisation n'est pas marché."
+     ],
+     "a": 0,
+     "ex": "ne marche pas = مش شغال.",
+     "ltr": true
+    },
+    {
+     "id": "a2-08-q2",
+     "q": "«عايز استرداد فلوسي» = ",
+     "options": [
+      "Je voudrais un remboursement.",
+      "Je voudrais un échange.",
+      "Je voudrais une réduction.",
+      "Je voudrais une solution."
+     ],
+     "a": 0,
+     "ex": "remboursement = استرداد.",
+     "ltr": true
+    },
+    {
+     "id": "a2-08-q3",
+     "q": "أكثر صيغة مهذبة:",
+     "options": [
+      "Pourriez-vous m'aider ?",
+      "Aidez-moi !",
+      "Tu m'aides.",
+      "Aide-moi."
+     ],
+     "a": 0,
+     "ex": "pourriez-vous = تقدر (مهذب).",
+     "ltr": true
+    },
+    {
+     "id": "a2-08-q4",
+     "q": "المسؤول في المكان اسمه:",
+     "options": [
+      "le responsable",
+      "le remboursement",
+      "le problème",
+      "la solution"
+     ],
+     "a": 0,
+     "ex": "responsable = المسؤول.",
+     "ltr": true
+    },
+    {
+     "id": "a2-08-q5",
+     "q": "بداية الشكوى الصح:",
+     "options": [
+      "Excusez-moi, il y a un problème.",
+      "Vous êtes méchant !",
+      "C'est très mal !",
+      "Je veux parler maintenant !"
+     ],
+     "a": 0,
+     "ex": "البداية الهادية المهذبة.",
+     "ltr": true
+    },
+    {
+     "id": "a2-08-q6",
+     "q": "«ممكن أغير الأوضة؟» = ",
+     "options": [
+      "Ce serait possible de changer de chambre ?",
+      "C'est possible la chambre changer ?",
+      "Je change la chambre possible ?",
+      "Possible de la chambre ?"
+     ],
+     "a": 0,
+     "ex": "ce serait possible de + infinitif.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب شكوى قصيرة في فندق: المشكلة، من إمتى، وتطلب حل مهذب.",
+    "hint": "Excusez-moi, il y a un problème… · depuis… · Pourriez-vous… ?",
+    "sample": "Excusez-moi, il y a un problème avec ma chambre : la climatisation ne marche pas depuis hier soir. Pourriez-vous la réparer ou me changer de chambre ? Merci beaucoup.",
+    "sampleAr": "لو سمحت، فيه مشكلة في أوضتي: التكييف مش شغال من امبارح بالليل. تقدر تصلحه أو تغيّرلي الأوضة؟ شكراً جزيلاً."
+   }
+  },
+  {
+   "id": "a2-09",
+   "n": 9,
+   "titleAr": "الخطط المستقبلية",
+   "titleFr": "Les projets",
+   "goal": "تتكلم عن خططك للفترة الجاية وتاخد قرارات.",
+   "situation": {
+    "ar": [
+     "فيه فرق بين futur proche (aller + مصدر) اللي بتستخدمه للخطط القريبة، و futur simple اللي بيستخدم للخطط الأبعد والوعود.",
+     "futur simple: je parlerai, tu parleras, il parlera… وبيتقال كتير في الإعلانات والوعود."
+    ],
+    "fr": [
+     {
+      "fr": "L'année prochaine, je vais étudier en France.",
+      "ar": "السنة الجاية هدرس في فرنسا."
+     },
+     {
+      "fr": "Un jour, je parlerai français couramment.",
+      "ar": "يوم من الأيام هتكلم فرنساوي بطلاقة."
+     },
+     {
+      "fr": "Je vais chercher un nouveau travail.",
+      "ar": "هدوّر على شغل جديد."
+     },
+     {
+      "fr": "On verra bien.",
+      "ar": "هنشوف."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un projet",
+     "ar": "مشروع / خطة",
+     "ex": "un projet d'avenir"
+    },
+    {
+     "fr": "l'année prochaine",
+     "ar": "السنة الجاية",
+     "ex": "l'année prochaine"
+    },
+    {
+     "fr": "déménager",
+     "ar": "يتنقل",
+     "ex": "déménager à Paris"
+    },
+    {
+     "fr": "chercher",
+     "ar": "يدوّر",
+     "ex": "chercher un travail"
+    },
+    {
+     "fr": "trouver",
+     "ar": "يلاقي",
+     "ex": "trouver un appartement"
+    },
+    {
+     "fr": "espérer",
+     "ar": "يتمنى",
+     "ex": "J'espère réussir."
+    },
+    {
+     "fr": "peut-être",
+     "ar": "يمكن",
+     "ex": "Peut-être l'année prochaine."
+    },
+    {
+     "fr": "un objectif",
+     "ar": "هدف",
+     "ex": "mon objectif"
+    }
+   ],
+   "grammar": {
+    "titleAr": "المستقبل البسيط",
+    "titleFr": "Le futur simple",
+    "bodyAr": "بناخد المصدر ونزوّد النهايات: ai, as, a, ons, ez, ont. مثال parler: je parlerai, tu parleras, il parlera, nous parlerons, vous parlerez, ils parleront.",
+    "table": [
+     [
+      "الضمير",
+      "parler",
+      "être"
+     ],
+     [
+      "je",
+      "parlerai",
+      "serai"
+     ],
+     [
+      "tu",
+      "parleras",
+      "seras"
+     ],
+     [
+      "il/elle",
+      "parlera",
+      "sera"
+     ],
+     [
+      "nous",
+      "parlerons",
+      "serons"
+     ],
+     [
+      "vous",
+      "parlerez",
+      "serez"
+     ],
+     [
+      "ils",
+      "parleront",
+      "seront"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je parlerai français couramment.",
+      "ar": "هتكلم فرنساوي بطلاقة."
+     },
+     {
+      "fr": "Nous déménagerons en septembre.",
+      "ar": "هنتقل في سبتمبر."
+     },
+     {
+      "fr": "Tu trouveras un travail.",
+      "ar": "هتلاقي شغل."
+     },
+     {
+      "fr": "Ils seront là demain.",
+      "ar": "هيبقوا هنا بكرة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-09-q1",
+     "q": "futur simple لـ parler مع je:",
+     "options": [
+      "je parle",
+      "je parlerai",
+      "je vais parler",
+      "je parlais"
+     ],
+     "a": 1,
+     "ex": "المستقبل البسيط: parlerai.",
+     "ltr": true
+    },
+    {
+     "id": "a2-09-q2",
+     "q": "futur simple لـ être مع nous:",
+     "options": [
+      "nous sommes",
+      "nous serons",
+      "nous allons être",
+      "nous étions"
+     ],
+     "a": 1,
+     "ex": "être ← serons.",
+     "ltr": true
+    },
+    {
+     "id": "a2-09-q3",
+     "q": "«السنة الجاية هدرس في فرنسا» = ",
+     "options": [
+      "L'année prochaine, je vais étudier en France.",
+      "L'année dernière, j'ai étudié en France.",
+      "L'année prochaine, j'étudie hier.",
+      "Je vais étudier l'année dernière."
+     ],
+     "a": 0,
+     "ex": "aller + infinitif للخطط.",
+     "ltr": true
+    },
+    {
+     "id": "a2-09-q4",
+     "q": "«هدوّر على شغل جديد» = ",
+     "options": [
+      "Je vais chercher un nouveau travail.",
+      "Je cherche un vieux travail.",
+      "J'ai trouvé un travail.",
+      "Je vais trouver hier."
+     ],
+     "a": 0,
+     "ex": "chercher = يدوّر.",
+     "ltr": true
+    },
+    {
+     "id": "a2-09-q5",
+     "q": "futur simple لـ déménager مع ils:",
+     "options": [
+      "ils déménagent",
+      "ils déménageront",
+      "ils vont déménager",
+      "ils déménageaient"
+     ],
+     "a": 1,
+     "ex": "déménageront.",
+     "ltr": true
+    },
+    {
+     "id": "a2-09-q6",
+     "q": "«هدف» بالفرنساوي:",
+     "options": [
+      "un projet",
+      "un objectif",
+      "un espoir",
+      "une année"
+     ],
+     "a": 1,
+     "ex": "objectif = هدف.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل عن خططك: حاجة السنة الجاية، حاجة بعد سنتين، وحاجة نفسك فيها.",
+    "hint": "L'année prochaine, je vais… · Dans deux ans, je… · J'espère…",
+    "sample": "L'année prochaine, je vais étudier en France. Dans deux ans, je parlerai français couramment. J'espère trouver un bon travail. Peut-être que je déménagerai à Lyon.",
+    "sampleAr": "السنة الجاية هدرس في فرنسا. بعد سنتين هتكلم فرنساوي بطلاقة. بتمنى ألاقي شغل كويس. يمكن أتنقل لليون."
+   }
+  },
+  {
+   "id": "a2-10",
+   "n": 10,
+   "titleAr": "الحكاية بالماضي",
+   "titleFr": "Raconter au passé",
+   "goal": "تحكي قصة أو موقف حصل في الماضي وتوصف الجو وقتها.",
+   "situation": {
+    "ar": [
+     "في الحكايات بنستخدم الماضي المركب للأحداث (j'ai vu) وl'imparfait للوصف والخلفية (il faisait beau).",
+     "الفرق: الماضي المركب = حدث خلص، وl'imparfait = حالة أو وصف مستمر."
+    ],
+    "fr": [
+     {
+      "fr": "Il faisait beau, alors je suis sorti.",
+      "ar": "كان الجو حلو، فنزلت."
+     },
+     {
+      "fr": "J'ai rencontré un ami au café.",
+      "ar": "قابلت صاحب في القهوة."
+     },
+     {
+      "fr": "Nous parlions depuis une heure.",
+      "ar": "كنا بنتكلم من ساعة."
+     },
+     {
+      "fr": "Tout à coup, il a commencé à pleuvoir.",
+      "ar": "فجأة بدأت تمطر."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "tout à coup",
+     "ar": "فجأة",
+     "ex": "Tout à coup, il a plu."
+    },
+    {
+     "fr": "alors",
+     "ar": "فـ / بعدين",
+     "ex": "Il pleuvait, alors je suis rentré."
+    },
+    {
+     "fr": "un souvenir",
+     "ar": "ذكرى",
+     "ex": "un bon souvenir"
+    },
+    {
+     "fr": "raconter",
+     "ar": "يحكي",
+     "ex": "raconter une histoire"
+    },
+    {
+     "fr": "soudain",
+     "ar": "فجأة",
+     "ex": "Soudain, il est parti."
+    },
+    {
+     "fr": "pendant que",
+     "ar": "بينما",
+     "ex": "pendant que je lisais"
+    },
+    {
+     "fr": "ensuite",
+     "ar": "بعدها",
+     "ex": "Ensuite, nous sommes partis."
+    },
+    {
+     "fr": "hier soir",
+     "ar": "امبارح بالليل",
+     "ex": "hier soir"
+    }
+   ],
+   "grammar": {
+    "titleAr": "l'imparfait للوصف",
+    "titleFr": "L'imparfait",
+    "bodyAr": "بنشيل ons من صيغة nous في المضارع ونزوّد: ais, ais, ait, ions, iez, aient. مثال parler: nous parlons ← je parlais, tu parlais, il parlait, nous parlions, vous parliez, ils parlaient.",
+    "table": [
+     [
+      "الضمير",
+      "parler",
+      "être"
+     ],
+     [
+      "je",
+      "parlais",
+      "étais"
+     ],
+     [
+      "tu",
+      "parlais",
+      "étais"
+     ],
+     [
+      "il/elle",
+      "parlait",
+      "était"
+     ],
+     [
+      "nous",
+      "parlions",
+      "étions"
+     ],
+     [
+      "vous",
+      "parliez",
+      "étiez"
+     ],
+     [
+      "ils",
+      "parlaient",
+      "étaient"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Il faisait beau.",
+      "ar": "كان الجو حلو."
+     },
+     {
+      "fr": "Nous parlions au café.",
+      "ar": "كنا بنتكلم في القهوة."
+     },
+     {
+      "fr": "J'étais fatigué.",
+      "ar": "كنت تعبان."
+     },
+     {
+      "fr": "Ils habitaient à Paris.",
+      "ar": "كانوا ساكنين في باريس."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "a2-10-q1",
+     "q": "imparfait لـ parler مع je:",
+     "options": [
+      "je parle",
+      "je parlais",
+      "j'ai parlé",
+      "je parlerai"
+     ],
+     "a": 1,
+     "ex": "imparfait: parlais.",
+     "ltr": true
+    },
+    {
+     "id": "a2-10-q2",
+     "q": "imparfait لـ être مع il:",
+     "options": [
+      "il est",
+      "il était",
+      "il a été",
+      "il sera"
+     ],
+     "a": 1,
+     "ex": "être ← était.",
+     "ltr": true
+    },
+    {
+     "id": "a2-10-q3",
+     "q": "الجملة الصح للوصف:",
+     "options": [
+      "Il faisait beau, alors je suis sorti.",
+      "Il fait beau, alors je suis sorti.",
+      "Il a fait beau, alors je sortais.",
+      "Il fera beau, alors je suis sorti."
+     ],
+     "a": 0,
+     "ex": "الوصف بـ imparfait والحدث بـ passé composé.",
+     "ltr": true
+    },
+    {
+     "id": "a2-10-q4",
+     "q": "«فجأة بدأت تمطر» = ",
+     "options": [
+      "Tout à coup, il a commencé à pleuvoir.",
+      "Tout à coup, il commençait à pleuvoir.",
+      "Soudain, il pleuvra.",
+      "Alors, il pleut."
+     ],
+     "a": 0,
+     "ex": "الحدث المفاجئ بـ passé composé.",
+     "ltr": true
+    },
+    {
+     "id": "a2-10-q5",
+     "q": "«بعدها مشينا» = ",
+     "options": [
+      "Ensuite, nous sommes partis.",
+      "Ensuite, nous partons.",
+      "Avant, nous partions.",
+      "Pendant, nous partirons."
+     ],
+     "a": 0,
+     "ex": "ensuite = بعدها.",
+     "ltr": true
+    },
+    {
+     "id": "a2-10-q6",
+     "q": "imparfait لـ habiter مع ils:",
+     "options": [
+      "ils habitent",
+      "ils habitaient",
+      "ils ont habité",
+      "ils habiteront"
+     ],
+     "a": 1,
+     "ex": "habitaient.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "احكي موقف حصل لك امبارح في ٤ جمل: الجو، المكان، اللي حصل، وإزاي خلص.",
+    "hint": "Il faisait… · J'étais… · Tout à coup… · Ensuite…",
+    "sample": "Hier soir, il faisait froid et j'étais fatigué. J'ai rencontré un ami au café. Nous parlions depuis une heure quand, tout à coup, mon téléphone a sonné. Ensuite, je suis rentré à la maison.",
+    "sampleAr": "امبارح بالليل كان الجو برد وكنت تعبان. قابلت صاحب في القهوة. كنا بنتكلم من ساعة وفجأة التليفون رن. بعدها رجعت البيت."
+   }
+  }
+ ]
+}
