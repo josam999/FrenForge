@@ -1,0 +1,2052 @@
+{
+ "level": "c1",
+ "units": [
+  {
+   "id": "c1-01",
+   "n": 1,
+   "titleAr": "التفاوض",
+   "titleFr": "Négocier",
+   "goal": "تفاوض على شروط عقد أو راتب بلغة دقيقة ومؤدبة.",
+   "situation": {
+    "ar": [
+     "في C1 الشرح بالفرنساوي: on attend de vous de la précision et de la nuance.",
+     "Le vocabulaire de la négociation : une marge de manœuvre, un compromis, une contre-proposition, un point de blocage."
+    ],
+    "fr": [
+     {
+      "fr": "Nous pourrions envisager une marge de manœuvre sur le délai.",
+      "ar": "ممكن نفكر في هامش مرونة في الموعد."
+     },
+     {
+      "fr": "Je vous propose un compromis : moins de volume, même prix.",
+      "ar": "أقترح حل وسط: كمية أقل بنفس السعر."
+     },
+     {
+      "fr": "Sur ce point, nos positions restent éloignées.",
+      "ar": "في النقطة دي، مواقفنا لسه بعيدة."
+     },
+     {
+      "fr": "Si vous acceptiez de revoir le tarif, nous signerions dès demain.",
+      "ar": "لو وافقت تراجع السعر، كنا هنوقّع بكرة."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une marge de manœuvre",
+     "ar": "هامش مرونة",
+     "ex": "avoir une marge de manœuvre"
+    },
+    {
+     "fr": "un compromis",
+     "ar": "حل وسط",
+     "ex": "trouver un compromis"
+    },
+    {
+     "fr": "une contre-proposition",
+     "ar": "اقتراح مضاد",
+     "ex": "faire une contre-proposition"
+    },
+    {
+     "fr": "un point de blocage",
+     "ar": "نقطة خلاف",
+     "ex": "un point de blocage"
+    },
+    {
+     "fr": "revoir à la baisse",
+     "ar": "يخفض",
+     "ex": "revoir le tarif à la baisse"
+    },
+    {
+     "fr": "s'engager",
+     "ar": "يلتزم",
+     "ex": "s'engager sur un délai"
+    },
+    {
+     "fr": "une concession",
+     "ar": "تنازل",
+     "ex": "faire une concession"
+    },
+    {
+     "fr": "aboutir",
+     "ar": "يخلص لنتيجة",
+     "ex": "aboutir à un accord"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الشرط الماضي والتفاوض",
+    "titleFr": "Le conditionnel passé et la nuance",
+    "bodyAr": "Le conditionnel passé exprime une hypothèse non réalisée ou une offre prudente : « si vous acceptiez, nous signerions ». Le conditionnel présent adoucit : « nous pourrions envisager ».",
+    "bodyFr": "Conditionnel présent = prudence et politesse. Conditionnel passé = hypothèse non réalisée. Si + imparfait → conditionnel présent.",
+    "table": [
+     [
+      "Forme",
+      "Effet"
+     ],
+     [
+      "nous pourrions",
+      "prudence"
+     ],
+     [
+      "nous signerions",
+      "engagement conditionnel"
+     ],
+     [
+      "si vous acceptiez",
+      "hypothèse polie"
+     ],
+     [
+      "nous aurions pu",
+      "hypothèse passée"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Nous pourrions envisager un délai plus court.",
+      "ar": "ممكن نفكر في موعد أقصر."
+     },
+     {
+      "fr": "Si vous acceptiez, nous signerions demain.",
+      "ar": "لو وافقت، كنا هنوقّع بكرة."
+     },
+     {
+      "fr": "Nous aurions préféré une autre solution.",
+      "ar": "كنا فضّلنا حل تاني."
+     },
+     {
+      "fr": "Nos positions restent éloignées.",
+      "ar": "مواقفنا لسه بعيدة."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-01-q1",
+     "q": "«لو وافقت، كنا هنوقّع» = ",
+     "options": [
+      "Si vous acceptiez, nous signerions.",
+      "Si vous acceptez, nous signerions.",
+      "Si vous accepteriez, nous signerions.",
+      "Si vous acceptiez, nous signerons."
+     ],
+     "a": 0,
+     "ex": "si + imparfait → conditionnel présent.",
+     "ltr": true
+    },
+    {
+     "id": "c1-01-q2",
+     "q": "«حل وسط» = ",
+     "options": [
+      "un compromis",
+      "une concession de",
+      "une marge",
+      "un point"
+     ],
+     "a": 0,
+     "ex": "compromis.",
+     "ltr": true
+    },
+    {
+     "id": "c1-01-q3",
+     "q": "«هامش مرونة» = ",
+     "options": [
+      "une marge de manœuvre",
+      "une marge de main",
+      "un espace de travail",
+      "une liberté de main"
+     ],
+     "a": 0,
+     "ex": "marge de manœuvre.",
+     "ltr": true
+    },
+    {
+     "id": "c1-01-q4",
+     "q": "«نقطة خلاف» = ",
+     "options": [
+      "un point de blocage",
+      "un point de vue",
+      "un point fort",
+      "un point final"
+     ],
+     "a": 0,
+     "ex": "point de blocage.",
+     "ltr": true
+    },
+    {
+     "id": "c1-01-q5",
+     "q": "التخفيف المهذب: ",
+     "options": [
+      "Nous pourrions envisager…",
+      "Nous exigeons…",
+      "Il faut absolument…",
+      "Vous devez…"
+     ],
+     "a": 0,
+     "ex": "conditionnel = prudence.",
+     "ltr": true
+    },
+    {
+     "id": "c1-01-q6",
+     "q": "«التزام بموعد» = ",
+     "options": [
+      "s'engager sur un délai",
+      "s'engager à un délai",
+      "engager sur le délai",
+      "s'engager un délai"
+     ],
+     "a": 0,
+     "ex": "s'engager sur.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل تفاوض: طلبك، مقابل، نقطة خلاف، وعرض مشروط.",
+    "hint": "Nous pourrions… · Je vous propose… · Sur ce point… · Si vous acceptiez…",
+    "sample": "Nous pourrions envisager un délai de trois semaines. Je vous propose un compromis : moins de volume pour le même prix. Sur le tarif, nos positions restent éloignées. Si vous acceptiez de revoir le prix à la baisse, nous signerions dès demain.",
+    "sampleAr": "ممكن نفكر في موعد تلات أسابيع. أقترح حل وسط: كمية أقل بنفس السعر. في السعر مواقفنا لسه بعيدة. لو وافقت تخفض السعر، كنا هنوقّع بكرة."
+   }
+  },
+  {
+   "id": "c1-02",
+   "n": 2,
+   "titleAr": "الأسلوب والتسجيل",
+   "titleFr": "Registres de langue",
+   "goal": "تفرق بين الأسلوب العامي والرسمي والأدبي وتختار المناسب.",
+   "situation": {
+    "ar": [
+     "Le français a plusieurs registres : familier (bouffer), courant (manger), soutenu (se sustenter). Le choix du registre dépend du contexte et du destinataire.",
+     "À l'écrit professionnel, on évite les tournures familières et les abréviations."
+    ],
+    "fr": [
+     {
+      "fr": "Il a bouffé tout le gâteau.",
+      "ar": "(عامي) كل التورتة كلها."
+     },
+     {
+      "fr": "Il a mangé tout le gâteau.",
+      "ar": "(عادي) أكل التورتة كلها."
+     },
+     {
+      "fr": "Il a consommé l'intégralité du gâteau.",
+      "ar": "(رسمي) استهلك التورتة بالكامل."
+     },
+     {
+      "fr": "Cette formulation est trop familière pour un rapport.",
+      "ar": "الصياغة دي عامية أوي لتقرير."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un registre",
+     "ar": "مستوى اللغة",
+     "ex": "un registre soutenu"
+    },
+    {
+     "fr": "familier",
+     "ar": "عامي",
+     "ex": "un mot familier"
+    },
+    {
+     "fr": "courant",
+     "ar": "عادي / دارج",
+     "ex": "le français courant"
+    },
+    {
+     "fr": "soutenu",
+     "ar": "رسمي / راقٍ",
+     "ex": "un style soutenu"
+    },
+    {
+     "fr": "une tournure",
+     "ar": "تعبير / صياغة",
+     "ex": "une tournure élégante"
+    },
+    {
+     "fr": "une abréviation",
+     "ar": "اختصار",
+     "ex": "éviter les abréviations"
+    },
+    {
+     "fr": "adéquat",
+     "ar": "مناسب",
+     "ex": "un ton adéquat"
+    },
+    {
+     "fr": "formuler",
+     "ar": "يصيغ",
+     "ex": "formuler une demande"
+    }
+   ],
+   "grammar": {
+    "titleAr": "اختيار الأسلوب",
+    "titleFr": "Choisir le registre",
+    "bodyAr": "Le registre se voit à trois niveaux : le lexique (bouffer / manger / consommer), la syntaxe (on n'a pas / nous n'avons pas) et la ponctuation. Un même contenu change de ton selon ces choix.",
+    "bodyFr": "Lexique + syntaxe + ponctuation définissent le registre. À l'écrit formel : pas de « on », pas d'abréviations, pas d'exclamations.",
+    "table": [
+     [
+      "Familier",
+      "Courant",
+      "Soutenu"
+     ],
+     [
+      "bosser",
+      "travailler",
+      "exercer une activité"
+     ],
+     [
+      "y a pas",
+      "il n'y a pas",
+      "il n'existe pas"
+     ],
+     [
+      "du coup",
+      "donc",
+      "par conséquent"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Par conséquent, la décision est reportée.",
+      "ar": "(رسمي) بناءً على ذلك، القرار اتأجل."
+     },
+     {
+      "fr": "Du coup, on reporte.",
+      "ar": "(عامي) فقررنا نأجل."
+     },
+     {
+      "fr": "Nous n'avons pas reçu votre courrier.",
+      "ar": "(رسمي) لم نستلم خطابكم."
+     },
+     {
+      "fr": "On n'a pas eu ta lettre.",
+      "ar": "(عامي) مجاتناش رسالتك."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-02-q1",
+     "q": "أي كلمة من الأسلوب الراقي؟",
+     "options": [
+      "bouffer",
+      "manger",
+      "se sustenter",
+      "bâfrer"
+     ],
+     "a": 2,
+     "ex": "se sustenter = أسلوب راقٍ.",
+     "ltr": true
+    },
+    {
+     "id": "c1-02-q2",
+     "q": "في التقرير الرسمي نستبدل «du coup» بـ:",
+     "options": [
+      "donc / par conséquent",
+      "alors voilà",
+      "et puis",
+      "bref"
+     ],
+     "a": 0,
+     "ex": "par conséquent = رسمي.",
+     "ltr": true
+    },
+    {
+     "id": "c1-02-q3",
+     "q": "«on n'a pas reçu» في الرسمي:",
+     "options": [
+      "Nous n'avons pas reçu.",
+      "On n'a pas reçu.",
+      "Nous avons pas reçu.",
+      "On a pas reçu."
+     ],
+     "a": 0,
+     "ex": "نستخدم nous ونبعد on.",
+     "ltr": true
+    },
+    {
+     "id": "c1-02-q4",
+     "q": "«صياغة مناسبة» = ",
+     "options": [
+      "une formulation adéquate",
+      "une formulation adéquat",
+      "une formules adéquate",
+      "un formule adéquat"
+     ],
+     "a": 0,
+     "ex": "formulation مؤنث ← adéquate.",
+     "ltr": true
+    },
+    {
+     "id": "c1-02-q5",
+     "q": "كلمة «bosser» من أي مستوى؟",
+     "options": [
+      "familier",
+      "soutenu",
+      "littéraire",
+      "administratif"
+     ],
+     "a": 0,
+     "ex": "bosser = عامي.",
+     "ltr": true
+    },
+    {
+     "id": "c1-02-q6",
+     "q": "«يصوغ طلباً» = ",
+     "options": [
+      "formuler une demande",
+      "formuler à une demande",
+      "former une demande",
+      "formuler de demande"
+     ],
+     "a": 0,
+     "ex": "formuler + مفعول مباشر.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب نفس الجملة بثلاثة أساليب: عامي، عادي، رسمي.",
+    "hint": "familier / courant / soutenu",
+    "sample": "Familier : on n'a pas eu le temps, du coup c'est reporté. Courant : nous n'avons pas eu le temps, donc c'est reporté. Soutenu : faute de temps, la décision a été reportée.",
+    "sampleAr": "عامي: مجاناش وقت فاتأجل. عادي: مالحقناش فوقرنا التأجيل. رسمي: نظراً لضيق الوقت، تم تأجيل القرار."
+   }
+  },
+  {
+   "id": "c1-03",
+   "n": 3,
+   "titleAr": "الأسلوب غير المباشر",
+   "titleFr": "Le discours indirect",
+   "goal": "تنقل كلام حد تاني بدقة مع تعديل الأزمنة والضمائر.",
+   "situation": {
+    "ar": [
+     "Le discours indirect au passé impose la concordance des temps : « je viendrai » devient « il a dit qu'il viendrait ».",
+     "Les repères de temps changent aussi : demain → le lendemain, hier → la veille."
+    ],
+    "fr": [
+     {
+      "fr": "Il a dit qu'il viendrait le lendemain.",
+      "ar": "قال إنه هيجي تاني يوم."
+     },
+     {
+      "fr": "Elle a expliqué qu'elle avait déjà terminé.",
+      "ar": "وضّحت إنها خلصت خلاص."
+     },
+     {
+      "fr": "Ils ont demandé si nous étions disponibles.",
+      "ar": "سألوا إذا كنا متاحين."
+     },
+     {
+      "fr": "Il a ajouté qu'il ne pourrait pas attendre.",
+      "ar": "ضاف إنه مش هيقدر يستنى."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "rapporter",
+     "ar": "ينقل",
+     "ex": "rapporter des propos"
+    },
+    {
+     "fr": "le discours indirect",
+     "ar": "الكلام غير المباشر",
+     "ex": "passer au discours indirect"
+    },
+    {
+     "fr": "la concordance des temps",
+     "ar": "توافق الأزمنة",
+     "ex": "la concordance des temps"
+    },
+    {
+     "fr": "le lendemain",
+     "ar": "اليوم التالي",
+     "ex": "le lendemain matin"
+    },
+    {
+     "fr": "la veille",
+     "ar": "اليوم اللي قبله",
+     "ex": "la veille au soir"
+    },
+    {
+     "fr": "ajouter",
+     "ar": "يضيف",
+     "ex": "Il a ajouté que…"
+    },
+    {
+     "fr": "expliquer",
+     "ar": "يوضح",
+     "ex": "Elle a expliqué que…"
+    },
+    {
+     "fr": "demander si",
+     "ar": "يسأل إذا",
+     "ex": "Il a demandé si…"
+    }
+   ],
+   "grammar": {
+    "titleAr": "توافق الأزمنة",
+    "titleFr": "La concordance des temps",
+    "bodyAr": "Quand le verbe introducteur est au passé, les temps reculent : présent → imparfait, futur → conditionnel, passé composé → plus-que-parfait. Les indicateurs changent aussi.",
+    "bodyFr": "présent → imparfait · futur → conditionnel · passé composé → plus-que-parfait · demain → le lendemain · hier → la veille.",
+    "table": [
+     [
+      "Direct",
+      "Indirect au passé"
+     ],
+     [
+      "« Je viendrai »",
+      "il a dit qu'il viendrait"
+     ],
+     [
+      "« J'ai fini »",
+      "il a dit qu'il avait fini"
+     ],
+     [
+      "« Je suis malade »",
+      "il a dit qu'il était malade"
+     ],
+     [
+      "« Demain »",
+      "le lendemain"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Il a dit qu'il viendrait.",
+      "ar": "قال إنه هيجي."
+     },
+     {
+      "fr": "Elle a expliqué qu'elle avait terminé.",
+      "ar": "وضّحت إنها خلصت."
+     },
+     {
+      "fr": "Ils ont demandé si nous étions libres.",
+      "ar": "سألوا إذا كنا فاضيين."
+     },
+     {
+      "fr": "Il a ajouté qu'il ne pourrait pas venir.",
+      "ar": "ضاف إنه مش هيقدر ييجي."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-03-q1",
+     "q": "« Je viendrai » → Il a dit qu'il ___ .",
+     "options": [
+      "viendra",
+      "viendrait",
+      "viendrais",
+      "serait venu"
+     ],
+     "a": 1,
+     "ex": "futur → conditionnel.",
+     "ltr": true
+    },
+    {
+     "id": "c1-03-q2",
+     "q": "« J'ai fini » → Elle a dit qu'elle ___ .",
+     "options": [
+      "a fini",
+      "avait fini",
+      "finirait",
+      "finissait"
+     ],
+     "a": 1,
+     "ex": "passé composé → plus-que-parfait.",
+     "ltr": true
+    },
+    {
+     "id": "c1-03-q3",
+     "q": "« demain » →",
+     "options": [
+      "le lendemain",
+      "hier",
+      "la veille",
+      "ce jour-là"
+     ],
+     "a": 0,
+     "ex": "demain → le lendemain.",
+     "ltr": true
+    },
+    {
+     "id": "c1-03-q4",
+     "q": "« hier » →",
+     "options": [
+      "le lendemain",
+      "la veille",
+      "aujourd'hui",
+      "ce soir"
+     ],
+     "a": 1,
+     "ex": "hier → la veille.",
+     "ltr": true
+    },
+    {
+     "id": "c1-03-q5",
+     "q": "سؤال غير مباشر: Il a demandé ___ nous étions libres.",
+     "options": [
+      "si",
+      "que",
+      "si de",
+      "qu'il"
+     ],
+     "a": 0,
+     "ex": "demander si.",
+     "ltr": true
+    },
+    {
+     "id": "c1-03-q6",
+     "q": "« Je suis malade » → Il a dit qu'il ___ malade.",
+     "options": [
+      "est",
+      "était",
+      "sera",
+      "serait été"
+     ],
+     "a": 1,
+     "ex": "présent → imparfait.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "انقل ٤ جمل قالها زميلك في اجتماع بصيغة غير مباشرة.",
+    "hint": "Il a dit que… · Elle a expliqué que… · Ils ont demandé si…",
+    "sample": "Il a dit qu'il enverrait le rapport le lendemain. Elle a expliqué qu'elle avait déjà prévenu le client. Ils ont demandé si nous étions disponibles vendredi. Il a ajouté qu'il ne pourrait pas assister à la réunion.",
+    "sampleAr": "قال إنه هيبعت التقرير تاني يوم. وضّحت إنها بلّغت العميل خلاص. سألوا إذا كنا متاحين الجمعة. ضاف إنه مش هيقدر يحضر الاجتماع."
+   }
+  },
+  {
+   "id": "c1-04",
+   "n": 4,
+   "titleAr": "التراكيب المؤكدة",
+   "titleFr": "La mise en relief",
+   "goal": "تبرز المعلومة المهمة في جملتك وتغيّر النبرة.",
+   "situation": {
+    "ar": [
+     "Pour mettre en relief, le français utilise « c'est … qui / que », « ce qui … c'est », et la dislocation.",
+     "Ces structures orientent l'attention du lecteur vers l'élément essentiel."
+    ],
+    "fr": [
+     {
+      "fr": "C'est ce dossier qui pose problème.",
+      "ar": "الملف ده هو اللي بيعمل مشكلة."
+     },
+     {
+      "fr": "Ce que je regrette, c'est le délai.",
+      "ar": "اللي بندم عليه هو الموعد."
+     },
+     {
+      "fr": "Ce n'est pas le prix, c'est le principe.",
+      "ar": "مش السعر، ده المبدأ."
+     },
+     {
+      "fr": "Ce dont nous avons besoin, c'est de temps.",
+      "ar": "اللي محتاجينه هو الوقت."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "mettre en relief",
+     "ar": "يبرز",
+     "ex": "mettre en relief un argument"
+    },
+    {
+     "fr": "souligner",
+     "ar": "يشدد على",
+     "ex": "souligner un point"
+    },
+    {
+     "fr": "ce qui",
+     "ar": "اللي (فاعل)",
+     "ex": "ce qui compte"
+    },
+    {
+     "fr": "ce que",
+     "ar": "اللي (مفعول)",
+     "ex": "ce que je veux"
+    },
+    {
+     "fr": "ce dont",
+     "ar": "اللي (بـ de)",
+     "ex": "ce dont j'ai besoin"
+    },
+    {
+     "fr": "un enjeu",
+     "ar": "رهان / أهمية",
+     "ex": "un enjeu majeur"
+    },
+    {
+     "fr": "insister sur",
+     "ar": "يشدد على",
+     "ex": "insister sur un détail"
+    },
+    {
+     "fr": "essentiel",
+     "ar": "أساسي",
+     "ex": "l'essentiel"
+    }
+   ],
+   "grammar": {
+    "titleAr": "c'est… qui / que",
+    "titleFr": "C'est … qui / que",
+    "bodyAr": "« C'est X qui + verbe » quand X est sujet ; « C'est X que + verbe » quand X est objet. « Ce qui / ce que / ce dont … c'est » met en avant une idée.",
+    "bodyFr": "C'est + élément + qui (sujet) / que (objet). Ce qui compte, c'est… · Ce que je veux, c'est… · Ce dont j'ai besoin, c'est…",
+    "table": [
+     [
+      "Structure",
+      "Exemple"
+     ],
+     [
+      "c'est … qui",
+      "C'est lui qui décide."
+     ],
+     [
+      "c'est … que",
+      "C'est ce point que je souligne."
+     ],
+     [
+      "ce qui … c'est",
+      "Ce qui compte, c'est la qualité."
+     ],
+     [
+      "ce dont … c'est",
+      "Ce dont j'ai besoin, c'est de temps."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "C'est ce dossier qui pose problème.",
+      "ar": "الملف ده اللي بيعمل مشكلة."
+     },
+     {
+      "fr": "C'est ce point que je souligne.",
+      "ar": "النقطة دي هي اللي بشدد عليها."
+     },
+     {
+      "fr": "Ce qui compte, c'est la qualité.",
+      "ar": "اللي يهم هو الجودة."
+     },
+     {
+      "fr": "Ce dont nous avons besoin, c'est de temps.",
+      "ar": "اللي محتاجينه هو الوقت."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-04-q1",
+     "q": "اختار: C'est lui ___ décide.",
+     "options": [
+      "que",
+      "qui",
+      "dont",
+      "où"
+     ],
+     "a": 1,
+     "ex": "فاعل ← qui.",
+     "ltr": true
+    },
+    {
+     "id": "c1-04-q2",
+     "q": "اختار: C'est ce point ___ je souligne.",
+     "options": [
+      "qui",
+      "que",
+      "dont",
+      "où"
+     ],
+     "a": 1,
+     "ex": "مفعول ← que.",
+     "ltr": true
+    },
+    {
+     "id": "c1-04-q3",
+     "q": "اختار: ___ j'ai besoin, c'est de temps.",
+     "options": [
+      "Ce que",
+      "Ce qui",
+      "Ce dont",
+      "Ce où"
+     ],
+     "a": 2,
+     "ex": "besoin de ← ce dont.",
+     "ltr": true
+    },
+    {
+     "id": "c1-04-q4",
+     "q": "اختار: ___ compte, c'est la qualité.",
+     "options": [
+      "Ce que",
+      "Ce qui",
+      "Ce dont",
+      "C'est qui"
+     ],
+     "a": 1,
+     "ex": "فاعل ← ce qui.",
+     "ltr": true
+    },
+    {
+     "id": "c1-04-q5",
+     "q": "«يشدد على نقطة» = ",
+     "options": [
+      "insister sur un point",
+      "insister un point",
+      "insister à un point",
+      "insister de un point"
+     ],
+     "a": 0,
+     "ex": "insister sur.",
+     "ltr": true
+    },
+    {
+     "id": "c1-04-q6",
+     "q": "«رهان / أهمية» = ",
+     "options": [
+      "un enjeu",
+      "un relief",
+      "un essentiel",
+      "un souligné"
+     ],
+     "a": 0,
+     "ex": "enjeu.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل تبرز فيها أهم نقطة في موضوع تعرفه.",
+    "hint": "C'est … qui/que · Ce qui compte, c'est… · Ce dont… c'est…",
+    "sample": "C'est le manque de temps qui pose problème dans ce projet. Ce que je regrette, c'est le délai trop court. Ce dont nous avons besoin, c'est d'une semaine de plus. Ce qui compte, c'est la qualité du résultat.",
+    "sampleAr": "قلة الوقت هي اللي بتعمل مشكلة في المشروع ده. اللي بندم عليه هو الموعد القصير. اللي محتاجينه أسبوع زيادة. اللي يهم هو جودة النتيجة."
+   }
+  },
+  {
+   "id": "c1-05",
+   "n": 5,
+   "titleAr": "النبرة والسخرية",
+   "titleFr": "Ironie et sous-entendus",
+   "goal": "تفهم السخرية في الكلام وتستخدمها بأدب.",
+   "situation": {
+    "ar": [
+     "L'ironie française passe souvent par la litote (« ce n'est pas faux ») ou l'antiphrase (« bravo, quel exploit ! »).",
+     "Le contexte et l'intonation changent tout : la même phrase peut être sincère ou ironique."
+    ],
+    "fr": [
+     {
+      "fr": "Ce n'est pas faux.",
+      "ar": "مش غلط (اعتراف حذر)."
+     },
+     {
+      "fr": "Bravo, quel exploit !",
+      "ar": "برافو، إنجاز عظيم! (سخرية)."
+     },
+     {
+      "fr": "Comme c'est étonnant…",
+      "ar": "غريب جداً… (مش مفاجئ خالص)."
+     },
+     {
+      "fr": "Disons que ce n'était pas son meilleur jour.",
+      "ar": "خلينا نقول مكانش أحسن يوم ليه."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "l'ironie",
+     "ar": "السخرية",
+     "ex": "une ironie fine"
+    },
+    {
+     "fr": "une litote",
+     "ar": "تعبير مخفف",
+     "ex": "une litote élégante"
+    },
+    {
+     "fr": "un sous-entendu",
+     "ar": "كلام مبطن",
+     "ex": "un sous-entendu clair"
+    },
+    {
+     "fr": "une antiphrase",
+     "ar": "عكس المعنى",
+     "ex": "une antiphrase ironique"
+    },
+    {
+     "fr": "étonnant",
+     "ar": "مفاجئ",
+     "ex": "Comme c'est étonnant !"
+    },
+    {
+     "fr": "sincère",
+     "ar": "صادق",
+     "ex": "un compliment sincère"
+    },
+    {
+     "fr": "nuancé",
+     "ar": "متوازن",
+     "ex": "un jugement nuancé"
+    },
+    {
+     "fr": "laisser entendre",
+     "ar": "يلمح",
+     "ex": "laisser entendre que…"
+    }
+   ],
+   "grammar": {
+    "titleAr": "التخفيف واللمح",
+    "titleFr": "Litote, euphémisme, sous-entendu",
+    "bodyAr": "La litote dit moins pour suggérer plus (« ce n'est pas mauvais » = c'est bon). L'euphémisme adoucit une réalité dure. Le sous-entendu laisse au lecteur le soin de conclure.",
+    "bodyFr": "Litote : dire moins. Euphémisme : adoucir. Sous-entendu : ne pas dire explicitement.",
+    "table": [
+     [
+      "Figure",
+      "Exemple",
+      "Sens"
+     ],
+     [
+      "litote",
+      "ce n'est pas faux",
+      "c'est plutôt vrai"
+     ],
+     [
+      "euphémisme",
+      "il nous a quittés",
+      "il est mort"
+     ],
+     [
+      "antiphrase",
+      "quel exploit !",
+      "quel échec"
+     ],
+     [
+      "sous-entendu",
+      "disons que…",
+      "je pense le contraire"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Ce n'est pas mauvais.",
+      "ar": "مش وحش (يعني كويس)."
+     },
+     {
+      "fr": "Disons que ce n'était pas son meilleur jour.",
+      "ar": "خلينا نقول مكانش أحسن يوم ليه."
+     },
+     {
+      "fr": "Comme c'est étonnant…",
+      "ar": "غريب جداً… (سخرية)."
+     },
+     {
+      "fr": "Il nous a quittés.",
+      "ar": "رحل عننا (توفى)."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-05-q1",
+     "q": "« Ce n'est pas mauvais » تعني:",
+     "options": [
+      "C'est excellent.",
+      "C'est plutôt bon.",
+      "C'est très mauvais.",
+      "C'est neutre."
+     ],
+     "a": 1,
+     "ex": "litote: نفي الضد = إيجاب مخفف.",
+     "ltr": true
+    },
+    {
+     "id": "c1-05-q2",
+     "q": "« Il nous a quittés » تعني:",
+     "options": [
+      "Il est parti en vacances.",
+      "Il est mort.",
+      "Il a démissionné.",
+      "Il a déménagé."
+     ],
+     "a": 1,
+     "ex": "euphémisme للموت.",
+     "ltr": true
+    },
+    {
+     "id": "c1-05-q3",
+     "q": "« Bravo, quel exploit ! » بعد فشل واضح =",
+     "options": [
+      "un compliment sincère",
+      "une ironie",
+      "une question",
+      "un ordre"
+     ],
+     "a": 1,
+     "ex": "antiphrase ساخرة.",
+     "ltr": true
+    },
+    {
+     "id": "c1-05-q4",
+     "q": "«يلمح إن» = ",
+     "options": [
+      "laisser entendre que",
+      "laisser entendre de",
+      "laisser à entendre",
+      "laisser entendu que"
+     ],
+     "a": 0,
+     "ex": "laisser entendre que.",
+     "ltr": true
+    },
+    {
+     "id": "c1-05-q5",
+     "q": "«حكم متوازن» = ",
+     "options": [
+      "un jugement nuancé",
+      "un jugement nuance",
+      "un jugement nuancer",
+      "un jugement de nuancé"
+     ],
+     "a": 0,
+     "ex": "nuancé صفة.",
+     "ltr": true
+    },
+    {
+     "id": "c1-05-q6",
+     "q": "الـ litote تعني:",
+     "options": [
+      "dire moins pour suggérer plus",
+      "exagérer",
+      "mentir",
+      "répéter"
+     ],
+     "a": 0,
+     "ex": "التقليل للتلميح.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٣ جمل فيها سخرية مهذبة أو تخفيف، واشرح المقصود.",
+    "hint": "litote / euphémisme / antiphrase",
+    "sample": "Disons que la réunion n'était pas la plus utile de l'année. Ce n'est pas faux de dire que le budget est serré. Bravo, quel exploit : trois semaines de retard !",
+    "sampleAr": "خلينا نقول إن الاجتماع مكانش أنفع اجتماع في السنة. مش غلط نقول إن الميزانية مضغوطة. برافو، إنجاز عظيم: تلات أسابيع تأخير!"
+   }
+  },
+  {
+   "id": "c1-06",
+   "n": 6,
+   "titleAr": "المقال والتحليل",
+   "titleFr": "Écrire un article",
+   "goal": "تكتب مقالاً تحليلياً منظم بمقدمة وخاتمة.",
+   "situation": {
+    "ar": [
+     "Un article analytique suit un plan : accroche, problématique, développement en deux ou trois parties, conclusion qui ouvre.",
+     "Les transitions assurent la cohérence : « non seulement… mais encore », « en définitive »."
+    ],
+    "fr": [
+     {
+      "fr": "La question mérite d'être posée.",
+      "ar": "السؤال يستحق إنه يتطرح."
+     },
+     {
+      "fr": "Non seulement le coût augmente, mais encore la qualité baisse.",
+      "ar": "مش بس التكلفة بتزيد، كمان الجودة بتنزل."
+     },
+     {
+      "fr": "En définitive, le modèle actuel montre ses limites.",
+      "ar": "في المحصلة، النموذج الحالي بيبان عليه قصوره."
+     },
+     {
+      "fr": "Reste à savoir si la réforme sera appliquée.",
+      "ar": "يفضل نعرف إذا كان الإصلاح هيتطبق."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une accroche",
+     "ar": "جملة استهلالية",
+     "ex": "une accroche efficace"
+    },
+    {
+     "fr": "une problématique",
+     "ar": "إشكالية",
+     "ex": "formuler une problématique"
+    },
+    {
+     "fr": "un développement",
+     "ar": "عرض",
+     "ex": "un développement structuré"
+    },
+    {
+     "fr": "une transition",
+     "ar": "انتقال",
+     "ex": "une transition fluide"
+    },
+    {
+     "fr": "en définitive",
+     "ar": "في المحصلة",
+     "ex": "En définitive, c'est faux."
+    },
+    {
+     "fr": "une limite",
+     "ar": "حد / قصور",
+     "ex": "les limites du modèle"
+    },
+    {
+     "fr": "reste à savoir",
+     "ar": "يفضل نعرف",
+     "ex": "Reste à savoir si…"
+    },
+    {
+     "fr": "étayer",
+     "ar": "يدعم",
+     "ex": "étayer un argument"
+    }
+   ],
+   "grammar": {
+    "titleAr": "تماسك النص",
+    "titleFr": "La cohérence textuelle",
+    "bodyAr": "La cohérence vient des connecteurs, de la reprise de l'information (pronoms, synonymes) et des transitions entre parties. Un bon article annonce son plan et le rappelle.",
+    "bodyFr": "Connecteurs + reprises + transitions = cohérence. Annoncer le plan, puis le suivre.",
+    "table": [
+     [
+      "Fonction",
+      "Connecteur"
+     ],
+     [
+      "annonce",
+      "dans un premier temps"
+     ],
+     [
+      "ajout",
+      "non seulement… mais encore"
+     ],
+     [
+      "opposition",
+      "or / cependant"
+     ],
+     [
+      "conclusion",
+      "en définitive / en somme"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Dans un premier temps, examinons les chiffres.",
+      "ar": "في البداية، نراجع الأرقام."
+     },
+     {
+      "fr": "Or, la réalité est plus complexe.",
+      "ar": "لكن الواقع أعقد."
+     },
+     {
+      "fr": "Non seulement le coût augmente, mais encore la qualité baisse.",
+      "ar": "مش بس التكلفة بتزيد، كمان الجودة بتنزل."
+     },
+     {
+      "fr": "En définitive, le modèle montre ses limites.",
+      "ar": "في المحصلة، النموذج بيبان عليه قصوره."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-06-q1",
+     "q": "«في المحصلة» = ",
+     "options": [
+      "en définitive",
+      "en début",
+      "en passant",
+      "en effet de"
+     ],
+     "a": 0,
+     "ex": "en définitive.",
+     "ltr": true
+    },
+    {
+     "id": "c1-06-q2",
+     "q": "«مش بس… كمان» = ",
+     "options": [
+      "non seulement… mais encore",
+      "seulement… et",
+      "non… mais pas",
+      "ne pas… mais"
+     ],
+     "a": 0,
+     "ex": "الصيغة الكاملة.",
+     "ltr": true
+    },
+    {
+     "id": "c1-06-q3",
+     "q": "«الإشكالية» = ",
+     "options": [
+      "une problématique",
+      "une accroche",
+      "une limite",
+      "une transition"
+     ],
+     "a": 0,
+     "ex": "problématique.",
+     "ltr": true
+    },
+    {
+     "id": "c1-06-q4",
+     "q": "اختار: ___, la réalité est plus complexe.",
+     "options": [
+      "Or",
+      "Donc",
+      "Ainsi",
+      "Ensuite"
+     ],
+     "a": 0,
+     "ex": "or = لكن (تناقض).",
+     "ltr": true
+    },
+    {
+     "id": "c1-06-q5",
+     "q": "«يدعم حجة» = ",
+     "options": [
+      "étayer un argument",
+      "étayer à un argument",
+      "étayer un argument de",
+      "étayer sur argument"
+     ],
+     "a": 0,
+     "ex": "étayer + مفعول مباشر.",
+     "ltr": true
+    },
+    {
+     "id": "c1-06-q6",
+     "q": "«يفضل نعرف إذا» = ",
+     "options": [
+      "Reste à savoir si",
+      "Reste à savoir que",
+      "Il reste savoir si",
+      "Reste de savoir"
+     ],
+     "a": 0,
+     "ex": "reste à savoir si.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٥ جمل مقال: استهلال، إشكالية، نقطتين، وخلاصة تفتح سؤال.",
+    "hint": "accroche · problématique · non seulement… mais encore · en définitive · reste à savoir",
+    "sample": "Le télétravail s'est installé durablement dans les entreprises françaises. La question mérite d'être posée : est-il vraiment plus efficace ? Non seulement les salariés gagnent du temps, mais encore la charge de travail augmente parfois. En définitive, le modèle actuel montre ses limites. Reste à savoir si les entreprises accepteront de le réformer.",
+    "sampleAr": "الشغل من البيت استقر في الشركات الفرنسية. السؤال يستحق الطرح: هو فعلاً أكتر فاعلية؟ مش بس الموظفين بيوفروا وقت، كمان عبء الشغل بيزيد ساعات. في المحصلة النموذج الحالي بيبان عليه قصوره. يفضل نعرف إذا كانت الشركات هتوافق تصلحه."
+   }
+  },
+  {
+   "id": "c1-07",
+   "n": 7,
+   "titleAr": "النقاش الأكاديمي",
+   "titleFr": "Débat académique",
+   "goal": "تعرض حجة أكاديمية وتنقد مصدراً وتحافظ على الدقة.",
+   "situation": {
+    "ar": [
+     "Dans un débat académique, on distingue les faits des interprétations : « les données suggèrent » n'équivaut pas à « les données prouvent ».",
+     "La critique porte sur la méthode, pas sur la personne."
+    ],
+    "fr": [
+     {
+      "fr": "Les données suggèrent une corrélation, pas une causalité.",
+      "ar": "البيانات بتشير لارتباط، مش سببية."
+     },
+     {
+      "fr": "Cette étude présente un biais méthodologique.",
+      "ar": "الدراسة دي فيها تحيّز منهجي."
+     },
+     {
+      "fr": "L'auteur minimise l'effet des variables sociales.",
+      "ar": "المؤلف بيقلل من تأثير المتغيرات الاجتماعية."
+     },
+     {
+      "fr": "Il convient de nuancer cette conclusion.",
+      "ar": "لازم نتوازن في الاستنتاج ده."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une donnée",
+     "ar": "بيان",
+     "ex": "les données suggèrent"
+    },
+    {
+     "fr": "une corrélation",
+     "ar": "ارتباط",
+     "ex": "une corrélation forte"
+    },
+    {
+     "fr": "la causalité",
+     "ar": "سببية",
+     "ex": "établir une causalité"
+    },
+    {
+     "fr": "un biais",
+     "ar": "تحيّز",
+     "ex": "un biais méthodologique"
+    },
+    {
+     "fr": "nuancer",
+     "ar": "يوازن",
+     "ex": "nuancer une conclusion"
+    },
+    {
+     "fr": "une hypothèse",
+     "ar": "فرضية",
+     "ex": "tester une hypothèse"
+    },
+    {
+     "fr": "un échantillon",
+     "ar": "عينة",
+     "ex": "un échantillon réduit"
+    },
+    {
+     "fr": "significatif",
+     "ar": "ذو دلالة",
+     "ex": "un résultat significatif"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الاحتراز والدقة",
+    "titleFr": "Le degré de certitude",
+    "bodyAr": "La nuance scientifique passe par des verbes modaux : suggérer, indiquer, sembler, laisser penser, contre prouver ou démontrer. On distingue corrélation et causalité.",
+    "bodyFr": "suggérer / indiquer / sembler = prudence. prouver / démontrer = certitude forte. Corrélation ≠ causalité.",
+    "table": [
+     [
+      "Prudence",
+      "Certitude"
+     ],
+     [
+      "les données suggèrent",
+      "les données prouvent"
+     ],
+     [
+      "il semble que",
+      "il est certain que"
+     ],
+     [
+      "cela laisse penser",
+      "cela démontre"
+     ],
+     [
+      "on peut supposer",
+      "on sait"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Les données suggèrent une corrélation.",
+      "ar": "البيانات بتشير لارتباط."
+     },
+     {
+      "fr": "Cette étude présente un biais.",
+      "ar": "الدراسة فيها تحيّز."
+     },
+     {
+      "fr": "Il convient de nuancer cette conclusion.",
+      "ar": "لازم نوازن الاستنتاج."
+     },
+     {
+      "fr": "L'échantillon est trop réduit.",
+      "ar": "العينة صغيرة أوي."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-07-q1",
+     "q": "أكثر تحفظاً:",
+     "options": [
+      "Les données prouvent que…",
+      "Les données suggèrent que…",
+      "Les données démontrent que…",
+      "Il est certain que…"
+     ],
+     "a": 1,
+     "ex": "suggérer = تحفظ.",
+     "ltr": true
+    },
+    {
+     "id": "c1-07-q2",
+     "q": "«ارتباط» ≠",
+     "options": [
+      "corrélation",
+      "causalité",
+      "hypothèse",
+      "échantillon"
+     ],
+     "a": 1,
+     "ex": "corrélation ≠ causalité.",
+     "ltr": true
+    },
+    {
+     "id": "c1-07-q3",
+     "q": "«تحيّز منهجي» = ",
+     "options": [
+      "un biais méthodologique",
+      "un biais de méthode de",
+      "une erreur méthodologique pas",
+      "un échantillon méthodologique"
+     ],
+     "a": 0,
+     "ex": "biais méthodologique.",
+     "ltr": true
+    },
+    {
+     "id": "c1-07-q4",
+     "q": "«لازم نوازن» = ",
+     "options": [
+      "Il convient de nuancer",
+      "Il convient nuancer",
+      "Il faut nuançons",
+      "Il convient de nuance"
+     ],
+     "a": 0,
+     "ex": "il convient de + infinitif.",
+     "ltr": true
+    },
+    {
+     "id": "c1-07-q5",
+     "q": "«نتيجة ذات دلالة» = ",
+     "options": [
+      "un résultat significatif",
+      "un résultat significative",
+      "un résultat de sens",
+      "un résultat signifiant"
+     ],
+     "a": 0,
+     "ex": "significatif مع مذكر.",
+     "ltr": true
+    },
+    {
+     "id": "c1-07-q6",
+     "q": "«عينة صغيرة» = ",
+     "options": [
+      "un échantillon réduit",
+      "un échantillon réduite",
+      "une échantillon réduit",
+      "un échantillon de réduit"
+     ],
+     "a": 0,
+     "ex": "échantillon مذكر.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل نقد علمي: ما تقوله البيانات، ما لا تقوله، تحفظك، والخلاصة.",
+    "hint": "Les données suggèrent… · Elles ne prouvent pas… · Il convient de…",
+    "sample": "Les données suggèrent une corrélation entre le télétravail et la productivité. Elles ne prouvent pas pour autant une causalité directe. L'échantillon reste réduit et présente un biais méthodologique. Il convient donc de nuancer cette conclusion.",
+    "sampleAr": "البيانات بتشير لارتباط بين الشغل من البيت والإنتاجية. لكنها مش بتثبت سببية مباشرة. العينة صغيرة وفيها تحيّز منهجي. فلازم نوازن الاستنتاج."
+   }
+  },
+  {
+   "id": "c1-08",
+   "n": 8,
+   "titleAr": "الكتابة الإدارية المتقدمة",
+   "titleFr": "Rédiger une note",
+   "goal": "تكتب مذكرة إدارية موجزة تخدم القرار.",
+   "situation": {
+    "ar": [
+     "Une note administrative va droit au but : contexte, constat, options, recommandation.",
+     "Elle évite les formules inutiles et hiérarchise l'information."
+    ],
+    "fr": [
+     {
+      "fr": "La présente note a pour objet de…",
+      "ar": "المذكرة دي هدفها…"
+     },
+     {
+      "fr": "Trois options sont envisageables.",
+      "ar": "فيه تلات خيارات ممكنة."
+     },
+     {
+      "fr": "À titre de comparaison, l'option B est plus rapide.",
+      "ar": "للمقارنة، الخيار B أسرع."
+     },
+     {
+      "fr": "Je recommande l'option B.",
+      "ar": "أنا أوصي بالخيار B."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une note",
+     "ar": "مذكرة",
+     "ex": "une note de service"
+    },
+    {
+     "fr": "avoir pour objet de",
+     "ar": "هدفها",
+     "ex": "La note a pour objet de…"
+    },
+    {
+     "fr": "un constat",
+     "ar": "معاينة / واقع",
+     "ex": "le constat est clair"
+    },
+    {
+     "fr": "une option",
+     "ar": "خيار",
+     "ex": "trois options"
+    },
+    {
+     "fr": "une recommandation",
+     "ar": "توصية",
+     "ex": "une recommandation finale"
+    },
+    {
+     "fr": "à titre de comparaison",
+     "ar": "للمقارنة",
+     "ex": "À titre de comparaison…"
+    },
+    {
+     "fr": "hiérarchiser",
+     "ar": "يرتب بالأولوية",
+     "ex": "hiérarchiser les priorités"
+    },
+    {
+     "fr": "concis",
+     "ar": "موجز",
+     "ex": "un style concis"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الأسلوب الموجز",
+    "titleFr": "Le style concis",
+    "bodyAr": "Pour être concis : phrases courtes, verbes à l'actif, pas de double négation, une idée par paragraphe. La note se termine par une recommandation explicite.",
+    "bodyFr": "Phrases courtes · voix active · une idée par paragraphe · recommandation finale explicite.",
+    "table": [
+     [
+      "Éviter",
+      "Préférer"
+     ],
+     [
+      "il est à noter que",
+      "notons que / rien"
+     ],
+     [
+      "dans le but de",
+      "pour"
+     ],
+     [
+      "il convient de souligner le fait que",
+      "soulignons que"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "La note a pour objet de comparer trois options.",
+      "ar": "المذكرة هدفها مقارنة تلات خيارات."
+     },
+     {
+      "fr": "Trois options sont envisageables.",
+      "ar": "فيه تلات خيارات ممكنة."
+     },
+     {
+      "fr": "Je recommande l'option B.",
+      "ar": "أنا أوصي بالخيار B."
+     },
+     {
+      "fr": "Le constat est clair.",
+      "ar": "الواقع واضح."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-08-q1",
+     "q": "«هدف المذكرة هو» = ",
+     "options": [
+      "La note a pour objet de…",
+      "La note est objet de…",
+      "La note a objet…",
+      "La note pour objet est…"
+     ],
+     "a": 0,
+     "ex": "avoir pour objet de.",
+     "ltr": true
+    },
+    {
+     "id": "c1-08-q2",
+     "q": "«للمقارنة» = ",
+     "options": [
+      "à titre de comparaison",
+      "en titre de comparaison",
+      "au titre comparaison",
+      "pour titre de comparaison"
+     ],
+     "a": 0,
+     "ex": "à titre de comparaison.",
+     "ltr": true
+    },
+    {
+     "id": "c1-08-q3",
+     "q": "أكثر إيجازاً:",
+     "options": [
+      "dans le but de",
+      "pour",
+      "afin de pouvoir",
+      "de manière à"
+     ],
+     "a": 1,
+     "ex": "pour = أقصر.",
+     "ltr": true
+    },
+    {
+     "id": "c1-08-q4",
+     "q": "«توصية» = ",
+     "options": [
+      "une recommandation",
+      "un constat",
+      "une option",
+      "une note"
+     ],
+     "a": 0,
+     "ex": "recommandation.",
+     "ltr": true
+    },
+    {
+     "id": "c1-08-q5",
+     "q": "«ترتيب الأولويات» = ",
+     "options": [
+      "hiérarchiser les priorités",
+      "hiérarchiser des priorités de",
+      "hiérarchie les priorités",
+      "hiérarchiser à priorités"
+     ],
+     "a": 0,
+     "ex": "hiérarchiser + مفعول.",
+     "ltr": true
+    },
+    {
+     "id": "c1-08-q6",
+     "q": "«خيارات ممكنة» = ",
+     "options": [
+      "des options envisageables",
+      "des options envisageable",
+      "des option envisageables",
+      "des options de envisageables"
+     ],
+     "a": 0,
+     "ex": "جمع ← envisageables.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب مذكرة قصيرة: هدف، واقع، خيارين، وتوصية.",
+    "hint": "La note a pour objet de… · Le constat… · Deux options… · Je recommande…",
+    "sample": "La note a pour objet de comparer deux prestataires pour la traduction du site. Le constat est clair : le délai est trop court pour une seule équipe. Deux options sont envisageables : un prestataire unique ou deux équipes en parallèle. Je recommande la seconde option, plus rapide malgré un coût supérieur.",
+    "sampleAr": "المذكرة هدفها مقارنة مزوّدين لترجمة الموقع. الواقع واضح: الموعد قصير على فريق واحد. فيه خيارين: مزوّد واحد أو فريقين بالتوازي. أوصي بالتاني، أسرع رغم تكلفته الأعلى."
+   }
+  },
+  {
+   "id": "c1-09",
+   "n": 9,
+   "titleAr": "الثقافة والمراجع",
+   "titleFr": "Références culturelles",
+   "goal": "تفهم الإشارات الثقافية في الكلام الفرنسي وتستخدمها.",
+   "situation": {
+    "ar": [
+     "La conversation française est pleine de références : « le fameux… », « comme dit l'adage », des expressions figées héritées de l'histoire ou de la littérature.",
+     "Les connaître permet de comprendre l'humour et les sous-entendus."
+    ],
+    "fr": [
+     {
+      "fr": "Comme dit l'adage, mieux vaut tard que jamais.",
+      "ar": "زي ما المثل بيقول: أحسن متأخر من أبداً."
+     },
+     {
+      "fr": "C'est un peu le talon d'Achille du projet.",
+      "ar": "ده كعب أخيل المشروع (نقطة ضعفه)."
+     },
+     {
+      "fr": "Il a joué les Cassandre.",
+      "ar": "عمل دور المتشائم اللي محدش بيسمعه."
+     },
+     {
+      "fr": "Tout ça, c'est de l'eau sous les ponts.",
+      "ar": "كل ده مية تحت الكوبري (انتهى)."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un adage",
+     "ar": "مثل / مقولة",
+     "ex": "comme dit l'adage"
+    },
+    {
+     "fr": "une expression figée",
+     "ar": "تعبير ثابت",
+     "ex": "une expression figée"
+    },
+    {
+     "fr": "un proverbe",
+     "ar": "مثل شعبي",
+     "ex": "un vieux proverbe"
+    },
+    {
+     "fr": "une allusion",
+     "ar": "تلميح",
+     "ex": "une allusion littéraire"
+    },
+    {
+     "fr": "un mythe",
+     "ar": "أسطورة",
+     "ex": "un mythe grec"
+    },
+    {
+     "fr": "une référence",
+     "ar": "مرجع / إشارة",
+     "ex": "une référence culturelle"
+    },
+    {
+     "fr": "figuré",
+     "ar": "مجازي",
+     "ex": "au sens figuré"
+    },
+    {
+     "fr": "littéral",
+     "ar": "حرفي",
+     "ex": "au sens littéral"
+    }
+   ],
+   "grammar": {
+    "titleAr": "المعنى المجازي",
+    "titleFr": "Sens propre et sens figuré",
+    "bodyAr": "Beaucoup d'expressions ont un sens figuré : « casser les pieds » (يضايق) n'a rien à voir avec les pieds. Le contexte indique le sens.",
+    "bodyFr": "Sens propre = littéral. Sens figuré = imagé. Les expressions figées ne se modifient pas.",
+    "table": [
+     [
+      "Expression",
+      "Sens figuré"
+     ],
+     [
+      "casser les pieds",
+      "ennuyer"
+     ],
+     [
+      "coûter les yeux de la tête",
+      "être très cher"
+     ],
+     [
+      "tomber dans les pommes",
+      "s'évanouir"
+     ],
+     [
+      "avoir le bras long",
+      "avoir de l'influence"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Ce projet coûte les yeux de la tête.",
+      "ar": "المشروع ده غالي جداً."
+     },
+     {
+      "fr": "Il m'a cassé les pieds toute la réunion.",
+      "ar": "ضايقني طول الاجتماع."
+     },
+     {
+      "fr": "C'est son talon d'Achille.",
+      "ar": "دي نقطة ضعفه."
+     },
+     {
+      "fr": "C'est de l'eau sous les ponts.",
+      "ar": "دي حاجة عدّت وخلصت."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-09-q1",
+     "q": "« coûter les yeux de la tête » =",
+     "options": [
+      "être très cher",
+      "être gratuit",
+      "être dangereux",
+      "être inutile"
+     ],
+     "a": 0,
+     "ex": "غالي جداً.",
+     "ltr": true
+    },
+    {
+     "id": "c1-09-q2",
+     "q": "« tomber dans les pommes » =",
+     "options": [
+      "tomber par terre",
+      "s'évanouir",
+      "manger trop",
+      "se fâcher"
+     ],
+     "a": 1,
+     "ex": "يغمى عليه.",
+     "ltr": true
+    },
+    {
+     "id": "c1-09-q3",
+     "q": "« le talon d'Achille » =",
+     "options": [
+      "le point fort",
+      "le point faible",
+      "le début",
+      "la fin"
+     ],
+     "a": 1,
+     "ex": "نقطة الضعف.",
+     "ltr": true
+    },
+    {
+     "id": "c1-09-q4",
+     "q": "« comme dit l'adage » =",
+     "options": [
+      "comme dit le proverbe",
+      "comme dit la loi",
+      "comme dit l'auteur",
+      "comme dit le journal"
+     ],
+     "a": 0,
+     "ex": "adage = مثل.",
+     "ltr": true
+    },
+    {
+     "id": "c1-09-q5",
+     "q": "« بالمعنى المجازي » = ",
+     "options": [
+      "au sens figuré",
+      "au sens littéral",
+      "au sens propre",
+      "au sens direct"
+     ],
+     "a": 0,
+     "ex": "sens figuré.",
+     "ltr": true
+    },
+    {
+     "id": "c1-09-q6",
+     "q": "« casser les pieds » =",
+     "options": [
+      "marcher sur les pieds",
+      "ennuyer",
+      "blesser",
+      "courir"
+     ],
+     "a": 1,
+     "ex": "يضايق.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٣ جمل تستخدم فيها تعبيرات مجازية فرنسية في سياق شغل.",
+    "hint": "coûter les yeux de la tête · casser les pieds · talon d'Achille",
+    "sample": "Ce logiciel coûte les yeux de la tête, mais il fait le travail. Mon collègue m'a cassé les pieds avec ses questions pendant la réunion. Le vrai talon d'Achille du projet, c'est le délai.",
+    "sampleAr": "البرنامج ده غالي جداً، بس بيشتغل. زميلي ضايقني بأسئلته طول الاجتماع. نقطة الضعف الحقيقية في المشروع هي الموعد."
+   }
+  },
+  {
+   "id": "c1-10",
+   "n": 10,
+   "titleAr": "الخطابة والإقناع",
+   "titleFr": "Argumenter à l'oral",
+   "goal": "تلقي حجة شفهية مقنعة وتتعامل مع الاعتراضات.",
+   "situation": {
+    "ar": [
+     "À l'oral, l'argumentation repose sur la structure, le rythme et la gestion des objections : « vous me direz que… » puis réfutation.",
+     "On annonce, on développe, on conclut, et on invite aux questions."
+    ],
+    "fr": [
+     {
+      "fr": "Vous me direz que le coût est élevé ; j'y répondrai que…",
+      "ar": "هتقولي إن التكلفة عالية؛ هرد إن…"
+     },
+     {
+      "fr": "Permettez-moi d'insister sur un point.",
+      "ar": "اسمح لي أشدّد على نقطة."
+     },
+     {
+      "fr": "En résumé, trois arguments plaident en faveur de cette solution.",
+      "ar": "باختصار، تلات حجج بتدعم الحل ده."
+     },
+     {
+      "fr": "Je suis à votre disposition pour les questions.",
+      "ar": "أنا متاح للأسئلة."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "réfuter",
+     "ar": "يدحض",
+     "ex": "réfuter un argument"
+    },
+    {
+     "fr": "une objection",
+     "ar": "اعتراض",
+     "ex": "répondre à une objection"
+    },
+    {
+     "fr": "permettre",
+     "ar": "يسمح",
+     "ex": "Permettez-moi de…"
+    },
+    {
+     "fr": "plaider en faveur de",
+     "ar": "يدعم",
+     "ex": "plaider en faveur d'une solution"
+    },
+    {
+     "fr": "en résumé",
+     "ar": "باختصار",
+     "ex": "En résumé, c'est possible."
+    },
+    {
+     "fr": "à votre disposition",
+     "ar": "تحت أمرك",
+     "ex": "Je suis à votre disposition."
+    },
+    {
+     "fr": "un auditoire",
+     "ar": "جمهور مستمع",
+     "ex": "convaincre un auditoire"
+    },
+    {
+     "fr": "convaincre",
+     "ar": "يقنع",
+     "ex": "convaincre l'équipe"
+    }
+   ],
+   "grammar": {
+    "titleAr": "الاعتراض والرد",
+    "titleFr": "Concéder puis réfuter",
+    "bodyAr": "La concession précède la réfutation : « certes… mais », « vous me direz que… or… », « il est vrai que… toutefois… ». Cela montre l'écoute et renforce l'argument.",
+    "bodyFr": "Certes… mais · Il est vrai que… toutefois… · Vous me direz que… j'y répondrai que…",
+    "table": [
+     [
+      "Concession",
+      "Réfutation"
+     ],
+     [
+      "certes",
+      "mais"
+     ],
+     [
+      "il est vrai que",
+      "toutefois"
+     ],
+     [
+      "vous me direz que",
+      "j'y répondrai que"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Certes, le coût est élevé, mais le retour est rapide.",
+      "ar": "صحيح التكلفة عالية، بس العائد سريع."
+     },
+     {
+      "fr": "Vous me direz que c'est risqué ; j'y répondrai que l'inaction l'est davantage.",
+      "ar": "هتقولي فيه خطر؛ هرد إن عدم التحرك أخطر."
+     },
+     {
+      "fr": "Permettez-moi d'insister.",
+      "ar": "اسمح لي أشدّد."
+     },
+     {
+      "fr": "Trois arguments plaident en faveur de cette solution.",
+      "ar": "تلات حجج بتدعم الحل ده."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "c1-10-q1",
+     "q": "«يدحض حجة» = ",
+     "options": [
+      "réfuter un argument",
+      "réfuter à un argument",
+      "refuser un argument",
+      "réfuter de argument"
+     ],
+     "a": 0,
+     "ex": "réfuter + مفعول.",
+     "ltr": true
+    },
+    {
+     "id": "c1-10-q2",
+     "q": "«اسمح لي» = ",
+     "options": [
+      "Permettez-moi de…",
+      "Permettez-moi…",
+      "Permettez à moi…",
+      "Permettez de moi…"
+     ],
+     "a": 0,
+     "ex": "permettre à qqn de.",
+     "ltr": true
+    },
+    {
+     "id": "c1-10-q3",
+     "q": "التسلسل المنطقي:",
+     "options": [
+      "concession puis réfutation",
+      "réfutation puis concession",
+      "objection seule",
+      "conclusion seule"
+     ],
+     "a": 0,
+     "ex": "اعتراف بعدها رد.",
+     "ltr": true
+    },
+    {
+     "id": "c1-10-q4",
+     "q": "«باختصار» = ",
+     "options": [
+      "en résumé",
+      "en somme de",
+      "au résumé",
+      "pour résume"
+     ],
+     "a": 0,
+     "ex": "en résumé.",
+     "ltr": true
+    },
+    {
+     "id": "c1-10-q5",
+     "q": "«تحت أمرك» = ",
+     "options": [
+      "à votre disposition",
+      "à votre service de",
+      "dans votre disposition",
+      "pour votre disposition"
+     ],
+     "a": 0,
+     "ex": "à votre disposition.",
+     "ltr": true
+    },
+    {
+     "id": "c1-10-q6",
+     "q": "«تدعم حل» = ",
+     "options": [
+      "plaider en faveur d'une solution",
+      "plaider une solution en faveur",
+      "plaider pour faveur",
+      "plaider de solution"
+     ],
+     "a": 0,
+     "ex": "plaider en faveur de.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل خطاب إقناع: فكرتك، اعتراض متوقع، ردك، وخلاصة.",
+    "hint": "Vous me direz que… · J'y répondrai que… · Certes… mais… · En résumé…",
+    "sample": "Je propose de réduire le nombre de réunions hebdomadaires. Vous me direz que cela nuit à la coordination ; j'y répondrai que la coordination passe aussi par l'écrit. Certes, le changement demande un effort initial, mais le gain de temps est immédiat. En résumé, trois arguments plaident en faveur de cette solution.",
+    "sampleAr": "أقترح تقليل الاجتماعات الأسبوعية. هتقولي ده بيأثر على التنسيق؛ هرد إن التنسيق بيمشي بالكتابة كمان. صحيح التغيير محتاج مجهود في الأول، بس توفير الوقت فوري. باختصار، تلات حجج بتدعم الحل ده."
+   }
+  }
+ ]
+}
