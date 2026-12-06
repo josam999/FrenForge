@@ -57,7 +57,18 @@ async function loadLevel(id) {
   if (!courseCache[id]) courseCache[id] = await getJSON('content/' + id + '.json');
   return courseCache[id];
 }
-async function loadAudioIndex() { try { AUDIO = await getJSON('audio/index.json'); } catch (e) { AUDIO = {}; } }
+async function loadAudioIndex() {
+  try {
+    const idx = await getJSON('audio/index.json');
+    if (idx && idx.levels) {
+      const out = {};
+      await Promise.all(Object.keys(idx.levels).map(async lv => {
+        try { const part = await getJSON(idx.levels[lv]); Object.assign(out, part); } catch (e) {}
+      }));
+      AUDIO = out;
+    } else { AUDIO = idx || {}; }
+  } catch (e) { AUDIO = {}; }
+}
 
 /* ---------------- audio ---------------- */
 const player = new Audio();
