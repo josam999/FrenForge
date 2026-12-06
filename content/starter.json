@@ -1,0 +1,2091 @@
+{
+ "level": "starter",
+ "units": [
+  {
+   "id": "starter-01",
+   "n": 1,
+   "titleAr": "التحيات",
+   "titleFr": "Bonjour !",
+   "goal": "تسلّم وتودّع بالفرنساوي في الوقت الصح وبالأدب الصح.",
+   "situation": {
+    "ar": [
+     "أول حاجة هتحتاجها في فرنسا إنك تسلّم. الفرنساويين بيسلّموا بكلمة bonjour من الصبح لحد المغرب، وبعد المغرب bonsoir.",
+     "مع أصحابك تقدر تقول salut، لكن مع غريب أو في محل أو مع حد أكبر منك لازم bonjour. الكلمة القصيرة دي بتفرق كتير في انطباع الناس عنك."
+    ],
+    "fr": [
+     {
+      "fr": "Bonjour, madame.",
+      "ar": "صباح الخير يا سيدتي."
+     },
+     {
+      "fr": "Bonsoir, monsieur.",
+      "ar": "مساء الخير يا سيدي."
+     },
+     {
+      "fr": "Salut, Marie ! Ça va ?",
+      "ar": "أهلاً يا ماري، إيه الأخبار؟"
+     },
+     {
+      "fr": "Au revoir et bonne journée.",
+      "ar": "مع السلامة ونهارك سعيد."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "bonjour",
+     "ar": "صباح الخير / نهارك سعيد",
+     "ex": "Bonjour, madame."
+    },
+    {
+     "fr": "bonsoir",
+     "ar": "مساء الخير",
+     "ex": "Bonsoir, monsieur."
+    },
+    {
+     "fr": "salut",
+     "ar": "أهلاً (غير رسمي)",
+     "ex": "Salut, ça va ?"
+    },
+    {
+     "fr": "au revoir",
+     "ar": "مع السلامة",
+     "ex": "Au revoir et à demain."
+    },
+    {
+     "fr": "merci",
+     "ar": "شكراً",
+     "ex": "Merci beaucoup."
+    },
+    {
+     "fr": "s'il vous plaît",
+     "ar": "لو سمحت (رسمي)",
+     "ex": "Un café, s'il vous plaît."
+    },
+    {
+     "fr": "excusez-moi",
+     "ar": "لو سمحت / آسف",
+     "ex": "Excusez-moi, madame."
+    },
+    {
+     "fr": "oui / non",
+     "ar": "أيوه / لأ",
+     "ex": "Oui, merci."
+    }
+   ],
+   "grammar": {
+    "titleAr": "tu ولا vous؟",
+    "titleFr": "Tu ou vous ?",
+    "bodyAr": "الفرنساوي فيه طريقتين تقول بيهم «انت». tu مع الأصحاب والعيلة والأطفال، و vous مع الغرب وفي الشغل والرسمي، وكمان مع أكتر من شخص. لو مش متأكد، استخدم vous: أأمن ومحترم.",
+    "bodyFr": "tu = familier · vous = poli, et aussi pour plusieurs personnes",
+    "examples": [
+     {
+      "fr": "Comment vas-tu ?",
+      "ar": "إيه أخبارك؟ (لصاحبك)"
+     },
+     {
+      "fr": "Comment allez-vous ?",
+      "ar": "إيه أخبارك؟ (رسمي)"
+     },
+     {
+      "fr": "Tu es français ?",
+      "ar": "انت فرنساوي؟"
+     },
+     {
+      "fr": "Vous êtes madame Dupont ?",
+      "ar": "حضرتك مدام دوبون؟"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "انت واقف عند بائعة في محل، تسلم عليها تقول إيه؟",
+     "options": [
+      "Bonjour, madame.",
+      "Salut, madame.",
+      "Bonne nuit, madame.",
+      "Merci, madame."
+     ],
+     "a": 0,
+     "ex": "مع الغرب في محل بنقول bonjour. salut للأصحاب بس، وbonne nuit قبل النوم.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "صاحبك في الجامعة، تسلم عليه إزاي؟",
+     "options": [
+      "Bonjour, monsieur.",
+      "Salut, ça va ?",
+      "Au revoir.",
+      "Excusez-moi."
+     ],
+     "a": 1,
+     "ex": "مع الصاحب بنستخدم salut، و«ça va ?» يعني إيه الأخبار.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "خلصت شغلك في محل وخرجت، تقول إيه؟",
+     "options": [
+      "Bonjour.",
+      "Merci, au revoir.",
+      "Salut, madame.",
+      "S'il vous plaît."
+     ],
+     "a": 1,
+     "ex": "بنشكر ونودّع في نفس الجملة: merci, au revoir.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "عايز تشكر حد بجد، الأنسب تقول:",
+     "options": [
+      "Pardon.",
+      "Merci beaucoup.",
+      "Salut.",
+      "Non, merci."
+     ],
+     "a": 1,
+     "ex": "merci = شكراً، وbeaucoup = جداً، فتبقى «شكراً جزيلاً».",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "عايز تلفت نظر حد في الشارع بأدب:",
+     "options": [
+      "Excusez-moi.",
+      "Merci.",
+      "Bonsoir.",
+      "Oui."
+     ],
+     "a": 0,
+     "ex": "excusez-moi هي الكلمة اللي بتفتح بيها كلام مع غريب.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "الساعة ٩ بالليل ودخلت مطعم، تسلم إزاي؟",
+     "options": [
+      "Bonjour.",
+      "Bonsoir.",
+      "Bonne nuit.",
+      "Salut."
+     ],
+     "a": 1,
+     "ex": "بعد المغرب بنقول bonsoir. bonne nuit قبل النوم بس.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب سطرين: سلّم على شخص رسمي، ثم على صاحبك، واستخدم merci و s'il vous plaît.",
+    "hint": "استخدم bonjour مع الرسمي وsalut مع الصاحب.",
+    "sample": "Bonjour, madame. Excusez-moi, un café s'il vous plaît. Merci beaucoup, au revoir ! Salut, Karim, ça va ?",
+    "sampleAr": "صباح الخير يا سيدتي. لو سمحت، قهوة. شكراً جزيلاً، مع السلامة! أهلاً كريم، إيه الأخبار؟"
+   }
+  },
+  {
+   "id": "starter-02",
+   "n": 2,
+   "titleAr": "التعريف بالنفس",
+   "titleFr": "Je m'appelle…",
+   "goal": "تعرّف نفسك في تلات جمل: اسمك، جنسيتك، وسكنك.",
+   "situation": {
+    "ar": [
+     "لما تقابل حد أول مرة، التعريف بيبقى قصير ومحدد: اسمك، انت منين، وبتسكن فين.",
+     "كلمة enchanté معناها «تشرّفت»، والراجل بيقولها زي ما هي، والست بتقول enchantée بنفس النطق تقريباً."
+    ],
+    "fr": [
+     {
+      "fr": "Bonjour, je m'appelle Youssef.",
+      "ar": "صباح الخير، اسمي يوسف."
+     },
+     {
+      "fr": "Je suis égyptien.",
+      "ar": "أنا مصري."
+     },
+     {
+      "fr": "J'habite au Caire.",
+      "ar": "أنا ساكن في القاهرة."
+     },
+     {
+      "fr": "Enchanté !",
+      "ar": "تشرّفت!"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "je m'appelle…",
+     "ar": "اسمي…",
+     "ex": "Je m'appelle Youssef."
+    },
+    {
+     "fr": "je suis…",
+     "ar": "أنا…",
+     "ex": "Je suis égyptien."
+    },
+    {
+     "fr": "j'habite à…",
+     "ar": "أنا ساكن في…",
+     "ex": "J'habite à Paris."
+    },
+    {
+     "fr": "enchanté",
+     "ar": "تشرّفت",
+     "ex": "Enchanté, madame."
+    },
+    {
+     "fr": "Comment tu t'appelles ?",
+     "ar": "اسمك إيه؟",
+     "ex": "Comment tu t'appelles ?"
+    },
+    {
+     "fr": "un prénom",
+     "ar": "الاسم الأول",
+     "ex": "Mon prénom, c'est Youssef."
+    },
+    {
+     "fr": "un nom",
+     "ar": "اسم العيلة",
+     "ex": "Mon nom, c'est Samy."
+    },
+    {
+     "fr": "voici",
+     "ar": "ده / دي",
+     "ex": "Voici ma carte."
+    }
+   ],
+   "grammar": {
+    "titleAr": "فعل être في المضارع",
+    "titleFr": "Le verbe être au présent",
+    "bodyAr": "être معناه «يكون»، وهو أهم فعل في الفرنساوي وبيتغير مع كل ضمير. لازم تحفظه من الأول لأنه داخل في كل حاجة.",
+    "table": [
+     [
+      "الضمير",
+      "être",
+      "المعنى"
+     ],
+     [
+      "je",
+      "suis",
+      "أنا أكون"
+     ],
+     [
+      "tu",
+      "es",
+      "انت تكون"
+     ],
+     [
+      "il / elle",
+      "est",
+      "هو / هي يكون"
+     ],
+     [
+      "nous",
+      "sommes",
+      "احنا نكون"
+     ],
+     [
+      "vous",
+      "êtes",
+      "انتم / حضرتك"
+     ],
+     [
+      "ils / elles",
+      "sont",
+      "هم / هنّ"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je suis étudiant.",
+      "ar": "أنا طالب."
+     },
+     {
+      "fr": "Tu es français ?",
+      "ar": "انت فرنساوي؟"
+     },
+     {
+      "fr": "Elle est professeur.",
+      "ar": "هي مدرّسة."
+     },
+     {
+      "fr": "Nous sommes amis.",
+      "ar": "احنا أصحاب."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "عايز تقول اسمك، تقول:",
+     "options": [
+      "J'habite au Caire.",
+      "Je m'appelle Karim.",
+      "Je suis égyptien.",
+      "Enchanté."
+     ],
+     "a": 1,
+     "ex": "je m'appelle + الاسم = اسمي.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«أنا ساكن في القاهرة» = ",
+     "options": [
+      "Je suis au Caire.",
+      "J'habite au Caire.",
+      "Je m'appelle Caire.",
+      "Je vais au Caire."
+     ],
+     "a": 1,
+     "ex": "j'habite à + المكان = أسكن في.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار التصريف الصح: Tu ___ égyptien.",
+     "options": [
+      "suis",
+      "es",
+      "est",
+      "sont"
+     ],
+     "a": 1,
+     "ex": "مع tu بنقول es.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: Nous ___ amis.",
+     "options": [
+      "sommes",
+      "êtes",
+      "sont",
+      "es"
+     ],
+     "a": 0,
+     "ex": "مع nous بنقول sommes.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "حد عرّف نفسه وقال اسمه، ترد عليه بأدب:",
+     "options": [
+      "Salut !",
+      "Enchanté !",
+      "Au revoir !",
+      "Pardon !"
+     ],
+     "a": 1,
+     "ex": "enchanté = تشرّفت، الرد الطبيعي بعد التعريف.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«هي مدرّسة» = ",
+     "options": [
+      "Il est professeur.",
+      "Elle est professeur.",
+      "Elles sont professeur.",
+      "Je suis professeur."
+     ],
+     "a": 1,
+     "ex": "elle = هي، وبعدها est.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "عرّف نفسك في تلات جمل: الاسم، الجنسية، والسكن.",
+    "hint": "استخدم je m'appelle / je suis / j'habite à.",
+    "sample": "Bonjour, je m'appelle Youssef. Je suis égyptien et j'habite au Caire. Enchanté !",
+    "sampleAr": "صباح الخير، اسمي يوسف. أنا مصري وساكن في القاهرة. تشرّفت!"
+   }
+  },
+  {
+   "id": "starter-03",
+   "n": 3,
+   "titleAr": "الأرقام والعمر",
+   "titleFr": "Les nombres",
+   "goal": "تقول عمرك وتفهم أرقام وتليفونات وأسعار بسيطة.",
+   "situation": {
+    "ar": [
+     "الأرقام بترجع كل شوية: عمرك، رقم تليفونك، رقم الأوضة، السعر. من ١ لـ ٢٠ تحفظهم بسرعة لأنهم الأساس.",
+     "لما تقول عمرك، الفرنساوي بيستخدم فعل avoir (يملك) مش être: «عندي ٢٨ سنة» مش «أنا ٢٨»."
+    ],
+    "fr": [
+     {
+      "fr": "J'ai vingt-huit ans.",
+      "ar": "عندي ٢٨ سنة."
+     },
+     {
+      "fr": "Quel âge as-tu ?",
+      "ar": "عندك كام سنة؟"
+     },
+     {
+      "fr": "Mon numéro, c'est le 06 12 34 56 78.",
+      "ar": "رقم تليفوني هو ٠٦١٢٣٤٥٦٧٨."
+     },
+     {
+      "fr": "Il y a deux chambres.",
+      "ar": "فيه أوضتين."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un",
+     "ar": "واحد",
+     "ex": "un café"
+    },
+    {
+     "fr": "deux",
+     "ar": "اتنين",
+     "ex": "deux personnes"
+    },
+    {
+     "fr": "trois",
+     "ar": "تلاتة",
+     "ex": "trois jours"
+    },
+    {
+     "fr": "cinq",
+     "ar": "خمسة",
+     "ex": "cinq euros"
+    },
+    {
+     "fr": "dix",
+     "ar": "عشرة",
+     "ex": "dix minutes"
+    },
+    {
+     "fr": "vingt",
+     "ar": "عشرين",
+     "ex": "vingt ans"
+    },
+    {
+     "fr": "un numéro",
+     "ar": "رقم",
+     "ex": "un numéro de téléphone"
+    },
+    {
+     "fr": "combien",
+     "ar": "كام",
+     "ex": "Combien ça coûte ?"
+    }
+   ],
+   "grammar": {
+    "titleAr": "العمر بفعل avoir",
+    "titleFr": "L'âge avec avoir",
+    "bodyAr": "في الفرنساوي العمر بيتقال بفعل avoir: j'ai 28 ans، حرفياً «عندي 28 سنة». مش بنقول je suis 28 ans. وans جمع سنة، وبنجمعها دايماً.",
+    "table": [
+     [
+      "الرقم",
+      "بالفرنساوي"
+     ],
+     [
+      "١",
+      "un"
+     ],
+     [
+      "٢",
+      "deux"
+     ],
+     [
+      "٣",
+      "trois"
+     ],
+     [
+      "٤",
+      "quatre"
+     ],
+     [
+      "٥",
+      "cinq"
+     ],
+     [
+      "٦",
+      "six"
+     ],
+     [
+      "٧",
+      "sept"
+     ],
+     [
+      "٨",
+      "huit"
+     ],
+     [
+      "٩",
+      "neuf"
+     ],
+     [
+      "١٠",
+      "dix"
+     ],
+     [
+      "١١",
+      "onze"
+     ],
+     [
+      "١٢",
+      "douze"
+     ],
+     [
+      "٢٠",
+      "vingt"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "J'ai vingt-huit ans.",
+      "ar": "عندي ٢٨ سنة."
+     },
+     {
+      "fr": "Tu as quel âge ?",
+      "ar": "عندك كام سنة؟"
+     },
+     {
+      "fr": "Il a trente ans.",
+      "ar": "عنده ٣٠ سنة."
+     },
+     {
+      "fr": "Nous avons deux enfants.",
+      "ar": "عندنا طفلين."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "«عندي ٢٥ سنة» = ",
+     "options": [
+      "Je suis 25 ans.",
+      "J'ai 25 ans.",
+      "J'habite 25 ans.",
+      "Je m'appelle 25."
+     ],
+     "a": 1,
+     "ex": "العمر بفعل avoir: j'ai ... ans.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "رقم ٧ بالفرنساوي:",
+     "options": [
+      "six",
+      "sept",
+      "huit",
+      "dix"
+     ],
+     "a": 1,
+     "ex": "sept = ٧، وستة = six.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "رقم ١٢:",
+     "options": [
+      "deux",
+      "douze",
+      "dix",
+      "vingt"
+     ],
+     "a": 1,
+     "ex": "douze = ١٢.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«فيه أوضتين» = ",
+     "options": [
+      "Il y a deux chambres.",
+      "Il est deux chambres.",
+      "J'ai deux chambres.",
+      "C'est deux chambres."
+     ],
+     "a": 0,
+     "ex": "il y a = فيه.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "تسأل عن السعر:",
+     "options": [
+      "Combien ça coûte ?",
+      "Comment ça va ?",
+      "Où est-ce ?",
+      "Qui est-ce ?"
+     ],
+     "a": 0,
+     "ex": "combien = كام، ça coûte = بيكلّف.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: Tu ___ quel âge ?",
+     "options": [
+      "es",
+      "as",
+      "est",
+      "ai"
+     ],
+     "a": 1,
+     "ex": "مع tu بنقول as من فعل avoir.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب عمرك وعدد أفراد عيلتك بالأرقام بالحروف الفرنساوي.",
+    "hint": "j'ai ... ans · nous sommes ... personnes",
+    "sample": "J'ai vingt-huit ans. Nous sommes cinq personnes dans ma famille. J'ai deux frères.",
+    "sampleAr": "عندي ٢٨ سنة. احنا خمسة في العيلة. عندي أخوين."
+   }
+  },
+  {
+   "id": "starter-04",
+   "n": 4,
+   "titleAr": "في القهوة",
+   "titleFr": "Au café",
+   "goal": "تطلب قهوة وأكل بسيط وتطلب الحساب.",
+   "situation": {
+    "ar": [
+     "القهوة في فرنسا مش بس مشروب، دي عادة يومية. القعدة على «terrasse» (الترابيزات بره) ليها سعر أحياناً أعلى من جوه.",
+     "لما تطلب، الأدب بيبدأ بـ bonjour وينتهي بـ s'il vous plaît، والحساب اسمه l'addition."
+    ],
+    "fr": [
+     {
+      "fr": "Bonjour, je voudrais un café, s'il vous plaît.",
+      "ar": "صباح الخير، عايز قهوة لو سمحت."
+     },
+     {
+      "fr": "Et un croissant, s'il vous plaît.",
+      "ar": "وكرواسون كمان لو سمحت."
+     },
+     {
+      "fr": "L'addition, s'il vous plaît.",
+      "ar": "الحساب لو سمحت."
+     },
+     {
+      "fr": "C'est combien ?",
+      "ar": "ده بكام؟"
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un café",
+     "ar": "قهوة",
+     "ex": "un café, s'il vous plaît"
+    },
+    {
+     "fr": "un thé",
+     "ar": "شاي",
+     "ex": "un thé au citron"
+    },
+    {
+     "fr": "un croissant",
+     "ar": "كرواسون",
+     "ex": "deux croissants"
+    },
+    {
+     "fr": "de l'eau",
+     "ar": "مية",
+     "ex": "de l'eau, s'il vous plaît"
+    },
+    {
+     "fr": "l'addition",
+     "ar": "الحساب",
+     "ex": "L'addition, s'il vous plaît."
+    },
+    {
+     "fr": "je voudrais",
+     "ar": "عايز (بأدب)",
+     "ex": "Je voudrais un thé."
+    },
+    {
+     "fr": "un verre",
+     "ar": "كوباية",
+     "ex": "un verre d'eau"
+    },
+    {
+     "fr": "la terrasse",
+     "ar": "الترابيزات بره",
+     "ex": "Sur la terrasse, s'il vous plaît."
+    }
+   ],
+   "grammar": {
+    "titleAr": "je voudrais + أدوات الكمية",
+    "titleFr": "Je voudrais + un, une, du, de la",
+    "bodyAr": "je voudrais معناها «كنت عايز» وهي أأدب من je veux (عايز). بعدها بتحط الاسم بأداة مناسبة: un للمذكر، une للمؤنث، du لمية/خبز/قهوة (مذكر غير معدود)، de la للمؤنث غير المعدود.",
+    "table": [
+     [
+      "الأداة",
+      "تُستخدم مع",
+      "مثال"
+     ],
+     [
+      "un",
+      "مذكر معدود",
+      "un café"
+     ],
+     [
+      "une",
+      "مؤنث معدود",
+      "une eau minérale"
+     ],
+     [
+      "du",
+      "مذكر غير معدود",
+      "du pain"
+     ],
+     [
+      "de la",
+      "مؤنث غير معدود",
+      "de la soupe"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je voudrais un café.",
+      "ar": "عايز قهوة."
+     },
+     {
+      "fr": "Je voudrais de l'eau.",
+      "ar": "عايز مية."
+     },
+     {
+      "fr": "Je voudrais du pain.",
+      "ar": "عايز عيش."
+     },
+     {
+      "fr": "Deux cafés, s'il vous plaît.",
+      "ar": "اتنين قهوة لو سمحت."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "تطلب قهوة بأدب:",
+     "options": [
+      "Je veux un café.",
+      "Je voudrais un café, s'il vous plaît.",
+      "Un café !",
+      "Donne-moi un café."
+     ],
+     "a": 1,
+     "ex": "je voudrais + s'il vous plaît هي الصيغة المؤدبة.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "عايز مية، تقول:",
+     "options": [
+      "un eau",
+      "de l'eau",
+      "une eau",
+      "des eau"
+     ],
+     "a": 1,
+     "ex": "مية غير معدودة مؤنث: de l'eau.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "عايز عيش:",
+     "options": [
+      "un pain",
+      "du pain",
+      "le pain de",
+      "une pain"
+     ],
+     "a": 1,
+     "ex": "عيش مذكر غير معدود: du pain.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "عايز تدفع، تقول:",
+     "options": [
+      "L'addition, s'il vous plaît.",
+      "Le menu, s'il vous plaît.",
+      "Bonjour.",
+      "L'eau, s'il vous plaît."
+     ],
+     "a": 0,
+     "ex": "l'addition = الحساب.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "السؤال «ده بكام؟» = ",
+     "options": [
+      "C'est où ?",
+      "C'est combien ?",
+      "C'est qui ?",
+      "C'est quand ?"
+     ],
+     "a": 1,
+     "ex": "combien = كام.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار الأداة الصح: Je voudrais ___ croissant.",
+     "options": [
+      "une",
+      "un",
+      "des",
+      "de la"
+     ],
+     "a": 1,
+     "ex": "croissant مذكر معدود، فـ un.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب طلب فطار كامل في كافيه: مشروب، أكل، وتطلب الحساب في الآخر.",
+    "hint": "je voudrais … / et … / l'addition, s'il vous plaît",
+    "sample": "Bonjour, je voudrais un café et un croissant, s'il vous plaît. Et de l'eau aussi. L'addition, s'il vous plaît. Merci !",
+    "sampleAr": "صباح الخير، عايز قهوة وكرواسون لو سمحت. ومية كمان. الحساب لو سمحت. شكراً!"
+   }
+  },
+  {
+   "id": "starter-05",
+   "n": 5,
+   "titleAr": "الأدوات والألوان",
+   "titleFr": "En classe",
+   "goal": "تسمّي الحاجات اللي حواليك وتوصف لونها.",
+   "situation": {
+    "ar": [
+     "كل اسم فرنساوي له جنس: مذكر أو مؤنث، والأداة بتوريك الجنس. le للمذكر و la للمؤنث، و un / une للتنكير.",
+     "الصفة (زي اللون) بتطابق الاسم: لو الاسم مؤنث بنزوّد e على الصفة."
+    ],
+    "fr": [
+     {
+      "fr": "C'est un livre.",
+      "ar": "ده كتاب."
+     },
+     {
+      "fr": "C'est une table.",
+      "ar": "دي ترابيزة."
+     },
+     {
+      "fr": "Le stylo est rouge.",
+      "ar": "القلم أحمر."
+     },
+     {
+      "fr": "La chaise est blanche.",
+      "ar": "الكرسي أبيض."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un livre",
+     "ar": "كتاب",
+     "ex": "C'est un livre."
+    },
+    {
+     "fr": "un stylo",
+     "ar": "قلم",
+     "ex": "Le stylo est bleu."
+    },
+    {
+     "fr": "une table",
+     "ar": "ترابيزة",
+     "ex": "une grande table"
+    },
+    {
+     "fr": "une chaise",
+     "ar": "كرسي",
+     "ex": "La chaise est blanche."
+    },
+    {
+     "fr": "un cahier",
+     "ar": "كشكول",
+     "ex": "un cahier rouge"
+    },
+    {
+     "fr": "rouge",
+     "ar": "أحمر",
+     "ex": "un stylo rouge"
+    },
+    {
+     "fr": "bleu",
+     "ar": "أزرق",
+     "ex": "une table bleue"
+    },
+    {
+     "fr": "blanc",
+     "ar": "أبيض",
+     "ex": "une chaise blanche"
+    }
+   ],
+   "grammar": {
+    "titleAr": "المذكر والمؤنث ومطابقة الصفة",
+    "titleFr": "Le genre et l'accord",
+    "bodyAr": "الأداة بتقولك جنس الاسم. لو الاسم مؤنث، الصفة بتاخد e في الآخر: bleu ← bleue، blanc ← blanche، rouge ← rouge (زي ما هي لأنها بتخلص بـ e).",
+    "table": [
+     [
+      "مذكر",
+      "مؤنث"
+     ],
+     [
+      "un livre rouge",
+      "une table rouge"
+     ],
+     [
+      "un stylo bleu",
+      "une chaise bleue"
+     ],
+     [
+      "un cahier blanc",
+      "une feuille blanche"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Le stylo est bleu.",
+      "ar": "القلم أزرق."
+     },
+     {
+      "fr": "La table est bleue.",
+      "ar": "الترابيزة زرقا."
+     },
+     {
+      "fr": "C'est une chaise blanche.",
+      "ar": "دي كرسي أبيض."
+     },
+     {
+      "fr": "Ce sont des livres rouges.",
+      "ar": "دي كتب حمرا."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "اختار الأداة الصح: ___ table.",
+     "options": [
+      "un",
+      "une",
+      "le des",
+      "des un"
+     ],
+     "a": 1,
+     "ex": "table مؤنث، فـ une.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار الأداة الصح: ___ livre.",
+     "options": [
+      "une",
+      "un",
+      "la",
+      "des le"
+     ],
+     "a": 1,
+     "ex": "livre مذكر، فـ un.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«الترابيزة زرقا» = ",
+     "options": [
+      "La table est bleu.",
+      "La table est bleue.",
+      "Le table est bleu.",
+      "Une table est bleu."
+     ],
+     "a": 1,
+     "ex": "table مؤنث فالصفة تاخد e: bleue.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "مؤنث blanc هو:",
+     "options": [
+      "blanc",
+      "blanche",
+      "blanque",
+      "blancs"
+     ],
+     "a": 1,
+     "ex": "blanc ← blanche.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«ده كتاب» = ",
+     "options": [
+      "C'est un livre.",
+      "C'est une livre.",
+      "Il y a un livre.",
+      "Le livre est."
+     ],
+     "a": 0,
+     "ex": "c'est un livre = ده كتاب.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "الجملة الصح:",
+     "options": [
+      "Un chaise blanche.",
+      "Une chaise blanche.",
+      "Une chaise blanc.",
+      "Un chaise blanc."
+     ],
+     "a": 1,
+     "ex": "chaise مؤنث + الصفة تاخد e.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "وصف ٣ حاجات على مكتبك باللون بتاعها.",
+    "hint": "C'est un/une … + اللون مطابق",
+    "sample": "Sur ma table, il y a un livre rouge et une chaise blanche. Mon stylo est bleu.",
+    "sampleAr": "على مكتبي فيه كتاب أحمر وكرسي أبيض. قلمي أزرق."
+   }
+  },
+  {
+   "id": "starter-06",
+   "n": 6,
+   "titleAr": "عيلتي",
+   "titleFr": "Ma famille",
+   "goal": "تتكلم عن عيلتك وتقول مين معاك في البيت.",
+   "situation": {
+    "ar": [
+     "لما تعرّف عيلتك، بتستخدم أداة الملكية: mon للمذكر، ma للمؤنث، mes للجمع.",
+     "خد بالك: «زوجتي» = ma femme، و«جوزي» = mon mari، و«عيلي» = mes parents."
+    ],
+    "fr": [
+     {
+      "fr": "Voici ma famille.",
+      "ar": "دي عيلتي."
+     },
+     {
+      "fr": "Mon père s'appelle Ahmed.",
+      "ar": "أبويا اسمه أحمد."
+     },
+     {
+      "fr": "J'ai un frère et deux sœurs.",
+      "ar": "عندي أخ واختين."
+     },
+     {
+      "fr": "Mes parents habitent au Caire.",
+      "ar": "أهلي ساكنين في القاهرة."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "le père",
+     "ar": "الأب",
+     "ex": "mon père"
+    },
+    {
+     "fr": "la mère",
+     "ar": "الأم",
+     "ex": "ma mère"
+    },
+    {
+     "fr": "le frère",
+     "ar": "الأخ",
+     "ex": "mon frère"
+    },
+    {
+     "fr": "la sœur",
+     "ar": "الأخت",
+     "ex": "ma sœur"
+    },
+    {
+     "fr": "les parents",
+     "ar": "الأهل",
+     "ex": "mes parents"
+    },
+    {
+     "fr": "marié",
+     "ar": "متجوز",
+     "ex": "Il est marié."
+    },
+    {
+     "fr": "un enfant",
+     "ar": "طفل",
+     "ex": "deux enfants"
+    },
+    {
+     "fr": "la famille",
+     "ar": "العيلة",
+     "ex": "ma famille"
+    }
+   ],
+   "grammar": {
+    "titleAr": "أدوات الملكية",
+    "titleFr": "Mon, ma, mes",
+    "bodyAr": "mon قبل المذكر، ma قبل المؤنث، mes قبل الجمع. زي le/la/les بس للملكية.",
+    "table": [
+     [
+      "مع مذكر",
+      "مع مؤنث",
+      "مع جمع"
+     ],
+     [
+      "mon père",
+      "ma mère",
+      "mes parents"
+     ],
+     [
+      "ton frère",
+      "ta sœur",
+      "tes cousins"
+     ],
+     [
+      "son fils",
+      "sa fille",
+      "ses enfants"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Mon frère est étudiant.",
+      "ar": "أخويا طالب."
+     },
+     {
+      "fr": "Ma sœur travaille à Paris.",
+      "ar": "اختي بتشتغل في باريس."
+     },
+     {
+      "fr": "Mes parents sont au Caire.",
+      "ar": "أهلي في القاهرة."
+     },
+     {
+      "fr": "Ton père est professeur ?",
+      "ar": "أبوك مدرّس؟"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "اختار: ___ mère est professeur.",
+     "options": [
+      "Mon",
+      "Ma",
+      "Mes",
+      "Le mon"
+     ],
+     "a": 1,
+     "ex": "mère مؤنث، فـ ma.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: ___ parents habitent au Caire.",
+     "options": [
+      "Mon",
+      "Ma",
+      "Mes",
+      "Le"
+     ],
+     "a": 2,
+     "ex": "parents جمع، فـ mes.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«أختي» = ",
+     "options": [
+      "mon sœur",
+      "ma sœur",
+      "mes sœur",
+      "le sœur"
+     ],
+     "a": 1,
+     "ex": "sœur مؤنث، فـ ma.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«عندي أخ» = ",
+     "options": [
+      "J'ai un frère.",
+      "Je suis un frère.",
+      "J'habite un frère.",
+      "Il y a je frère."
+     ],
+     "a": 0,
+     "ex": "عندي = j'ai.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "كلمة «مؤنث» من دول:",
+     "options": [
+      "le père",
+      "le frère",
+      "la sœur",
+      "un enfant"
+     ],
+     "a": 2,
+     "ex": "la بتدل على مؤنث.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«أبوي متجوز»… الأصح في الفرنساوي:",
+     "options": [
+      "Mon père est marié.",
+      "Ma père est marié.",
+      "Mes père est marié.",
+      "Le père est ma marié."
+     ],
+     "a": 0,
+     "ex": "père مذكر، فـ mon.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٣ جمل عن عيلتك: عدد أفرادها، اسم واحد منهم، وهم ساكنين فين.",
+    "hint": "j'ai … · mon/ma … · mes parents habitent à …",
+    "sample": "Dans ma famille, nous sommes cinq. J'ai un frère et deux sœurs. Mes parents habitent au Caire.",
+    "sampleAr": "احنا خمسة في العيلة. عندي أخ واختين. أهلي ساكنين في القاهرة."
+   }
+  },
+  {
+   "id": "starter-07",
+   "n": 7,
+   "titleAr": "الساعة والوقت",
+   "titleFr": "Quelle heure est-il ?",
+   "goal": "تسأل عن الوقت وتقول الساعة وتفهم المواعيد.",
+   "situation": {
+    "ar": [
+     "السؤال عن الوقت ثابت: Quelle heure est-il ? والرد بيبدأ بـ Il est…",
+     "في المواعيد الرسمية زي القطر بنستخدم نظام ٢٤ ساعة: Il est quinze heures = الساعة ٣ بعد الظهر."
+    ],
+    "fr": [
+     {
+      "fr": "Quelle heure est-il ?",
+      "ar": "الساعة كام؟"
+     },
+     {
+      "fr": "Il est huit heures.",
+      "ar": "الساعة تمانية."
+     },
+     {
+      "fr": "Il est midi et demi.",
+      "ar": "الساعة ١٢ ونص."
+     },
+     {
+      "fr": "Le train est à quinze heures.",
+      "ar": "القطر الساعة ٣ العصر."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "une heure",
+     "ar": "ساعة",
+     "ex": "Il est une heure."
+    },
+    {
+     "fr": "une minute",
+     "ar": "دقيقة",
+     "ex": "deux minutes"
+    },
+    {
+     "fr": "midi",
+     "ar": "١٢ الضهر",
+     "ex": "à midi"
+    },
+    {
+     "fr": "minuit",
+     "ar": "١٢ بالليل",
+     "ex": "à minuit"
+    },
+    {
+     "fr": "le matin",
+     "ar": "الصبح",
+     "ex": "le matin, à 8 heures"
+    },
+    {
+     "fr": "l'après-midi",
+     "ar": "بعد الضهر",
+     "ex": "l'après-midi"
+    },
+    {
+     "fr": "le soir",
+     "ar": "بالليل",
+     "ex": "le soir, à 9 heures"
+    },
+    {
+     "fr": "maintenant",
+     "ar": "دلوقتي",
+     "ex": "maintenant"
+    }
+   ],
+   "grammar": {
+    "titleAr": "قول الساعة",
+    "titleFr": "Dire l'heure",
+    "bodyAr": "Il est + الرقم + heure(s). وبنضيف: et quart (وربع)، et demie (ونص)، moins le quart (إلا ربع). الكلمة heure بتبقى heures لو الرقم أكتر من واحد.",
+    "table": [
+     [
+      "الوقت",
+      "بالفرنساوي"
+     ],
+     [
+      "٨:٠٠",
+      "Il est huit heures."
+     ],
+     [
+      "٨:١٥",
+      "Il est huit heures et quart."
+     ],
+     [
+      "٨:٣٠",
+      "Il est huit heures et demie."
+     ],
+     [
+      "٨:٤٥",
+      "Il est neuf heures moins le quart."
+     ],
+     [
+      "١٢:٠٠ ضهر",
+      "Il est midi."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Il est dix heures.",
+      "ar": "الساعة ١٠."
+     },
+     {
+      "fr": "Il est trois heures et demie.",
+      "ar": "الساعة ٣ ونص."
+     },
+     {
+      "fr": "Il est midi.",
+      "ar": "الساعة ١٢ الضهر."
+     },
+     {
+      "fr": "Le cours est à neuf heures.",
+      "ar": "الدرس الساعة ٩."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "السؤال عن الوقت:",
+     "options": [
+      "Quel âge as-tu ?",
+      "Quelle heure est-il ?",
+      "Où est la gare ?",
+      "Combien ça coûte ?"
+     ],
+     "a": 1,
+     "ex": "quelle heure est-il = الساعة كام.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "الساعة ١٢ بالليل = ",
+     "options": [
+      "midi",
+      "minuit",
+      "une heure",
+      "douze heures du matin"
+     ],
+     "a": 1,
+     "ex": "minuit = ١٢ بالليل، وmidi = ١٢ الضهر.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«الساعة ٧ ونص» = ",
+     "options": [
+      "Il est sept heures et demie.",
+      "Il est sept heures et quart.",
+      "Il est sept heures moins le quart.",
+      "Il est sept heures moins dix."
+     ],
+     "a": 0,
+     "ex": "et demie = ونص.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«إلا ربع» = ",
+     "options": [
+      "et quart",
+      "et demie",
+      "moins le quart",
+      "moins midi"
+     ],
+     "a": 2,
+     "ex": "moins le quart = إلا ربع.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: Il ___ neuf heures.",
+     "options": [
+      "es",
+      "est",
+      "a",
+      "sont"
+     ],
+     "a": 1,
+     "ex": "الساعة بتاخد est.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«القطر الساعة ٣ العصر» = ",
+     "options": [
+      "Le train est à quinze heures.",
+      "Le train est quinze heure.",
+      "Le train a quinze heures.",
+      "Le train à quinze."
+     ],
+     "a": 0,
+     "ex": "في المواعيد الرسمية بنستخدم ٢٤ ساعة: quinze heures.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب موعدك النهاردة: تصحى الساعة كام، وتخرج الساعة كام، وميعاد واحد مهم.",
+    "hint": "Je me lève à … · Je sors à … · Le rendez-vous est à …",
+    "sample": "Je me lève à sept heures et demie. Je sors à huit heures et quart. Mon rendez-vous est à quinze heures.",
+    "sampleAr": "بصحى ٧ ونص. بخروج ٨ وربع. ميعادي الساعة ٣ العصر."
+   }
+  },
+  {
+   "id": "starter-08",
+   "n": 8,
+   "titleAr": "في السوق",
+   "titleFr": "Au marché",
+   "goal": "تشتري كمية وتسأل عن السعر وتفاصل شوية.",
+   "situation": {
+    "ar": [
+     "السوق في فرنسا مكان كلام كتير: الكمية، السعر، والذوق. البائع بيقول «voilà» لما يديك الحاجة، وانت بتقول «c'est tout» لما تخلص.",
+     "الأسعار بتتقال باليورو والسنتيم: deux euros cinquante = ٢.٥٠ يورو."
+    ],
+    "fr": [
+     {
+      "fr": "Je voudrais un kilo de pommes.",
+      "ar": "عايز كيلو تفاح."
+     },
+     {
+      "fr": "Combien ça coûte ?",
+      "ar": "ده بكام؟"
+     },
+     {
+      "fr": "C'est un peu cher.",
+      "ar": "ده غالي شوية."
+     },
+     {
+      "fr": "C'est tout, merci.",
+      "ar": "كده كفاية، شكراً."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "un kilo",
+     "ar": "كيلو",
+     "ex": "un kilo de tomates"
+    },
+    {
+     "fr": "une pomme",
+     "ar": "تفاحة",
+     "ex": "deux pommes"
+    },
+    {
+     "fr": "du pain",
+     "ar": "عيش",
+     "ex": "du pain frais"
+    },
+    {
+     "fr": "un légume",
+     "ar": "خضار (خضرواية)",
+     "ex": "des légumes"
+    },
+    {
+     "fr": "cher",
+     "ar": "غالي",
+     "ex": "C'est cher."
+    },
+    {
+     "fr": "pas cher",
+     "ar": "مش غالي",
+     "ex": "C'est pas cher."
+    },
+    {
+     "fr": "un euro",
+     "ar": "يورو",
+     "ex": "deux euros"
+    },
+    {
+     "fr": "combien",
+     "ar": "كام",
+     "ex": "Combien de pommes ?"
+    }
+   ],
+   "grammar": {
+    "titleAr": "السؤال عن الكمية والثمن",
+    "titleFr": "Combien de / combien",
+    "bodyAr": "combien de + اسم = كام [حاجة]. وcombien لوحدها = بكام. والأسعار: deux euros cinquante = 2.50 يورو.",
+    "table": [
+     [
+      "السؤال",
+      "المعنى"
+     ],
+     [
+      "Combien de pommes ?",
+      "كام تفاحة؟"
+     ],
+     [
+      "Combien ça coûte ?",
+      "بكام؟"
+     ],
+     [
+      "Un kilo de tomates, s'il vous plaît.",
+      "كيلو طماطم لو سمحت."
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je voudrais deux kilos de pommes.",
+      "ar": "عايز ٢ كيلو تفاح."
+     },
+     {
+      "fr": "C'est trois euros cinquante.",
+      "ar": "ده ٣.٥٠ يورو."
+     },
+     {
+      "fr": "Combien de légumes ?",
+      "ar": "كام خضار؟"
+     },
+     {
+      "fr": "C'est tout, merci.",
+      "ar": "كده كفاية شكراً."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "تسأل عن السعر:",
+     "options": [
+      "Combien ça coûte ?",
+      "Où est-ce ?",
+      "Qui est-ce ?",
+      "Quelle heure est-il ?"
+     ],
+     "a": 0,
+     "ex": "combien ça coûte = بكام.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«عايز كيلو تفاح» = ",
+     "options": [
+      "Je voudrais un kilo de pommes.",
+      "Je voudrais une kilo de pomme.",
+      "J'ai un kilo pommes.",
+      "Je suis un kilo de pommes."
+     ],
+     "a": 0,
+     "ex": "un kilo de + جمع.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«غالي شوية» = ",
+     "options": [
+      "C'est pas cher.",
+      "C'est un peu cher.",
+      "C'est tout.",
+      "C'est bon."
+     ],
+     "a": 1,
+     "ex": "un peu = شوية، cher = غالي.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: Combien ___ tomates ?",
+     "options": [
+      "de",
+      "des",
+      "du",
+      "le"
+     ],
+     "a": 0,
+     "ex": "combien de + اسم.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "٢.٥٠ يورو تتقال:",
+     "options": [
+      "deux euros cinquante",
+      "deux euro cinquante",
+      "cinquante deux euros",
+      "deux et cinquante"
+     ],
+     "a": 0,
+     "ex": "الرقم الكبير الأول ثم السنتيم.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "خلصت شرا، تقول للبائع:",
+     "options": [
+      "C'est tout, merci.",
+      "C'est cher.",
+      "Combien ?",
+      "Bonjour."
+     ],
+     "a": 0,
+     "ex": "c'est tout = كده كفاية.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب طلب شرا من السوق: حاجتين بكميات، وتسأل عن السعر، وتقول كده كفاية.",
+    "hint": "Je voudrais … de … · Combien ça coûte ? · C'est tout.",
+    "sample": "Bonjour, je voudrais un kilo de tomates et deux kilos de pommes, s'il vous plaît. Combien ça coûte ? C'est tout, merci.",
+    "sampleAr": "صباح الخير، عايز كيلو طماطم و٢ كيلو تفاح لو سمحت. بكام؟ كده كفاية، شكراً."
+   }
+  },
+  {
+   "id": "starter-09",
+   "n": 9,
+   "titleAr": "يومي",
+   "titleFr": "Ma journée",
+   "goal": "تحكي يومك من الصحيان للنوم بأفعال المضارع.",
+   "situation": {
+    "ar": [
+     "أفعال المجموعة الأولى (اللي بتخلص بـ -er) هي الأسهل في الفرنساوي: بنشيل er وبنحط النهاية الصح لكل ضمير.",
+     "وأفعال زي se lever (يصحي) بتحتاج ضمير انعكاسي: je me lève."
+    ],
+    "fr": [
+     {
+      "fr": "Je me lève à sept heures.",
+      "ar": "بصحى الساعة ٧."
+     },
+     {
+      "fr": "Je travaille toute la journée.",
+      "ar": "بشتغل طول اليوم."
+     },
+     {
+      "fr": "Je rentre à la maison à six heures.",
+      "ar": "برجع البيت الساعة ٦."
+     },
+     {
+      "fr": "Je dors à onze heures.",
+      "ar": "بنام الساعة ١١."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "se lever",
+     "ar": "يصحى / يقوم",
+     "ex": "Je me lève tôt."
+    },
+    {
+     "fr": "travailler",
+     "ar": "يشتغل",
+     "ex": "Je travaille ici."
+    },
+    {
+     "fr": "manger",
+     "ar": "ياكل",
+     "ex": "Je mange à midi."
+    },
+    {
+     "fr": "rentrer",
+     "ar": "يرجع",
+     "ex": "Je rentre à la maison."
+    },
+    {
+     "fr": "dormir",
+     "ar": "ينام",
+     "ex": "Je dors huit heures."
+    },
+    {
+     "fr": "tôt",
+     "ar": "بدرّي",
+     "ex": "Je me lève tôt."
+    },
+    {
+     "fr": "tard",
+     "ar": "متأخر",
+     "ex": "Je dors tard."
+    },
+    {
+     "fr": "toujours",
+     "ar": "دايماً",
+     "ex": "Je travaille toujours le lundi."
+    }
+   ],
+   "grammar": {
+    "titleAr": "أفعال -er في المضارع",
+    "titleFr": "Les verbes en -er au présent",
+    "bodyAr": "بنشيل er من الفعل وبنحط: e / es / e / ons / ez / ent. مثال travailler: je travaille, tu travailles, il travaille, nous travaillons, vous travaillez, ils travaillent.",
+    "table": [
+     [
+      "الضمير",
+      "travailler",
+      "parler"
+     ],
+     [
+      "je",
+      "travaille",
+      "parle"
+     ],
+     [
+      "tu",
+      "travailles",
+      "parles"
+     ],
+     [
+      "il/elle",
+      "travaille",
+      "parle"
+     ],
+     [
+      "nous",
+      "travaillons",
+      "parlons"
+     ],
+     [
+      "vous",
+      "travaillez",
+      "parlez"
+     ],
+     [
+      "ils/elles",
+      "travaillent",
+      "parlent"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Je travaille au Caire.",
+      "ar": "بشتغل في القاهرة."
+     },
+     {
+      "fr": "Nous mangeons à midi.",
+      "ar": "بناكل الساعة ١٢."
+     },
+     {
+      "fr": "Ils rentrent tard.",
+      "ar": "بيرجعوا متأخر."
+     },
+     {
+      "fr": "Tu parles français ?",
+      "ar": "بتتكلم فرنساوي؟"
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "اختار: Je ___ au Caire.",
+     "options": [
+      "travaille",
+      "travailles",
+      "travaillons",
+      "travaillent"
+     ],
+     "a": 0,
+     "ex": "مع je بنقول travaille.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: Nous ___ à midi.",
+     "options": [
+      "mange",
+      "manges",
+      "mangeons",
+      "mangent"
+     ],
+     "a": 2,
+     "ex": "مع nous: mangeons.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«بصحى بدرّي» = ",
+     "options": [
+      "Je me lève tôt.",
+      "Je dors tôt.",
+      "Je rentre tôt.",
+      "Je travaille tôt."
+     ],
+     "a": 0,
+     "ex": "se lever = يصحى.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«برجع البيت» = ",
+     "options": [
+      "Je rentre à la maison.",
+      "Je mange à la maison.",
+      "Je travaille à la maison.",
+      "Je dors à la maison."
+     ],
+     "a": 0,
+     "ex": "rentrer = يرجع.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "عكس tôt هو:",
+     "options": [
+      "toujours",
+      "tard",
+      "vite",
+      "maintenant"
+     ],
+     "a": 1,
+     "ex": "tôt (بدرّي) ≠ tard (متأخر).",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: Ils ___ à onze heures.",
+     "options": [
+      "dort",
+      "dors",
+      "dorment",
+      "dormons"
+     ],
+     "a": 2,
+     "ex": "مع ils: dorment.",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "اكتب ٤ جمل عن يومك: تصحى امتى، تشتغل امتى، تاكل امتى، وتنام امتى.",
+    "hint": "Je me lève à … · Je travaille … · Je mange … · Je dors à …",
+    "sample": "Je me lève à sept heures. Je travaille de neuf heures à cinq heures. Je mange à une heure. Je dors à onze heures.",
+    "sampleAr": "بصحى ٧. بشتغل من ٩ لـ ٥. باكل الساعة ١. بنام الساعة ١١."
+   }
+  },
+  {
+   "id": "starter-10",
+   "n": 10,
+   "titleAr": "فين…؟",
+   "titleFr": "Où est… ?",
+   "goal": "تسأل عن مكان وتفهم الاتجاهات وتوصل لمحطتك.",
+   "situation": {
+    "ar": [
+     "السؤال عن المكان بيبدأ بـ Où est… ? والرد بيستخدم il y a (فيه) أو c'est (ده).",
+     "الاتجاهات: à droite (يمين)، à gauche (شمال)، tout droit (على طول)."
+    ],
+    "fr": [
+     {
+      "fr": "Où est la gare ?",
+      "ar": "فين محطة القطر؟"
+     },
+     {
+      "fr": "C'est tout droit.",
+      "ar": "على طول."
+     },
+     {
+      "fr": "Tournez à gauche.",
+      "ar": "خد شمال."
+     },
+     {
+      "fr": "La gare est près d'ici.",
+      "ar": "المحطة قريبة من هنا."
+     }
+    ]
+   },
+   "vocab": [
+    {
+     "fr": "à droite",
+     "ar": "يمين",
+     "ex": "Tournez à droite."
+    },
+    {
+     "fr": "à gauche",
+     "ar": "شمال",
+     "ex": "Tournez à gauche."
+    },
+    {
+     "fr": "tout droit",
+     "ar": "على طول",
+     "ex": "C'est tout droit."
+    },
+    {
+     "fr": "près de",
+     "ar": "قريب من",
+     "ex": "près de la gare"
+    },
+    {
+     "fr": "loin de",
+     "ar": "بعيد عن",
+     "ex": "loin d'ici"
+    },
+    {
+     "fr": "la gare",
+     "ar": "محطة القطر",
+     "ex": "Où est la gare ?"
+    },
+    {
+     "fr": "la rue",
+     "ar": "الشارع",
+     "ex": "dans la rue"
+    },
+    {
+     "fr": "où",
+     "ar": "فين",
+     "ex": "Où est la banque ?"
+    }
+   ],
+   "grammar": {
+    "titleAr": "السؤال عن المكان وحروف الجر",
+    "titleFr": "Où est… ? · il y a · à + article",
+    "bodyAr": "où = فين. il y a = فيه. و à مع الأماكن: à la gare (مؤنث)، au marché (مذكر)، aux toilettes (جمع).",
+    "table": [
+     [
+      "الحالة",
+      "المثال"
+     ],
+     [
+      "مؤنث",
+      "à la gare"
+     ],
+     [
+      "مذكر",
+      "au marché"
+     ],
+     [
+      "جمع",
+      "aux toilettes"
+     ],
+     [
+      "اسم علم",
+      "à Paris"
+     ]
+    ],
+    "examples": [
+     {
+      "fr": "Où est la gare ?",
+      "ar": "فين المحطة؟"
+     },
+     {
+      "fr": "Il y a une banque dans la rue.",
+      "ar": "فيه بنك في الشارع."
+     },
+     {
+      "fr": "C'est à droite.",
+      "ar": "ده على اليمين."
+     },
+     {
+      "fr": "Je vais au marché.",
+      "ar": "أنا رايح السوق."
+     }
+    ]
+   },
+   "practice": [
+    {
+     "id": "s",
+     "q": "«فين المحطة؟» = ",
+     "options": [
+      "Où est la gare ?",
+      "Qui est la gare ?",
+      "Quand est la gare ?",
+      "Combien est la gare ?"
+     ],
+     "a": 0,
+     "ex": "où = فين.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«على طول» = ",
+     "options": [
+      "à droite",
+      "à gauche",
+      "tout droit",
+      "près de"
+     ],
+     "a": 2,
+     "ex": "tout droit = على طول.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: Je vais ___ marché.",
+     "options": [
+      "à la",
+      "au",
+      "aux",
+      "à"
+     ],
+     "a": 1,
+     "ex": "marché مذكر ← au.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "اختار: Je vais ___ gare.",
+     "options": [
+      "au",
+      "à la",
+      "aux",
+      "à le"
+     ],
+     "a": 1,
+     "ex": "gare مؤنث ← à la.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "«فيه بنك هنا» = ",
+     "options": [
+      "Il y a une banque ici.",
+      "Il est une banque ici.",
+      "C'est une banque ici ?",
+      "Où une banque ici."
+     ],
+     "a": 0,
+     "ex": "il y a = فيه.",
+     "ltr": true
+    },
+    {
+     "id": "s",
+     "q": "عكس près de هو:",
+     "options": [
+      "à droite",
+      "loin de",
+      "tout droit",
+      "à gauche"
+     ],
+     "a": 1,
+     "ex": "près de (قريب) ≠ loin de (بعيد).",
+     "ltr": true
+    }
+   ],
+   "writing": {
+    "promptAr": "حد سألك عن مكان المحطة، اكتب الرد: فيه بنك في الشارع، المحطة على طول وبعدين شمال.",
+    "hint": "Il y a … · C'est tout droit · Tournez à gauche",
+    "sample": "Il y a une banque dans la rue. La gare est tout droit, puis tournez à gauche. C'est près d'ici.",
+    "sampleAr": "فيه بنك في الشارع. المحطة على طول وبعدين خد شمال. قريبة من هنا."
+   }
+  }
+ ]
+    }
