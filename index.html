@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FrenForge — تعلّم الفرنسية من الصفر</title>
+<meta name="description" content="كورس فرنساوي كامل بالعربي من الصفر لـ C2، بشرح عربي وتسجيل صوتي.">
+<meta name="theme-color" content="#141b2d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon.svg">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="iconbtn" id="backBtn" aria-label="رجوع" hidden>›</button>
+  <a class="brand" href="#/"><span class="logo">FF</span><span class="brandname">FrenForge</span></a>
+  <div class="stats"><span id="xpBadge" class="badge">0 XP</span><span id="streakBadge" class="badge">🔥 0</span></div>
+</header>
+<main id="app" class="app"><div class="loading">جاري التحميل…</div></main>
+<nav class="tabbar" id="tabbar">
+  <a href="#/" data-tab="home"><span>🏠</span>الرئيسية</a>
+  <a href="#/review" data-tab="review"><span>🔁</span>مراجعة</a>
+  <a href="#/placement" data-tab="placement"><span>🎯</span>المستوى</a>
+  <a href="#/settings" data-tab="settings"><span>⚙️</span>إعدادات</a>
+</nav>
+<div id="toast" class="toast" hidden></div>
+<script src="js/app.js"></script>
+</body>
+</html>
