@@ -63,7 +63,10 @@ async function loadAudioIndex() {
     if (idx && idx.levels) {
       const out = {};
       await Promise.all(Object.keys(idx.levels).map(async lv => {
-        try { const part = await getJSON(idx.levels[lv]); Object.assign(out, part); } catch (e) {}
+        const cands = Array.isArray(idx.levels[lv]) ? idx.levels[lv] : [idx.levels[lv]];
+        for (const c of cands) {
+          try { const part = await getJSON(c); Object.assign(out, part); break; } catch (e) {}
+        }
       }));
       AUDIO = out;
     } else { AUDIO = idx || {}; }
