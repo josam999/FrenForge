@@ -4,6 +4,7 @@
   "a1": "audio/index/a1-repo2.json",
   "a2": "audio/index/a2-repo1.json",
   "b1": "audio/index/b1-repo1.json",
+  "b2": "audio/index/b2-repo3.json",
   "starter": "audio/index/starter-repo1.json",
   "test": "audio/index/test-repo1.json"
  }
