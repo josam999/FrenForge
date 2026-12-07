@@ -1,148 +1,1025 @@
 {
- "items": [
-  {
-   "audio": "Bonjour, madame.",
-   "q": "إيه الجملة اللي سمعتها؟",
-   "options": [
-    "Bonjour, madame.",
-    "Bonsoir, madame.",
-    "Bonne journée, madame.",
-    "Au revoir, madame."
-   ],
-   "a": 0,
-   "ex": "bonjour تحية النهار من الصبح للمغرب."
-  },
-  {
-   "audio": "Bonsoir, monsieur.",
-   "q": "إيه الجملة اللي سمعتها؟",
-   "options": [
-    "Bonjour, monsieur.",
-    "Bonsoir, monsieur.",
-    "Bonne nuit, monsieur.",
-    "Salut, monsieur."
-   ],
-   "a": 1,
-   "ex": "bonsoir بعد المغرب، و bonne nuit قبل النوم بس."
-  },
-  {
-   "audio": "Je voudrais un café, s'il vous plaît.",
-   "q": "هو بيطلب إيه؟",
-   "options": [
-    "Un café",
-    "Un thé",
-    "Une eau",
-    "L'addition"
-   ],
-   "a": 0,
-   "ex": "un café قهوة، و thé شاي."
-  },
-  {
-   "audio": "L'addition, s'il vous plaît.",
-   "q": "هو بيطلب إيه؟",
-   "options": [
-    "La carte",
-    "L'addition",
-    "Un menu",
-    "Une table"
-   ],
-   "a": 1,
-   "ex": "l'addition هي الفاتورة اللي بتطلبها آخر الأكل."
-  },
-  {
-   "audio": "Le train part à neuf heures.",
-   "q": "القطر بيقوم الساعة كام؟",
-   "options": [
-    "Neuf heures",
-    "Dix heures",
-    "Onze heures",
-    "Huit heures"
-   ],
-   "a": 0,
-   "ex": "neuf = تسعة، و dix = عشرة."
-  },
-  {
-   "audio": "J'ai perdu mon portefeuille dans le bus.",
-   "q": "إيه اللي حصل؟",
-   "options": [
-    "Il a oublié son sac.",
-    "Il a perdu son portefeuille.",
-    "On lui a volé son téléphone.",
-    "Il a trouvé un portefeuille."
-   ],
-   "a": 1,
-   "ex": "j'ai perdu = ضيّعت، مش اتسرق."
-  },
-  {
-   "audio": "Mon vol a été annulé à cause de la météo.",
-   "q": "إيه سبب المشكلة؟",
-   "options": [
-    "Une grève",
-    "La météo",
-    "Un retard technique",
-    "Une erreur de réservation"
-   ],
-   "a": 1,
-   "ex": "à cause de la météo = بسبب الجو."
-  },
-  {
-   "audio": "Je cherche un appartement de deux pièces.",
-   "q": "هو بيدور على إيه؟",
-   "options": [
-    "Un studio",
-    "Un appartement de deux pièces",
-    "Une maison",
-    "Une chambre chez l'habitant"
-   ],
-   "a": 1,
-   "ex": "deux pièces = شقة غرفتين."
-  },
-  {
-   "audio": "Il faut que tu sois prêt à huit heures.",
-   "q": "إيه المطلوب؟",
-   "options": [
-    "Être prêt à huit heures",
-    "Partir à huit heures",
-    "Appeler à huit heures",
-    "Attendre jusqu'à huit heures"
-   ],
-   "a": 0,
-   "ex": "sois prêt = خليك جاهز، و partir = تمشي."
-  },
-  {
-   "audio": "Bien qu'il soit tard, il est sorti.",
-   "q": "إيه اللي فهمته؟",
-   "options": [
-    "Il est resté chez lui.",
-    "Il est sorti malgré l'heure tardive.",
-    "Il est sorti parce qu'il était tôt.",
-    "Il est rentré tard."
-   ],
-   "a": 1,
-   "ex": "bien que = رغم إن، فالجملة معناها خرج رغم إن الوقت اتأخر."
-  },
-  {
-   "audio": "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite.",
-   "q": "إيه رأيه الحقيقي؟",
-   "options": [
-    "C'est une réussite.",
-    "Ce n'est pas une réussite.",
-    "C'est un échec total et définitif.",
-    "Il ne veut pas donner d'avis."
-   ],
-   "a": 1,
-   "ex": "التقليل المقصود هنا معناه إنه شايفها فشل، مش نجاح."
-  },
-  {
-   "audio": "Nous devons agir, non par précipitation, mais par devoir.",
-   "q": "إيه سبب التحرك المطلوب؟",
-   "options": [
-    "Par précipitation",
-    "Par devoir",
-    "Par peur",
-    "Par habitude"
-   ],
-   "a": 1,
-   "ex": "non par… mais par… = مش بسبب… لكن بسبب. هنا السبب هو الواجب."
-  }
- ]
+"items": [
+{
+"audio": "Bonjour, madame.",
+"q": "إيه الجملة اللي سمعتها؟",
+"options": [
+"Bonjour, madame.",
+"Bonsoir, madame.",
+"Bonne journée, madame.",
+"Au revoir, madame."
+],
+"a": 0,
+"ex": "bonjour تحية النهار من الصبح للمغرب.",
+"level": "starter",
+"kind": "orig"
+},
+{
+"audio": "Bonsoir, monsieur.",
+"q": "إيه الجملة اللي سمعتها؟",
+"options": [
+"Bonjour, monsieur.",
+"Bonsoir, monsieur.",
+"Bonne nuit, monsieur.",
+"Salut, monsieur."
+],
+"a": 1,
+"ex": "bonsoir بعد المغرب، و bonne nuit قبل النوم بس.",
+"level": "starter",
+"kind": "orig"
+},
+{
+"audio": "Je voudrais un café, s'il vous plaît.",
+"q": "هو بيطلب إيه؟",
+"options": [
+"Un café",
+"Un thé",
+"Une eau",
+"L'addition"
+],
+"a": 0,
+"ex": "un café قهوة، و thé شاي.",
+"level": "starter",
+"kind": "orig"
+},
+{
+"audio": "excusez-moi",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"اسم العيلة",
+"مع السلامة",
+"لو سمحت / آسف",
+"الحساب"
+],
+"a": 2,
+"optsAr": true,
+"ex": "«excusez-moi» معناها لو سمحت / آسف.",
+"level": "starter",
+"kind": "word"
+},
+{
+"audio": "Je suis étudiant.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"أنا رايح السوق.",
+"صباح الخير، اسمي يوسف.",
+"كده كفاية، شكراً.",
+"أنا طالب."
+],
+"a": 3,
+"optsAr": true,
+"ex": "الجملة: «Je suis étudiant.»، ومعناها أنا طالب.",
+"level": "starter",
+"kind": "meaning"
+},
+{
+"audio": "Je voudrais un café.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Mon frère est étudiant.",
+"Je voudrais du pain.",
+"Tu es français ?",
+"Je voudrais un café."
+],
+"a": 3,
+"ex": "اللي سمعته: «Je voudrais un café.»، ومعناها عايز قهوة.",
+"level": "starter",
+"kind": "sentence"
+},
+{
+"audio": "la mère",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"أيوه / لأ",
+"بدرّي",
+"الأم",
+"أحمر"
+],
+"a": 2,
+"optsAr": true,
+"ex": "«la mère» معناها الأم.",
+"level": "starter",
+"kind": "word"
+},
+{
+"audio": "C'est à droite.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"ده على اليمين.",
+"كده كفاية، شكراً.",
+"حضرتك مدام دوبون؟",
+"الساعة كام؟"
+],
+"a": 0,
+"optsAr": true,
+"ex": "الجملة: «C'est à droite.»، ومعناها ده على اليمين.",
+"level": "starter",
+"kind": "meaning"
+},
+{
+"audio": "Deux cafés, s'il vous plaît.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"J'ai un frère et deux sœurs.",
+"C'est trois euros cinquante.",
+"Deux cafés, s'il vous plaît.",
+"C'est un peu cher."
+],
+"a": 2,
+"ex": "اللي سمعته: «Deux cafés, s'il vous plaît.»، ومعناها اتنين قهوة لو سمحت.",
+"level": "starter",
+"kind": "sentence"
+},
+{
+"audio": "une heure",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"رقم",
+"ساعة",
+"ياكل",
+"الأخت"
+],
+"a": 1,
+"optsAr": true,
+"ex": "«une heure» معناها ساعة.",
+"level": "starter",
+"kind": "word"
+},
+{
+"audio": "L'addition, s'il vous plaît.",
+"q": "هو بيطلب إيه؟",
+"options": [
+"La carte",
+"L'addition",
+"Un menu",
+"Une table"
+],
+"a": 1,
+"ex": "l'addition هي الفاتورة اللي بتطلبها آخر الأكل.",
+"level": "a1",
+"kind": "orig"
+},
+{
+"audio": "Le train part à neuf heures.",
+"q": "القطر بيقوم الساعة كام؟",
+"options": [
+"Neuf heures",
+"Dix heures",
+"Onze heures",
+"Huit heures"
+],
+"a": 0,
+"ex": "neuf = تسعة، و dix = عشرة.",
+"level": "a1",
+"kind": "orig"
+},
+{
+"audio": "laisser un message",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"يسيب رسالة",
+"مشروب",
+"يسمع",
+"مكتب"
+],
+"a": 0,
+"optsAr": true,
+"ex": "«laisser un message» معناها يسيب رسالة.",
+"level": "a1",
+"kind": "word"
+},
+{
+"audio": "Du lundi au vendredi.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"عايز أكلم مستر دوبون.",
+"تقدر تستنى؟",
+"من الاتنين للجمعة.",
+"الأوضة فاضية؟"
+],
+"a": 2,
+"optsAr": true,
+"ex": "الجملة: «Du lundi au vendredi.»، ومعناها من الاتنين للجمعة.",
+"level": "a1",
+"kind": "meaning"
+},
+{
+"audio": "Je n'ai pas de réservation.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Où est l'arrêt de bus ?",
+"Prenez la ligne 2, direction Nation.",
+"Qu'est-ce que vous me conseillez ?",
+"Je n'ai pas de réservation."
+],
+"a": 3,
+"ex": "اللي سمعته: «Je n'ai pas de réservation.»، ومعناها معنديش حجز.",
+"level": "a1",
+"kind": "sentence"
+},
+{
+"audio": "un billet",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"تذكرة",
+"مكالمة",
+"وسط البلد",
+"يقابل"
+],
+"a": 0,
+"optsAr": true,
+"ex": "«un billet» معناها تذكرة.",
+"level": "a1",
+"kind": "word"
+},
+{
+"audio": "Qu'est-ce que tu fais le week-end ?",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"بحب أسمع موسيقى.",
+"كطبق أساسي، هختار الفراخ.",
+"الاجتماع يبدأ الساعة ١٠.",
+"بتعمل إيه في الويك إند؟"
+],
+"a": 3,
+"optsAr": true,
+"ex": "الجملة: «Qu'est-ce que tu fais le week-end ?»، ومعناها بتعمل إيه في الويك إند؟",
+"level": "a1",
+"kind": "meaning"
+},
+{
+"audio": "Descendez à la station République.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Où est l'arrêt de bus ?",
+"Je choisis le poulet.",
+"Descendez à la station République.",
+"Un paquet de riz, s'il vous plaît."
+],
+"a": 2,
+"ex": "اللي سمعته: «Descendez à la station République.»، ومعناها انزل في محطة ريبوبليك.",
+"level": "a1",
+"kind": "sentence"
+},
+{
+"audio": "une réservation",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"وسط البلد",
+"بتثلج",
+"حجز",
+"الخط مشغول"
+],
+"a": 2,
+"optsAr": true,
+"ex": "«une réservation» معناها حجز.",
+"level": "a1",
+"kind": "word"
+},
+{
+"audio": "Tu aimes danser ?",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"بشتغل مع فريق من ٥ أفراد.",
+"بحب أسمع موسيقى.",
+"باكت رز لو سمحت.",
+"بتحب ترقص؟"
+],
+"a": 3,
+"optsAr": true,
+"ex": "الجملة: «Tu aimes danser ?»، ومعناها بتحب ترقص؟",
+"level": "a1",
+"kind": "meaning"
+},
+{
+"audio": "J'ai perdu mon portefeuille dans le bus.",
+"q": "إيه اللي حصل؟",
+"options": [
+"Il a oublié son sac.",
+"Il a perdu son portefeuille.",
+"On lui a volé son téléphone.",
+"Il a trouvé un portefeuille."
+],
+"a": 1,
+"ex": "j'ai perdu = ضيّعت، مش اتسرق.",
+"level": "a2",
+"kind": "orig"
+},
+{
+"audio": "Mon vol a été annulé à cause de la météo.",
+"q": "إيه سبب المشكلة؟",
+"options": [
+"Une grève",
+"La météo",
+"Un retard technique",
+"Une erreur de réservation"
+],
+"a": 1,
+"ex": "à cause de la météo = بسبب الجو.",
+"level": "a2",
+"kind": "orig"
+},
+{
+"audio": "chez moi",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"مشكلة",
+"عندي في البيت",
+"حساب",
+"شباك"
+],
+"a": 1,
+"optsAr": true,
+"ex": "«chez moi» معناها عندي في البيت.",
+"level": "a2",
+"kind": "word"
+},
+{
+"audio": "La climatisation ne marche pas.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"التكييف مش شغال.",
+"تحب تيجي؟",
+"القطر بيقوم من رصيف ٧.",
+"مصاريف العمارة داخلة؟"
+],
+"a": 0,
+"optsAr": true,
+"ex": "الجملة: «La climatisation ne marche pas.»، ومعناها التكييف مش شغال.",
+"level": "a2",
+"kind": "meaning"
+},
+{
+"audio": "Tout à coup, il a commencé à pleuvoir.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Tout à coup, il a commencé à pleuvoir.",
+"Il faut réserver une place.",
+"Est-ce qu'il faut changer ?",
+"Ce serait possible de changer de chambre ?"
+],
+"a": 0,
+"ex": "اللي سمعته: «Tout à coup, il a commencé à pleuvoir.»، ومعناها فجأة بدأت تمطر.",
+"level": "a2",
+"kind": "sentence"
+},
+{
+"audio": "raconter",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"السنة الجاية",
+"بينما",
+"يجيب معاه",
+"يحكي"
+],
+"a": 3,
+"optsAr": true,
+"ex": "«raconter» معناها يحكي.",
+"level": "a2",
+"kind": "word"
+},
+{
+"audio": "Je voudrais parler au responsable.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"تحب تيجي؟",
+"مقاسك كام؟",
+"أنا بطولك.",
+"عايز أكلم المسؤول."
+],
+"a": 3,
+"optsAr": true,
+"ex": "الجملة: «Je voudrais parler au responsable.»، ومعناها عايز أكلم المسؤول.",
+"level": "a2",
+"kind": "meaning"
+},
+{
+"audio": "Je suis aussi grand que toi.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Je leur téléphone.",
+"Je parlerai français couramment.",
+"Elle a les cheveux longs.",
+"Je suis aussi grand que toi."
+],
+"a": 3,
+"ex": "اللي سمعته: «Je suis aussi grand que toi.»، ومعناها أنا بطولك.",
+"level": "a2",
+"kind": "sentence"
+},
+{
+"audio": "les charges",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"متأخر",
+"المسؤول",
+"تحويل",
+"مصاريف العمارة"
+],
+"a": 3,
+"optsAr": true,
+"ex": "«les charges» معناها مصاريف العمارة.",
+"level": "a2",
+"kind": "word"
+},
+{
+"audio": "Excusez-moi, il y a un problème avec ma chambre.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"أنا عازمك عندي.",
+"لو سمحت، فيه مشكلة في أوضتي.",
+"اشتريتها امبارح.",
+"هرن عليهم."
+],
+"a": 1,
+"optsAr": true,
+"ex": "الجملة: «Excusez-moi, il y a un problème avec ma chambre.»، ومعناها لو سمحت، فيه مشكلة في أوضتي.",
+"level": "a2",
+"kind": "meaning"
+},
+{
+"audio": "Je cherche un appartement de deux pièces.",
+"q": "هو بيدور على إيه؟",
+"options": [
+"Un studio",
+"Un appartement de deux pièces",
+"Une maison",
+"Une chambre chez l'habitant"
+],
+"a": 1,
+"ex": "deux pièces = شقة غرفتين.",
+"level": "b1",
+"kind": "orig"
+},
+{
+"audio": "Il faut que tu sois prêt à huit heures.",
+"q": "إيه المطلوب؟",
+"options": [
+"Être prêt à huit heures",
+"Partir à huit heures",
+"Appeler à huit heures",
+"Attendre jusqu'à huit heures"
+],
+"a": 0,
+"ex": "sois prêt = خليك جاهز، و partir = تمشي.",
+"level": "b1",
+"kind": "orig"
+},
+{
+"audio": "une chute",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"إقرار / محضر",
+"روشتة",
+"وقعة",
+"يطابق"
+],
+"a": 2,
+"optsAr": true,
+"ex": "«une chute» معناها وقعة.",
+"level": "b1",
+"kind": "word"
+},
+{
+"audio": "Je suis tombé dans l'escalier.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"كان فيها بطاقتي الشخصية والبنكية.",
+"أرغب في تعويض.",
+"وقعت على السلم.",
+"مع خالص التحية، يوسف سامي"
+],
+"a": 2,
+"optsAr": true,
+"ex": "الجملة: «Je suis tombé dans l'escalier.»، ومعناها وقعت على السلم.",
+"level": "b1",
+"kind": "meaning"
+},
+{
+"audio": "Le problème, c'est que les transports coûtent cher.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Il contenait ma carte d'identité et ma carte bancaire.",
+"Le problème, c'est que les transports coûtent cher.",
+"Je travaillais souvent le samedi.",
+"Je suis fatigué, donc je rentre."
+],
+"a": 1,
+"ex": "اللي سمعته: «Le problème, c'est que les transports coûtent cher.»، ومعناها المشكلة إن المواصلات غالية.",
+"level": "b1",
+"kind": "sentence"
+},
+{
+"audio": "un reçu",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"شركة",
+"إيصال",
+"مستأجر",
+"بطاقة هوية"
+],
+"a": 1,
+"optsAr": true,
+"ex": "«un reçu» معناها إيصال.",
+"level": "b1",
+"kind": "word"
+},
+{
+"audio": "Il contenait ma carte d'identité et ma carte bancaire.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"بسمح لنفسي أراسلك.",
+"في رأيي، الشغل من البيت فكرة كويسة.",
+"عندك صورة؟ أيوه عندي واحدة.",
+"كان فيها بطاقتي الشخصية والبنكية."
+],
+"a": 3,
+"optsAr": true,
+"ex": "الجملة: «Il contenait ma carte d'identité et ma carte bancaire.»، ومعناها كان فيها بطاقتي الشخصية والبنكية.",
+"level": "b1",
+"kind": "meaning"
+},
+{
+"audio": "Nous avions réservé, mais il n'y avait plus de place.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Je souhaiterais un dédommagement.",
+"C'est cher, mais c'est de bonne qualité.",
+"J'ai étudié l'économie à l'université.",
+"Nous avions réservé, mais il n'y avait plus de place."
+],
+"a": 3,
+"ex": "اللي سمعته: «Nous avions réservé, mais il n'y avait plus de place.»، ومعناها كنا حجزنا، بس مبقى فيه مكان.",
+"level": "b1",
+"kind": "sentence"
+},
+{
+"audio": "le chauffage",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"شكوى",
+"يتابع",
+"يبلّغ",
+"التدفئة"
+],
+"a": 3,
+"optsAr": true,
+"ex": "«le chauffage» معناها التدفئة.",
+"level": "b1",
+"kind": "word"
+},
+{
+"audio": "Le problème dont je vous parle est sérieux.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"المشكلة اللي بتكلمك عنها خطيرة.",
+"كان فيها بطاقتي الشخصية والبنكية.",
+"مرفق سيرتي الذاتية.",
+"من ناحية… ومن ناحية تانية…"
+],
+"a": 0,
+"optsAr": true,
+"ex": "الجملة: «Le problème dont je vous parle est sérieux.»، ومعناها المشكلة اللي بتكلمك عنها خطيرة.",
+"level": "b1",
+"kind": "meaning"
+},
+{
+"audio": "Bien qu'il soit tard, il est sorti.",
+"q": "إيه اللي فهمته؟",
+"options": [
+"Il est resté chez lui.",
+"Il est sorti malgré l'heure tardive.",
+"Il est sorti parce qu'il était tôt.",
+"Il est rentré tard."
+],
+"a": 1,
+"ex": "bien que = رغم إن، فالجملة معناها خرج رغم إن الوقت اتأخر.",
+"level": "b2",
+"kind": "orig"
+},
+{
+"audio": "retenir l'attention",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"مدة",
+"يجذب الانتباه",
+"ينكر",
+"مرفق"
+],
+"a": 1,
+"optsAr": true,
+"ex": "«retenir l'attention» معناها يجذب الانتباه.",
+"level": "b2",
+"kind": "word"
+},
+{
+"audio": "Il faudrait valider le budget avant lundi.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"مش ممكن ننكر إن الوضع عاجل.",
+"حسب الجورنال، الإصلاح اتوافق عليه.",
+"لازم نعتمد الميزانية قبل الاتنين.",
+"لازم نعتمد الميزانية."
+],
+"a": 2,
+"optsAr": true,
+"ex": "الجملة: «Il faudrait valider le budget avant lundi.»، ومعناها لازم نعتمد الميزانية قبل الاتنين.",
+"level": "b2",
+"kind": "meaning"
+},
+{
+"audio": "Je vous prie de bien vouloir m'indiquer la démarche.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Je vous prie de bien vouloir m'indiquer la démarche.",
+"Je souhaiterais être réacheminé.",
+"Mon vol a été annulé sans préavis.",
+"Il est renouvelable par tacite reconduction."
+],
+"a": 0,
+"ex": "اللي سمعته: «Je vous prie de bien vouloir m'indiquer la démarche.»، ومعناها أرجو منكم توضيح الإجراء.",
+"level": "b2",
+"kind": "sentence"
+},
+{
+"audio": "une ordonnance",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"التأمين الصحي",
+"روشتة",
+"أولوية",
+"في المقابل"
+],
+"a": 1,
+"optsAr": true,
+"ex": "«une ordonnance» معناها روشتة.",
+"level": "b2",
+"kind": "word"
+},
+{
+"audio": "Votre annonce a retenu mon attention.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"إعلانكم جذب انتباهي.",
+"فيه خطر تأخير.",
+"أنا الموقّع أدناه يوسف سامي، لي الشرف أراسلكم.",
+"لازم تبعت ورقة العلاج للتأمين."
+],
+"a": 0,
+"optsAr": true,
+"ex": "الجملة: «Votre annonce a retenu mon attention.»، ومعناها إعلانكم جذب انتباهي.",
+"level": "b2",
+"kind": "meaning"
+},
+{
+"audio": "On ne peut pas nier que la situation est urgente.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Je suis motivé par ce projet.",
+"Je souhaiterais être réacheminé.",
+"On ne peut pas nier que la situation est urgente.",
+"Cela dit, tout le monde n'a pas les mêmes moyens."
+],
+"a": 2,
+"ex": "اللي سمعته: «On ne peut pas nier que la situation est urgente.»، ومعناها مش ممكن ننكر إن الوضع عاجل.",
+"level": "b2",
+"kind": "sentence"
+},
+{
+"audio": "une pièce",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"إخطار مسبق",
+"مستند",
+"ورقة العلاج",
+"إثبات / مستند"
+],
+"a": 1,
+"optsAr": true,
+"ex": "«une pièce» معناها مستند.",
+"level": "b2",
+"kind": "word"
+},
+{
+"audio": "Quant à moi, c'est une bonne nouvelle.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"فيه خطر تأخير.",
+"ده ممكن يخلق فوارق جديدة.",
+"بالنسبة ليا، ده خبر حلو.",
+"النص بيبرز مفارقة."
+],
+"a": 2,
+"optsAr": true,
+"ex": "الجملة: «Quant à moi, c'est une bonne nouvelle.»، ومعناها بالنسبة ليا، ده خبر حلو.",
+"level": "b2",
+"kind": "meaning"
+},
+{
+"audio": "J'ai une mutuelle qui complète le remboursement.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Le texte met en évidence un paradoxe.",
+"Il faut envoyer la feuille de soins à la caisse.",
+"Le présent contrat est conclu pour une durée d'un an.",
+"J'ai une mutuelle qui complète le remboursement."
+],
+"a": 3,
+"ex": "اللي سمعته: «J'ai une mutuelle qui complète le remboursement.»، ومعناها عندي تأمين تكميلي بيكمل التعويض.",
+"level": "b2",
+"kind": "sentence"
+},
+{
+"audio": "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite.",
+"q": "إيه رأيه الحقيقي؟",
+"options": [
+"C'est une réussite.",
+"Ce n'est pas une réussite.",
+"C'est un échec total et définitif.",
+"Il ne veut pas donner d'avis."
+],
+"a": 1,
+"ex": "التقليل المقصود هنا معناه إنه شايفها فشل، مش نجاح.",
+"level": "c1",
+"kind": "orig"
+},
+{
+"audio": "l'ironie",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"يوضح",
+"عينة",
+"مفاجئ",
+"السخرية"
+],
+"a": 3,
+"optsAr": true,
+"ex": "«l'ironie» معناها السخرية.",
+"level": "c1",
+"kind": "word"
+},
+{
+"audio": "Il a mangé tout le gâteau.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"المشروع ده غالي جداً.",
+"(عادي) أكل التورتة كلها.",
+"قال إنه هيجي.",
+"سألوا إذا كنا فاضيين."
+],
+"a": 1,
+"optsAr": true,
+"ex": "الجملة: «Il a mangé tout le gâteau.»، ومعناها (عادي) أكل التورتة كلها.",
+"level": "c1",
+"kind": "meaning"
+},
+{
+"audio": "Il convient de nuancer cette conclusion.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Si vous acceptiez, nous signerions demain.",
+"Cette étude présente un biais méthodologique.",
+"Disons que ce n'était pas son meilleur jour.",
+"Il convient de nuancer cette conclusion."
+],
+"a": 3,
+"ex": "اللي سمعته: «Il convient de nuancer cette conclusion.»، ومعناها لازم نوازن الاستنتاج.",
+"level": "c1",
+"kind": "sentence"
+},
+{
+"audio": "expliquer",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"يوضح",
+"انتقال",
+"حل وسط",
+"يصيغ"
+],
+"a": 0,
+"optsAr": true,
+"ex": "«expliquer» معناها يوضح.",
+"level": "c1",
+"kind": "word"
+},
+{
+"audio": "Ils ont demandé si nous étions disponibles.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"وضّحت إنها خلصت.",
+"صحيح التكلفة عالية، بس العائد سريع.",
+"تلات حجج بتدعم الحل ده.",
+"سألوا إذا كنا متاحين."
+],
+"a": 3,
+"optsAr": true,
+"ex": "الجملة: «Ils ont demandé si nous étions disponibles.»، ومعناها سألوا إذا كنا متاحين.",
+"level": "c1",
+"kind": "meaning"
+},
+{
+"audio": "Cette étude présente un biais.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Il a joué les Cassandre.",
+"Du coup, on reporte.",
+"Cette étude présente un biais.",
+"Ils ont demandé si nous étions disponibles."
+],
+"a": 2,
+"ex": "اللي سمعته: «Cette étude présente un biais.»، ومعناها الدراسة فيها تحيّز.",
+"level": "c1",
+"kind": "sentence"
+},
+{
+"audio": "rapporter",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"ينقل",
+"مفاجئ",
+"عادي / دارج",
+"مثل / مقولة"
+],
+"a": 0,
+"optsAr": true,
+"ex": "«rapporter» معناها ينقل.",
+"level": "c1",
+"kind": "word"
+},
+{
+"audio": "C'est ce point que je souligne.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"النقطة دي هي اللي بشدد عليها.",
+"أنا متاح للأسئلة.",
+"لازم نوازن الاستنتاج.",
+"الصياغة دي عامية أوي لتقرير."
+],
+"a": 0,
+"optsAr": true,
+"ex": "الجملة: «C'est ce point que je souligne.»، ومعناها النقطة دي هي اللي بشدد عليها.",
+"level": "c1",
+"kind": "meaning"
+},
+{
+"audio": "Trois arguments plaident en faveur de cette solution.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Trois arguments plaident en faveur de cette solution.",
+"Elle a expliqué qu'elle avait déjà terminé.",
+"Non seulement le coût augmente, mais encore la qualité baisse.",
+"C'est ce dossier qui pose problème."
+],
+"a": 0,
+"ex": "اللي سمعته: «Trois arguments plaident en faveur de cette solution.»، ومعناها تلات حجج بتدعم الحل ده.",
+"level": "c1",
+"kind": "sentence"
+},
+{
+"audio": "Nous devons agir, non par précipitation, mais par devoir.",
+"q": "إيه سبب التحرك المطلوب؟",
+"options": [
+"Par précipitation",
+"Par devoir",
+"Par peur",
+"Par habitude"
+],
+"a": 1,
+"ex": "non par… mais par… = مش بسبب… لكن بسبب. هنا السبب هو الواجب.",
+"level": "c2",
+"kind": "orig"
+},
+{
+"audio": "étayer",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"يجمع",
+"يدعم",
+"نموذج",
+"واجب"
+],
+"a": 1,
+"optsAr": true,
+"ex": "«étayer» معناها يدعم.",
+"level": "c2",
+"kind": "word"
+},
+{
+"audio": "La corrélation observée ne suffit pas à établir la cause.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"البند ده مش يتفسر كده.",
+"مش ينفع نختزل السؤال لحسابة.",
+"بصرف النظر عن أي بند مخالف، الضمان بيتطبق.",
+"الارتباط الملاحظ مش كفاية لإثبات السبب."
+],
+"a": 3,
+"optsAr": true,
+"ex": "الجملة: «La corrélation observée ne suffit pas à établir la cause.»، ومعناها الارتباط الملاحظ مش كفاية لإثبات السبب.",
+"level": "c2",
+"kind": "meaning"
+},
+{
+"audio": "La gradation donne une force croissante au propos.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Le modèle prédit une hausse de 2 °C à l'horizon 2050.",
+"Selon nos informations, le vote est reporté.",
+"La gradation donne une force croissante au propos.",
+"La métaphore rend l'abstrait sensible."
+],
+"a": 2,
+"ex": "اللي سمعته: «La gradation donne une force croissante au propos.»، ومعناها التدرّج بيدي الكلام قوة متزايدة.",
+"level": "c2",
+"kind": "sentence"
+},
+{
+"audio": "la déontologie",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"مختص",
+"يفي بوعد",
+"أخلاقيات المهنة",
+"التضخيم اللفظي"
+],
+"a": 2,
+"optsAr": true,
+"ex": "«la déontologie» معناها أخلاقيات المهنة.",
+"level": "c2",
+"kind": "word"
+},
+{
+"audio": "Cette clause ne saurait être interprétée ainsi.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"الخاتمة بتكسب التأييد.",
+"النية هنا مهمة زي النتيجة.",
+"استخدام صيغة الشرط بيدل على معلومة غير مؤكدة.",
+"البند ده مش يتفسر كده."
+],
+"a": 3,
+"optsAr": true,
+"ex": "الجملة: «Cette clause ne saurait être interprétée ainsi.»، ومعناها البند ده مش يتفسر كده.",
+"level": "c2",
+"kind": "meaning"
+},
+{
+"audio": "Il ne restait que l'odeur du pain.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"Le narrateur adopte un point de vue omniscient.",
+"La métaphore rend l'abstrait sensible.",
+"Il ne restait que l'odeur du pain.",
+"Il ne s'agit pas de juger, mais de comprendre."
+],
+"a": 2,
+"ex": "اللي سمعته: «Il ne restait que l'odeur du pain.»، ومعناها مفضلش غير ريحة العيش.",
+"level": "c2",
+"kind": "sentence"
+},
+{
+"audio": "une marque de subjectivité",
+"q": "اسمع الكلمة واختار معناها.",
+"options": [
+"فضيلة",
+"علامة ذاتية",
+"مشروع",
+"نموذج"
+],
+"a": 1,
+"optsAr": true,
+"ex": "«une marque de subjectivité» معناها علامة ذاتية.",
+"level": "c2",
+"kind": "word"
+},
+{
+"audio": "Le présent article ne saurait être interprété comme une renonciation.",
+"q": "اسمع الجملة واختار معناها.",
+"options": [
+"الاستعارة بتخلي المجرد محسوس.",
+"المادة دي مش تتفسر كتنازل.",
+"الحرارة بتميل للزيادة.",
+"كانت بتتكلم قليل، بس كل كلمة كان لها وزن."
+],
+"a": 1,
+"optsAr": true,
+"ex": "الجملة: «Le présent article ne saurait être interprété comme une renonciation.»، ومعناها المادة دي مش تتفسر كتنازل.",
+"level": "c2",
+"kind": "meaning"
+},
+{
+"audio": "Ce que nous proposons n'est ni facile ni magique.",
+"q": "أنهي جملة سمعتها بالظبط؟",
+"options": [
+"L'orateur construit un « nous » inclusif qui gomme les divergences.",
+"L'incertitude reste importante.",
+"Ce que nous ferons, nous le ferons ensemble.",
+"Ce que nous proposons n'est ni facile ni magique."
+],
+"a": 3,
+"ex": "اللي سمعته: «Ce que nous proposons n'est ni facile ni magique.»، ومعناها اللي بنقترحه مش سهل ولا سحري.",
+"level": "c2",
+"kind": "sentence"
+}
+]
 }
