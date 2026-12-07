@@ -277,6 +277,18 @@ textarea{min-height:120px;direction:ltr;text-align:left}
 }
 .warn{background:rgba(255,179,64,.10);border:1px solid rgba(255,179,64,.3);color:var(--txt-2)}
 
+
+/* ---------- layout safety (mobile) ---------- */
+html,body{max-width:100%;overflow-x:hidden}
+.app,.topbar,.tabbar{max-width:100%}
+.card,.lvl,.voc,.item,.qopt,.verdict,.note,.steps{min-width:0}
+.lvl .nm,.lvl .bl{display:block}
+.lvl .meta{min-width:0}
+.fr,.ar,.lvl .bl,.lvl .nm,p,h1,h2,h3,.sub,.chip,.tag{overflow-wrap:anywhere;word-break:break-word}
+.steps{margin-inline:0;padding-inline:0}
+img,svg,video{max-width:100%;height:auto}
+.tabbar a span:last-child{display:block}
+
 @media(max-width:360px){
   body{font-size:15.5px}
   .app{padding:14px 12px 22px}
