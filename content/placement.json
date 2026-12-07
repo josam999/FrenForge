@@ -163,6 +163,205 @@
      "label": "c2-04 الخطاب السياسي"
     }
    ]
+  },
+  {
+   "id": "articles",
+   "ar": "الأدوات والجنس",
+   "units": [
+    {
+     "level": "starter",
+     "unit": "starter-04",
+     "label": "starter-04 في القهوة"
+    },
+    {
+     "level": "starter",
+     "unit": "starter-05",
+     "label": "starter-05 الأدوات والألوان"
+    },
+    {
+     "level": "starter",
+     "unit": "starter-10",
+     "label": "starter-10 فين…؟"
+    }
+   ]
+  },
+  {
+   "id": "present",
+   "ar": "المضارع والأفعال",
+   "units": [
+    {
+     "level": "starter",
+     "unit": "starter-09",
+     "label": "starter-09 يومي"
+    },
+    {
+     "level": "a1",
+     "unit": "a1-03",
+     "label": "a1-03 في المطعم"
+    },
+    {
+     "level": "a1",
+     "unit": "a1-09",
+     "label": "a1-09 في التليفون"
+    }
+   ]
+  },
+  {
+   "id": "negq",
+   "ar": "النفي والسؤال",
+   "units": [
+    {
+     "level": "a1",
+     "unit": "a1-01",
+     "label": "a1-01 في المطار"
+    },
+    {
+     "level": "a1",
+     "unit": "a1-02",
+     "label": "a1-02 في الفندق"
+    },
+    {
+     "level": "b2",
+     "unit": "b2-04",
+     "label": "b2-04 التأمين الصحي"
+    }
+   ]
+  },
+  {
+   "id": "past",
+   "ar": "الماضي",
+   "units": [
+    {
+     "level": "a1",
+     "unit": "a1-10",
+     "label": "a1-10 الويك إند اللي فات"
+    },
+    {
+     "level": "a2",
+     "unit": "a2-10",
+     "label": "a2-10 الحكاية بالماضي"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-01",
+     "label": "b1-01 مقابلة عمل"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-05",
+     "label": "b1-05 في الطوارئ"
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "ar": "المستقبل والشرط",
+   "units": [
+    {
+     "level": "a2",
+     "unit": "a2-09",
+     "label": "a2-09 الخطط المستقبلية"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-08",
+     "label": "b1-08 التسجيل في الجامعة"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-06",
+     "label": "b1-06 شكوى في فندق"
+    },
+    {
+     "level": "b2",
+     "unit": "b2-06",
+     "label": "b2-06 التكنولوجيا والمستقبل"
+    }
+   ]
+  },
+  {
+   "id": "pronouns",
+   "ar": "الضمائر",
+   "units": [
+    {
+     "level": "a2",
+     "unit": "a2-04",
+     "label": "a2-04 شراء الهدوم"
+    },
+    {
+     "level": "a2",
+     "unit": "a2-06",
+     "label": "a2-06 العزايم"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-07",
+     "label": "b1-07 ضاع المحفظة"
+    }
+   ]
+  },
+  {
+   "id": "relative",
+   "ar": "الربط والضمائر الموصولة",
+   "units": [
+    {
+     "level": "b1",
+     "unit": "b1-03",
+     "label": "b1-03 التعبير عن الرأي"
+    },
+    {
+     "level": "b1",
+     "unit": "b1-04",
+     "label": "b1-04 مشكلة مع صاحب الشقة"
+    },
+    {
+     "level": "c1",
+     "unit": "c1-04",
+     "label": "c1-04 التراكيب المؤكدة"
+    }
+   ]
+  },
+  {
+   "id": "subj",
+   "ar": "المضارع المنصوب (subjonctif)",
+   "units": [
+    {
+     "level": "b1",
+     "unit": "b1-09",
+     "label": "b1-09 البيئة والنقاش"
+    },
+    {
+     "level": "c1",
+     "unit": "c1-03",
+     "label": "c1-03 الأسلوب غير المباشر"
+    },
+    {
+     "level": "c1",
+     "unit": "c1-07",
+     "label": "c1-07 النقاش الأكاديمي"
+    }
+   ]
+  },
+  {
+   "id": "register",
+   "ar": "الأسلوب والرسمية",
+   "units": [
+    {
+     "level": "b1",
+     "unit": "b1-02",
+     "label": "b1-02 إيميل شغل"
+    },
+    {
+     "level": "c1",
+     "unit": "c1-02",
+     "label": "c1-02 الأسلوب والتسجيل"
+    },
+    {
+     "level": "c2",
+     "unit": "c2-03",
+     "label": "c2-03 الفلسفة والأخلاق"
+    }
+   ]
   }
  ],
  "questions": [
@@ -177,85 +376,8 @@
     "Moi Sami est."
    ],
    "a": 1,
-   "ex": "الفعل s'appeler معناه «يتسمى»، فبنقول Je m'appelle + الاسم."
-  },
-  {
-   "area": "gram",
-   "level": "a1",
-   "q": "اختار الشكل الصح: Je ___ à Paris.",
-   "options": [
-    "habite",
-    "habites",
-    "habitons",
-    "habiter"
-   ],
-   "a": 0,
-   "ex": "مع je بنستخدم habite من غير حرف s، لأن s بتيجي مع tu بس."
-  },
-  {
-   "area": "gram",
-   "level": "a2",
-   "q": "اختار الماضي الصح: Hier, j'___ mangé au restaurant.",
-   "options": [
-    "suis",
-    "ai",
-    "avais",
-    "a"
-   ],
-   "a": 1,
-   "ex": "manger بياخد الفعل المساعد avoir، فبنقول j'ai mangé."
-  },
-  {
-   "area": "gram",
-   "level": "b1",
-   "q": "لو الكلام على حاجة مش واقعية: Si j'avais le temps, je ___.",
-   "options": [
-    "viendrai",
-    "viendrais",
-    "venais",
-    "viens"
-   ],
-   "a": 1,
-   "ex": "بعد si + الماضي الناقص، التاني بيبقى شرطي: je viendrais."
-  },
-  {
-   "area": "gram",
-   "level": "b2",
-   "q": "اختار الصح: Il faut que tu ___ prêt à huit heures.",
-   "options": [
-    "es",
-    "sois",
-    "seras",
-    "être"
-   ],
-   "a": 1,
-   "ex": "بعد il faut que بيجي subjonctif، و sois هي تصريف être مع tu."
-  },
-  {
-   "area": "gram",
-   "level": "c1",
-   "q": "اختار الصح: Bien qu'il ___ tard, il est sorti.",
-   "options": [
-    "est",
-    "soit",
-    "était",
-    "sera"
-   ],
-   "a": 1,
-   "ex": "bien que بياخد subjonctif دايماً، فبنقول bien qu'il soit."
-  },
-  {
-   "area": "gram",
-   "level": "c2",
-   "q": "اختار الصح: Il a réussi ___ travaillant dur.",
-   "options": [
-    "à",
-    "en",
-    "par",
-    "pour"
-   ],
-   "a": 1,
-   "ex": "en + اسم الفاعل (gérondif) بيوضح الوسيلة أو الطريقة: en travaillant."
+   "ex": "الفعل s'appeler معناه «يتسمى»، فبنقول Je m'appelle + الاسم.",
+   "ltr": true
   },
   {
    "area": "vocab",
@@ -269,84 +391,6 @@
    ],
    "a": 1,
    "ex": "merci = شكراً. و s'il vous plaît هي «لو سمحت»."
-  },
-  {
-   "area": "vocab",
-   "level": "a1",
-   "q": "في المطار، «la porte d'embarquement» يعني إيه؟",
-   "options": [
-    "بوابة الصعود",
-    "حزام الأمان",
-    "صالة الوصول",
-    "تذكرة الطيارة"
-   ],
-   "a": 0,
-   "ex": "embarquement = الصعود للطيارة، و porte = بوابة."
-  },
-  {
-   "area": "vocab",
-   "level": "a2",
-   "q": "لما نتكلم عن شقة، «le loyer» معناه؟",
-   "options": [
-    "التأمين",
-    "المفتاح",
-    "الإيجار",
-    "الجيران"
-   ],
-   "a": 2,
-   "ex": "loyer = الإيجار الشهري للشقة."
-  },
-  {
-   "area": "vocab",
-   "level": "b1",
-   "q": "في سياق الشغل، «un stage» يعني؟",
-   "options": [
-    "تدريب",
-    "وظيفة دائمة",
-    "اجتماع",
-    "مرتّب"
-   ],
-   "a": 0,
-   "ex": "stage = تدريب عملي، وغالباً لفترة محددة."
-  },
-  {
-   "area": "vocab",
-   "level": "b2",
-   "q": "في التأمين الصحي، «la franchise» معناها؟",
-   "options": [
-    "قسط التأمين الشهري",
-    "المبلغ اللي بتدفعه قبل ما التأمين يغطي",
-    "مدة العقد",
-    "شرط الإلغاء"
-   ],
-   "a": 1,
-   "ex": "franchise هي الجزء اللي بيدفعه العميل قبل ما شركة التأمين تبدأ تغطي."
-  },
-  {
-   "area": "vocab",
-   "level": "c1",
-   "q": "الفعل «nuancer» معناه إيه؟",
-   "options": [
-    "يكرر نفس الكلام",
-    "يوضّح الفرق بدقة",
-    "يبالغ",
-    "يختصر"
-   ],
-   "a": 1,
-   "ex": "nuancer = تدّي فرق دقيق في المعنى أو النبرة."
-  },
-  {
-   "area": "vocab",
-   "level": "c2",
-   "q": "«une litote» أسلوب معناه؟",
-   "options": [
-    "مبالغة للتأكيد",
-    "تقليل مقصود بيدي معنى أقوى",
-    "سخرية مباشرة",
-    "استعارة طويلة"
-   ],
-   "a": 1,
-   "ex": "litote إنك تقلل من حاجة عشان تأكدها، زي «مش وحش» يعني «حلو»."
   },
   {
    "area": "read",
@@ -363,6 +407,93 @@
    "qFr": "Bonjour, je m'appelle Lina. J'ai vingt ans et j'habite au Caire."
   },
   {
+   "area": "listen",
+   "level": "starter",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Bonjour, madame.",
+    "Bonsoir, madame.",
+    "Bonne nuit, madame.",
+    "Au revoir, madame."
+   ],
+   "a": 0,
+   "ex": "bonjour بتتقال من الصبح للمغرب، bonsoir بعد المغرب.",
+   "audio": "Bonjour, madame.",
+   "ltr": true
+  },
+  {
+   "area": "articles",
+   "level": "starter",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Je voudrais ___ café, s'il vous plaît.",
+   "options": [
+    "un",
+    "une",
+    "de la",
+    "des"
+   ],
+   "a": 0,
+   "ex": "café كلمة مذكرة، فبنقول un café.",
+   "ltr": true
+  },
+  {
+   "area": "articles",
+   "level": "starter",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "J'habite à Paris. C'est ___ belle ville.",
+   "options": [
+    "un",
+    "les",
+    "une",
+    "le"
+   ],
+   "a": 2,
+   "ex": "ville مؤنثة، فالصفة belle والأداة une.",
+   "ltr": true
+  },
+  {
+   "area": "present",
+   "level": "starter",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Nous ___ français.",
+   "options": [
+    "parlez",
+    "parlons",
+    "parle",
+    "parlent"
+   ],
+   "a": 1,
+   "ex": "مع nous آخر الفعل -ons: nous parlons.",
+   "ltr": true
+  },
+  {
+   "area": "gram",
+   "level": "a1",
+   "q": "اختار الشكل الصح: Je ___ à Paris.",
+   "options": [
+    "habite",
+    "habites",
+    "habitons",
+    "habiter"
+   ],
+   "a": 0,
+   "ex": "مع je بنستخدم habite من غير حرف s، لأن s بتيجي مع tu بس.",
+   "ltr": true
+  },
+  {
+   "area": "vocab",
+   "level": "a1",
+   "q": "في المطار، «la porte d'embarquement» يعني إيه؟",
+   "options": [
+    "بوابة الصعود",
+    "حزام الأمان",
+    "صالة الوصول",
+    "تذكرة الطيارة"
+   ],
+   "a": 0,
+   "ex": "embarquement = الصعود للطيارة، و porte = بوابة."
+  },
+  {
    "area": "read",
    "level": "a1",
    "q": "القطر بيقوم الساعة كام؟",
@@ -375,6 +506,122 @@
    "a": 1,
    "ex": "huit heures du matin = تمانية الصبح.",
    "qFr": "Le train part à huit heures du matin, quai numéro trois."
+  },
+  {
+   "area": "listen",
+   "level": "a1",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Je voudrais un café, s'il vous plaît.",
+    "Je voudrais l'addition, s'il vous plaît.",
+    "Je voudrais un verre d'eau, s'il vous plaît.",
+    "Je voudrais réserver une table."
+   ],
+   "a": 0,
+   "ex": "un café = قهوة، و l'addition = الحساب.",
+   "audio": "Je voudrais un café, s'il vous plaît.",
+   "ltr": true
+  },
+  {
+   "area": "articles",
+   "level": "a1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Je vais ___ marché.",
+   "options": [
+    "aux",
+    "à la",
+    "à l'",
+    "au"
+   ],
+   "a": 3,
+   "ex": "à + le بتتحول au: au marché.",
+   "ltr": true
+  },
+  {
+   "area": "present",
+   "level": "a1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Vous ___ le train à huit heures ?",
+   "options": [
+    "prend",
+    "prenons",
+    "prenez",
+    "prennent"
+   ],
+   "a": 2,
+   "ex": "مع vous الفعل prendre بيبقى prenez.",
+   "ltr": true
+  },
+  {
+   "area": "negq",
+   "level": "a1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Je ___ comprends ___ la question.",
+   "options": [
+    "ne / pas",
+    "ne / plus",
+    "n' / pas",
+    "pas / ne"
+   ],
+   "a": 0,
+   "ex": "النفي بيتحط حوالين الفعل: ne comprends pas (مش فاهم).",
+   "ltr": true
+  },
+  {
+   "area": "negq",
+   "level": "a1",
+   "q": "إزاي تسأل «فين البوابة؟»",
+   "options": [
+    "Où la porte est-ce ?",
+    "Est-ce que où la porte ?",
+    "Est où la porte ?",
+    "Où est la porte ?"
+   ],
+   "a": 3,
+   "ex": "كلمة السؤال Où في الأول وبعدها الفعل: Où est la porte ?",
+   "ltr": true
+  },
+  {
+   "area": "past",
+   "level": "a1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Hier, nous ___ au cinéma.",
+   "options": [
+    "sommes allé",
+    "allons",
+    "avons allé",
+    "sommes allés"
+   ],
+   "a": 3,
+   "ex": "aller بيتصرف مع être، والفاعل جمع فالتصريف allés.",
+   "ltr": true
+  },
+  {
+   "area": "gram",
+   "level": "a2",
+   "q": "اختار الماضي الصح: Hier, j'___ mangé au restaurant.",
+   "options": [
+    "suis",
+    "ai",
+    "avais",
+    "a"
+   ],
+   "a": 1,
+   "ex": "manger بياخد الفعل المساعد avoir، فبنقول j'ai mangé.",
+   "ltr": true
+  },
+  {
+   "area": "vocab",
+   "level": "a2",
+   "q": "لما نتكلم عن شقة، «le loyer» معناه؟",
+   "options": [
+    "التأمين",
+    "المفتاح",
+    "الإيجار",
+    "الجيران"
+   ],
+   "a": 2,
+   "ex": "loyer = الإيجار الشهري للشقة."
   },
   {
    "area": "read",
@@ -391,6 +638,108 @@
    "qFr": "Je cherche un appartement de deux pièces, pas trop loin du centre."
   },
   {
+   "area": "listen",
+   "level": "a2",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Le train pour Lyon part à neuf heures.",
+    "Le train pour Lyon part à dix heures.",
+    "Le train pour Lille part à neuf heures.",
+    "Le train pour Lyon arrive à neuf heures."
+   ],
+   "a": 0,
+   "ex": "part = بيقوم، و neuf = تسعة.",
+   "audio": "Le train pour Lyon part à neuf heures.",
+   "ltr": true
+  },
+  {
+   "area": "present",
+   "level": "a2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Ils ne ___ pas venir demain.",
+   "options": [
+    "pouvons",
+    "peut",
+    "pouvent",
+    "peuvent"
+   ],
+   "a": 3,
+   "ex": "مع ils الفعل pouvoir بيبقى peuvent.",
+   "ltr": true
+  },
+  {
+   "area": "past",
+   "level": "a2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Quand j'étais petit, je ___ au foot tous les jours.",
+   "options": [
+    "jouais",
+    "ai joué",
+    "jouerai",
+    "joue"
+   ],
+   "a": 0,
+   "ex": "العادة في الماضي بتتقال بالـ imparfait: jouais.",
+   "ltr": true
+  },
+  {
+   "area": "future",
+   "level": "a2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Demain, il ___ beau.",
+   "options": [
+    "faisait",
+    "fera",
+    "ferait",
+    "fait"
+   ],
+   "a": 1,
+   "ex": "الكلام عن بكرة بالـ futur simple: il fera beau.",
+   "ltr": true
+  },
+  {
+   "area": "pronouns",
+   "level": "a2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Tu connais Marie ? — Oui, je ___ connais bien.",
+   "options": [
+    "leur",
+    "le",
+    "lui",
+    "la"
+   ],
+   "a": 3,
+   "ex": "Marie مفعول مباشر مؤنث، فالضمير la.",
+   "ltr": true
+  },
+  {
+   "area": "gram",
+   "level": "b1",
+   "q": "لو الكلام على حاجة مش واقعية: Si j'avais le temps, je ___.",
+   "options": [
+    "viendrai",
+    "viendrais",
+    "venais",
+    "viens"
+   ],
+   "a": 1,
+   "ex": "بعد si + الماضي الناقص، التاني بيبقى شرطي: je viendrais.",
+   "ltr": true
+  },
+  {
+   "area": "vocab",
+   "level": "b1",
+   "q": "في سياق الشغل، «un stage» يعني؟",
+   "options": [
+    "تدريب",
+    "وظيفة دائمة",
+    "اجتماع",
+    "مرتّب"
+   ],
+   "a": 0,
+   "ex": "stage = تدريب عملي، وغالباً لفترة محددة."
+  },
+  {
    "area": "read",
    "level": "b1",
    "q": "إيه اللي حصل بعد ما بعت السي في؟",
@@ -403,6 +752,137 @@
    "a": 1,
    "ex": "je n'ai toujours pas de réponse = لسه مفيش رد.",
    "qFr": "J'ai envoyé mon CV lundi, mais je n'ai toujours pas de réponse."
+  },
+  {
+   "area": "listen",
+   "level": "b1",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "J'ai perdu mon portefeuille dans le bus.",
+    "J'ai oublié mon portefeuille à la maison.",
+    "On m'a volé mon portefeuille dans le bus.",
+    "J'ai trouvé un portefeuille dans le bus."
+   ],
+   "a": 0,
+   "ex": "j'ai perdu = ضيّعت، و j'ai oublié = نسيت.",
+   "audio": "J'ai perdu mon portefeuille dans le bus.",
+   "ltr": true
+  },
+  {
+   "area": "past",
+   "level": "b1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Quand je suis arrivé, le film ___ déjà commencé.",
+   "options": [
+    "aurait",
+    "avait",
+    "avait été",
+    "a"
+   ],
+   "a": 1,
+   "ex": "الحدث اللي حصل قبل حدث تاني في الماضي بيتقال بالـ plus-que-parfait: avait commencé.",
+   "ltr": true
+  },
+  {
+   "area": "future",
+   "level": "b1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Si tu viens, je ___ content.",
+   "options": [
+    "suis",
+    "serai",
+    "serais",
+    "étais"
+   ],
+   "a": 1,
+   "ex": "si + المضارع بيتبعه المستقبل: je serai.",
+   "ltr": true
+  },
+  {
+   "area": "pronouns",
+   "level": "b1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Tu vas à la banque ? — Oui, j'___ vais maintenant.",
+   "options": [
+    "y",
+    "en",
+    "lui",
+    "le"
+   ],
+   "a": 0,
+   "ex": "y بيحل محل مكان بعد à: j'y vais.",
+   "ltr": true
+  },
+  {
+   "area": "relative",
+   "level": "b1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Le film ___ j'ai vu hier était excellent.",
+   "options": [
+    "qui",
+    "que",
+    "dont",
+    "où"
+   ],
+   "a": 1,
+   "ex": "que بتحل محل المفعول المباشر (le film).",
+   "ltr": true
+  },
+  {
+   "area": "subj",
+   "level": "b1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Il faut que tu ___ à l'heure.",
+   "options": [
+    "es",
+    "sois",
+    "seras",
+    "étais"
+   ],
+   "a": 1,
+   "ex": "بعد il faut que بنستخدم subjonctif: sois.",
+   "ltr": true
+  },
+  {
+   "area": "register",
+   "level": "b1",
+   "q": "أنهي نهاية إيميل رسمي مناسبة؟",
+   "options": [
+    "Cordialement,",
+    "Bisous,",
+    "À+",
+    "Salut,"
+   ],
+   "a": 0,
+   "ex": "Cordialement نهاية رسمية ومحترمة، والباقي للأصحاب.",
+   "ltr": true
+  },
+  {
+   "area": "gram",
+   "level": "b2",
+   "q": "اختار الصح: Il faut que tu ___ prêt à huit heures.",
+   "options": [
+    "es",
+    "sois",
+    "seras",
+    "être"
+   ],
+   "a": 1,
+   "ex": "بعد il faut que بيجي subjonctif، و sois هي تصريف être مع tu.",
+   "ltr": true
+  },
+  {
+   "area": "vocab",
+   "level": "b2",
+   "q": "في التأمين الصحي، «la franchise» معناها؟",
+   "options": [
+    "قسط التأمين الشهري",
+    "المبلغ اللي بتدفعه قبل ما التأمين يغطي",
+    "مدة العقد",
+    "شرط الإلغاء"
+   ],
+   "a": 1,
+   "ex": "franchise هي الجزء اللي بيدفعه العميل قبل ما شركة التأمين تبدأ تغطي."
   },
   {
    "area": "read",
@@ -419,6 +899,108 @@
    "qFr": "Le contrat prévoit une période d'essai de trois mois, renouvelable une fois."
   },
   {
+   "area": "listen",
+   "level": "b2",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Mon vol a été annulé à cause de la météo.",
+    "Mon vol a été retardé à cause de la météo.",
+    "Mon vol a été annulé à cause d'une grève.",
+    "Ma réservation a été annulée à cause de la météo."
+   ],
+   "a": 0,
+   "ex": "annulé = اتلغى، و retardé = اتأخر.",
+   "audio": "Mon vol a été annulé à cause de la météo.",
+   "ltr": true
+  },
+  {
+   "area": "negq",
+   "level": "b2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Je n'ai pas besoin ___ aide.",
+   "options": [
+    "des",
+    "d'",
+    "de l'",
+    "de la"
+   ],
+   "a": 1,
+   "ex": "بعد النفي مع besoin بنقول de من غير أداة: pas besoin d'aide.",
+   "ltr": true
+  },
+  {
+   "area": "future",
+   "level": "b2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Si j'avais plus de temps, je ___ ce livre.",
+   "options": [
+    "lirais",
+    "lisais",
+    "lirai",
+    "lise"
+   ],
+   "a": 0,
+   "ex": "si + imparfait بيتبعه conditionnel: je lirais.",
+   "ltr": true
+  },
+  {
+   "area": "pronouns",
+   "level": "b2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Il demande des conseils. Je ___ donne.",
+   "options": [
+    "le lui",
+    "lui en",
+    "en lui",
+    "lui y"
+   ],
+   "a": 1,
+   "ex": "الترتيب الصح: lui قبل en: je lui en donne.",
+   "ltr": true
+  },
+  {
+   "area": "relative",
+   "level": "b2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "C'est une décision ___ dépend l'avenir de l'entreprise.",
+   "options": [
+    "où",
+    "dont",
+    "qui",
+    "que"
+   ],
+   "a": 1,
+   "ex": "dépendre de، فالضمير الموصول dont.",
+   "ltr": true
+  },
+  {
+   "area": "gram",
+   "level": "c1",
+   "q": "اختار الصح: Bien qu'il ___ tard, il est sorti.",
+   "options": [
+    "est",
+    "soit",
+    "était",
+    "sera"
+   ],
+   "a": 1,
+   "ex": "bien que بياخد subjonctif دايماً، فبنقول bien qu'il soit.",
+   "ltr": true
+  },
+  {
+   "area": "vocab",
+   "level": "c1",
+   "q": "الفعل «nuancer» معناه إيه؟",
+   "options": [
+    "يكرر نفس الكلام",
+    "يوضّح الفرق بدقة",
+    "يبالغ",
+    "يختصر"
+   ],
+   "a": 1,
+   "ex": "nuancer = تدّي فرق دقيق في المعنى أو النبرة."
+  },
+  {
    "area": "read",
    "level": "c1",
    "q": "موقف اللجنة من القرار؟",
@@ -431,6 +1013,92 @@
    "a": 1,
    "ex": "loin d'être convaincu = بعيد عن الاقتناع، و renvoyer la décision = تأجيل القرار.",
    "qFr": "Loin d'être convaincu, le comité a préféré renvoyer la décision à la semaine suivante."
+  },
+  {
+   "area": "listen",
+   "level": "c1",
+   "q": "اسمع واختار الجملة اللي سمعتها.",
+   "options": [
+    "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite.",
+    "Franchement, c'est une vraie réussite.",
+    "Franchement, on pouvait faire mieux, mais c'est bien.",
+    "Franchement, je ne m'attendais pas à un échec."
+   ],
+   "a": 0,
+   "ex": "الأسلوب هنا تهكمي: «مش ده اللي نسميه نجاح» يعني فشل.",
+   "audio": "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite.",
+   "ltr": true
+  },
+  {
+   "area": "relative",
+   "level": "c1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "C'est de cette question ___ nous parlons.",
+   "options": [
+    "dont",
+    "que",
+    "qui",
+    "où"
+   ],
+   "a": 1,
+   "ex": "في تركيب c'est … que بعد الحرف de بنقول que.",
+   "ltr": true
+  },
+  {
+   "area": "subj",
+   "level": "c1",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Bien qu'il ___ fatigué, il a continué.",
+   "options": [
+    "serait",
+    "est",
+    "soit",
+    "sera"
+   ],
+   "a": 2,
+   "ex": "bien que بيتبعه subjonctif: soit.",
+   "ltr": true
+  },
+  {
+   "area": "register",
+   "level": "c1",
+   "q": "في جواب لعميل، الأنسب إيه؟",
+   "options": [
+    "Nous vous prions de bien vouloir nous excuser.",
+    "Excuse-nous, ok ?",
+    "Pardon hein.",
+    "Désolé pour le souci !"
+   ],
+   "a": 0,
+   "ex": "مع العميل بنستخدم صيغة رسمية مهذبة.",
+   "ltr": true
+  },
+  {
+   "area": "gram",
+   "level": "c2",
+   "q": "اختار الصح: Il a réussi ___ travaillant dur.",
+   "options": [
+    "à",
+    "en",
+    "par",
+    "pour"
+   ],
+   "a": 1,
+   "ex": "en + اسم الفاعل (gérondif) بيوضح الوسيلة أو الطريقة: en travaillant.",
+   "ltr": true
+  },
+  {
+   "area": "vocab",
+   "level": "c2",
+   "q": "«une litote» أسلوب معناه؟",
+   "options": [
+    "مبالغة للتأكيد",
+    "تقليل مقصود بيدي معنى أقوى",
+    "سخرية مباشرة",
+    "استعارة طويلة"
+   ],
+   "a": 1,
+   "ex": "litote إنك تقلل من حاجة عشان تأكدها، زي «مش وحش» يعني «حلو»."
   },
   {
    "area": "read",
@@ -448,90 +1116,6 @@
   },
   {
    "area": "listen",
-   "level": "starter",
-   "q": "اسمع واختار الجملة اللي سمعتها.",
-   "options": [
-    "Bonjour, madame.",
-    "Bonsoir, madame.",
-    "Bonne nuit, madame.",
-    "Au revoir, madame."
-   ],
-   "a": 0,
-   "ex": "bonjour بتتقال من الصبح للمغرب، bonsoir بعد المغرب.",
-   "audio": "Bonjour, madame."
-  },
-  {
-   "area": "listen",
-   "level": "a1",
-   "q": "اسمع واختار الجملة اللي سمعتها.",
-   "options": [
-    "Je voudrais un café, s'il vous plaît.",
-    "Je voudrais l'addition, s'il vous plaît.",
-    "Je voudrais un verre d'eau, s'il vous plaît.",
-    "Je voudrais réserver une table."
-   ],
-   "a": 0,
-   "ex": "un café = قهوة، و l'addition = الحساب.",
-   "audio": "Je voudrais un café, s'il vous plaît."
-  },
-  {
-   "area": "listen",
-   "level": "a2",
-   "q": "اسمع واختار الجملة اللي سمعتها.",
-   "options": [
-    "Le train pour Lyon part à neuf heures.",
-    "Le train pour Lyon part à dix heures.",
-    "Le train pour Lille part à neuf heures.",
-    "Le train pour Lyon arrive à neuf heures."
-   ],
-   "a": 0,
-   "ex": "part = بيقوم، و neuf = تسعة.",
-   "audio": "Le train pour Lyon part à neuf heures."
-  },
-  {
-   "area": "listen",
-   "level": "b1",
-   "q": "اسمع واختار الجملة اللي سمعتها.",
-   "options": [
-    "J'ai perdu mon portefeuille dans le bus.",
-    "J'ai oublié mon portefeuille à la maison.",
-    "On m'a volé mon portefeuille dans le bus.",
-    "J'ai trouvé un portefeuille dans le bus."
-   ],
-   "a": 0,
-   "ex": "j'ai perdu = ضيّعت، و j'ai oublié = نسيت.",
-   "audio": "J'ai perdu mon portefeuille dans le bus."
-  },
-  {
-   "area": "listen",
-   "level": "b2",
-   "q": "اسمع واختار الجملة اللي سمعتها.",
-   "options": [
-    "Mon vol a été annulé à cause de la météo.",
-    "Mon vol a été retardé à cause de la météo.",
-    "Mon vol a été annulé à cause d'une grève.",
-    "Ma réservation a été annulée à cause de la météo."
-   ],
-   "a": 0,
-   "ex": "annulé = اتلغى، و retardé = اتأخر.",
-   "audio": "Mon vol a été annulé à cause de la météo."
-  },
-  {
-   "area": "listen",
-   "level": "c1",
-   "q": "اسمع واختار الجملة اللي سمعتها.",
-   "options": [
-    "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite.",
-    "Franchement, c'est une vraie réussite.",
-    "Franchement, on pouvait faire mieux, mais c'est bien.",
-    "Franchement, je ne m'attendais pas à un échec."
-   ],
-   "a": 0,
-   "ex": "الأسلوب هنا تهكمي: «مش ده اللي نسميه نجاح» يعني فشل.",
-   "audio": "Franchement, ce n'est pas ce qu'on pourrait appeler une réussite."
-  },
-  {
-   "area": "listen",
    "level": "c2",
    "q": "اسمع واختار الجملة اللي سمعتها.",
    "options": [
@@ -542,7 +1126,37 @@
    ],
    "a": 0,
    "ex": "التركيب non par… mais par… بيصحح التوقع: مش بسبب العجلة، لكن بسبب الواجب.",
-   "audio": "Nous devons agir, non par précipitation, mais par devoir."
+   "audio": "Nous devons agir, non par précipitation, mais par devoir.",
+   "ltr": true
+  },
+  {
+   "area": "subj",
+   "level": "c2",
+   "q": "كمّل الجملة بالصح.",
+   "qFr": "Pour peu qu'il ___ du temps, il viendra.",
+   "options": [
+    "a",
+    "ait",
+    "avait",
+    "aura"
+   ],
+   "a": 1,
+   "ex": "pour peu que بيتبعه subjonctif: ait.",
+   "ltr": true
+  },
+  {
+   "area": "register",
+   "level": "c2",
+   "q": "أنهي جملة فيها قصر بمعنى «بس»؟",
+   "options": [
+    "Il n'y a pas de places.",
+    "Il reste deux places.",
+    "Il reste plusieurs places.",
+    "Il ne reste que deux places."
+   ],
+   "a": 3,
+   "ex": "ne … que معناها «بس»: مفيش غير مكانين.",
+   "ltr": true
   }
  ]
 }
