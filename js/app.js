@@ -178,6 +178,7 @@ async function render() {
   // no view paints play buttons until the audio index has resolved
   if (!audioLoaded) { try { await loadAudioIndex(); } catch (e) {} }
   const p = parseHash();
+  appEl.classList.remove('short');
   paintBadges();
   backBtn.hidden = p.length === 0;
   document.querySelectorAll('#tabbar a').forEach(a => {
@@ -369,7 +370,7 @@ function bindWriting(u) {
 /* ---------------- placement ---------------- */
 async function viewPlacement(sub) {
   if (sub === 'start') {
-    try { await startPlacement(); } catch (e) { appEl.innerHTML = '<h1>تحديد المستوى</h1><div class="card">الاختبار مش جاهز على السيرفر لسه. جرّب تاني بعد شوية.</div>'; }
+    try { await startPlacement(); } catch (e) { appEl.innerHTML = '<h1>تحديد المستوى</h1><div class="card">الاختبار مش جاهز على السيرفر لسه. جرّب تاني بعد شوية.</div>'; appEl.classList.add('short'); }
     return;
   }
   if (S.placement && sub !== 'redo') { renderPlacementResult(S.placement); return; }
@@ -464,12 +465,14 @@ async function viewListening() {
     '<div class="mt"><button class="btn" data-act="lnext">' + (st.qi + 1 < st.items.length ? 'التالي' : 'خلصت') + '</button></div>';
   h += '</div>';
   appEl.innerHTML = h;
+  if (answered == null) appEl.classList.add('short');
 }
 
 /* ---------------- review ---------------- */
 async function viewReview() {
   if (!S.review.length) {
     appEl.innerHTML = '<h1>المراجعة</h1><div class="card">مفيش حاجة مستنية. أي سؤال تغلط فيه هيتحفظ هنا تلقائياً.</div>';
+    appEl.classList.add('short');
     return;
   }
   const item = S.review[0];
