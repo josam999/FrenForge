@@ -230,8 +230,8 @@ async function viewHome() {
       '<span class="dot" style="background:' + (LEVEL_COLORS[L.id] || '#93c5fd') + '">' + esc(L.cefr) + '</span>' +
       '<span class="meta"><span class="nm">' + esc(L.titleAr) + '</span>' +
       '<span class="bl">' + esc(L.blurb) + '</span>' +
-      '<span class="bar"><i style="width:' + pct + '%"></i></span></span>' +
-      '<span class="sub">' + arDigits(done) + '/' + arDigits(units.length) + '</span></a>';
+      '<span class="lc-foot"><span class="bar"><i style="width:' + pct + '%"></i></span>' +
+      '<span class="lc-pct">' + arDigits(done) + '/' + arDigits(units.length) + '</span></span></span></a>';
   }
   html += '</div>';
   html += '<h2>أدوات</h2><div class="grid">' +
