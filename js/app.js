@@ -6,6 +6,8 @@ const backBtn = document.getElementById('backBtn');
 const toastEl = document.getElementById('toast');
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// option text often ends in its own full stop; don't add a second one
+const dot = s => { const t = String(s == null ? '' : s).trim(); return /[.!?…]$/.test(t) ? t : t + '.'; };
 const arDigits = s => String(s == null ? '' : s).replace(/[<>]/g, '').replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 let toastT = 0;
 function toast(m) {
@@ -393,7 +395,7 @@ function stepPractice(u, qi) {
     h += '<button class="' + cls + '" data-act="opt" data-i="' + i + '"><span class="k">' + 'ABCD'[i] + '</span><span class="' + (q.ltr ? 'fr inline' : '') + '">' + esc(o) + '</span></button>';
   });
   if (answered != null) {
-    h += '<div class="exp">' + (answered === q.a ? '✅ صح. ' : '❌ الإجابة الصح: ' + esc(q.options[q.a]) + '. ') + esc(q.ex || '') + '</div>';
+    h += '<div class="exp">' + (answered === q.a ? '✅ صح. ' : '❌ الإجابة الصح: ' + esc(dot(q.options[q.a])) + ' ') + esc(q.ex || '') + '</div>';
     h += '<div class="mt"><button class="btn" data-act="qnext" data-i="' + qi + '">' + (qi + 1 < qs.length ? 'السؤال اللي بعده' : 'خلصت التدريب') + '</button></div>';
   }
   h += '</div>';
@@ -511,7 +513,7 @@ async function viewListening() {
     if (answered != null) { if (i === q.a) cls += ' ok'; else if (i === answered) cls += ' bad'; }
     h += '<button class="' + cls + '" data-act="lopt" data-i="' + i + '"><span class="k">' + 'ABCD'[i] + '</span><span class="fr inline">' + esc(o) + '</span></button>';
   });
-  if (answered != null) h += '<div class="exp">' + (answered === q.a ? '✅ صح. ' : '❌ الصح: ' + esc(q.options[q.a]) + '. ') + esc(q.ex || '') + '</div>' +
+  if (answered != null) h += '<div class="exp">' + (answered === q.a ? '✅ صح. ' : '❌ الصح: ' + esc(dot(q.options[q.a])) + ' ') + esc(q.ex || '') + '</div>' +
     '<div class="mt"><button class="btn" data-act="lnext">' + (st.qi + 1 < st.items.length ? 'التالي' : 'خلصت') + '</button></div>';
   h += '</div>';
   appEl.innerHTML = h;
@@ -541,7 +543,7 @@ async function viewReview() {
     if (answered != null) { if (i === q.a) cls += ' ok'; else if (i === answered) cls += ' bad'; }
     h += '<button class="' + cls + '" data-act="ropt" data-i="' + i + '"><span class="k">' + 'ABCD'[i] + '</span><span class="' + (q.ltr ? 'fr inline' : '') + '">' + esc(o) + '</span></button>';
   });
-  if (answered != null) h += '<div class="exp">' + (answered === q.a ? '✅ صح. ' : '❌ الصح: ' + esc(q.options[q.a]) + '. ') + esc(q.ex || '') + '</div>' +
+  if (answered != null) h += '<div class="exp">' + (answered === q.a ? '✅ صح. ' : '❌ الصح: ' + esc(dot(q.options[q.a])) + ' ') + esc(q.ex || '') + '</div>' +
     '<div class="mt"><button class="btn" data-act="rnext">التالي</button></div>';
   h += '</div>';
   appEl.innerHTML = h;
