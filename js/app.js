@@ -6,7 +6,7 @@ const backBtn = document.getElementById('backBtn');
 const toastEl = document.getElementById('toast');
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const arDigits = s => String(s).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+const arDigits = s => String(s == null ? '' : s).replace(/[<>]/g, '').replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 let toastT = 0;
 function toast(m) {
   toastEl.textContent = m; toastEl.hidden = false;
@@ -21,11 +21,59 @@ function defaultState() {
            drafts: {}, placement: null, listening: null, lastUnit: null,
            settings: { rate: 1 }, started: Date.now() };
 }
+const RATES = [0.8, 0.9, 1, 1.1];
+const KEY_RE = /^[A-Za-z0-9:_-]{1,64}$/;
+const isPlain = o => !!o && typeof o === 'object' && !Array.isArray(o);
+const posInt = v => (typeof v === 'number' && isFinite(v) && v >= 0) ? Math.min(Math.floor(v), 1e9) : null;
+function cleanMap(o, val) {
+  const out = {};
+  if (!isPlain(o)) return out;
+  for (const k of Object.keys(o)) { if (!KEY_RE.test(k)) continue; const c = val(o[k]); if (c !== undefined) out[k] = c; }
+  return out;
+}
+/* Everything shown on screen can come from an imported file or from localStorage, and both are
+   user-supplied. Only known keys with known shapes survive this; nothing is trusted verbatim. */
+function sanitizeState(raw) {
+  const d = defaultState();
+  if (!isPlain(raw)) return d;
+  const nx = posInt(raw.xp); if (nx !== null) d.xp = nx;
+  const ns = posInt(raw.streak); if (ns !== null) d.streak = ns;
+  if (typeof raw.lastDay === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.lastDay)) d.lastDay = raw.lastDay;
+  const nst = posInt(raw.started); if (nst !== null) d.started = nst;
+  if (typeof raw.lastUnit === 'string' && KEY_RE.test(raw.lastUnit)) d.lastUnit = raw.lastUnit;
+  d.progress = cleanMap(raw.progress, v => Array.isArray(v) ? [0,1,2,3,4].map(i => !!v[i]) : undefined);
+  d.wrong = cleanMap(raw.wrong, v => (isPlain(v) && typeof v.unitId === 'string' && KEY_RE.test(v.unitId))
+    ? { unitId: v.unitId, ts: posInt(v.ts) || 0 } : undefined);
+  if (Array.isArray(raw.review)) {
+    d.review = raw.review.slice(0, 2000)
+      .filter(r => isPlain(r) && typeof r.qid === 'string' && KEY_RE.test(r.qid) && typeof r.unitId === 'string' && KEY_RE.test(r.unitId))
+      .map(r => ({ qid: r.qid, unitId: r.unitId, ts: posInt(r.ts) || 0 }));
+  }
+  d.drafts = cleanMap(raw.drafts, v => typeof v === 'string' ? v.slice(0, 5000) : undefined);
+  if (isPlain(raw.settings) && RATES.indexOf(raw.settings.rate) >= 0) d.settings.rate = raw.settings.rate;
+  if (isPlain(raw.placement) && typeof raw.placement.level === 'string' && KEY_RE.test(raw.placement.level) && Array.isArray(raw.placement.areas)) {
+    const p = raw.placement;
+    d.placement = {
+      level: p.level, date: posInt(p.date) || 0, right: posInt(p.right) || 0, total: posInt(p.total) || 0,
+      areas: p.areas.slice(0, 30).filter(isPlain).map(a => ({
+        ar: typeof a.ar === 'string' ? a.ar.slice(0, 120) : '',
+        right: posInt(a.right) || 0, total: posInt(a.total) || 0,
+        weak: !!a.weak, conclusive: !!a.conclusive,
+        units: Array.isArray(a.units) ? a.units.slice(0, 20)
+          .filter(u => isPlain(u) && typeof u.level === 'string' && KEY_RE.test(u.level) && typeof u.unit === 'string' && KEY_RE.test(u.unit))
+          .map(u => ({ level: u.level, unit: u.unit, label: typeof u.label === 'string' ? u.label.slice(0, 120) : '' })) : []
+      }))
+    };
+  }
+  for (const k of Object.keys(raw)) if (/^_done_[A-Za-z0-9:_-]{1,64}$/.test(k) && raw[k]) d[k] = 1;
+  d.v = 1;
+  return d;
+}
 let S = loadState();
 function loadState() {
   try {
     const raw = JSON.parse(localStorage.getItem(NS));
-    if (raw && raw.v === 1) { const d = defaultState(); const s = Object.assign(d, raw); s.settings = Object.assign(d.settings, raw.settings || {}); return s; }
+    if (raw && raw.v === 1) return sanitizeState(raw);
   } catch (e) {}
   return defaultState();
 }
@@ -598,7 +646,7 @@ document.addEventListener('change', async e => {
     try {
       const j = JSON.parse(await f.text());
       if (!j || j.v !== 1) throw new Error('ملف مش بتاع FrenForge');
-      S = Object.assign(defaultState(), j); saveState(); toast('اتستورد التقدم ✅'); location.hash = '#/';
+      S = sanitizeState(j); saveState(); toast('اتستورد التقدم ✅'); location.hash = '#/';
     } catch (err) { toast('الملف مش صالح'); }
   }
 });
