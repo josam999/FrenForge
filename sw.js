@@ -1,5 +1,8 @@
-const CACHE = 'frenforge-v28';
-const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'content/levels.json'];
+const CACHE = 'frenforge-v29';
+const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
+  'content/levels.json', 'content/starter.json', 'content/a1.json', 'content/a2.json', 'content/b1.json',
+  'content/b2.json', 'content/c1.json', 'content/c2.json', 'content/placement.json', 'content/listening.json',
+  'audio/listening-1.b64', 'audio/listening-2.b64', 'audio/listening-3.b64', 'audio/listening-4.b64', 'audio/listening-5.b64'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
