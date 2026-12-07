@@ -93,7 +93,7 @@ async function loadUnitBundle(level, n) {
   if (bundleCache[key] !== undefined) return bundleCache[key];
   const map = {};
   const urls = ['audio/units/' + key + '.b64'];
-  for (const suf of ['a', 'b', 'c', 'd', 'e']) urls.push('audio/units/' + key + '-' + suf + '.b64');
+  for (const suf of ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']) urls.push('audio/units/' + key + '-' + suf + '.b64');
   for (const u of urls) {
     try {
       const r = await fetch(u, { cache: 'force-cache' });
