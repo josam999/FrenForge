@@ -1,4 +1,4 @@
-const CACHE = 'frenforge-v24';
+const CACHE = 'frenforge-v25';
 const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest', 'content/levels.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
@@ -6,15 +6,16 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
-// audio index files must never be served stale: a stale manifest points at old paths.
-function isAudioIndex(pathname) { return /\/audio\/index(\.json$|\/)/.test(pathname); }
+// Audio index files and course content must never be served stale: a stale manifest points at
+// old paths, and a stale lesson file would keep an old question set on a phone that never reloads.
+function isFresh(pathname) { return /\/(audio\/index(\.json$|\/)|content\/)/.test(pathname); }
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   const pathname = new URL(req.url).pathname;
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    if (isAudioIndex(pathname)) {
+    if (isFresh(pathname)) {
       try {
         const res = await fetch(req, { cache: 'no-store' });
         if (res && res.ok) { cache.put(req, res.clone()); return res; }
