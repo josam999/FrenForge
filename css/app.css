@@ -45,7 +45,6 @@ body{
   font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
   font-size:16px;line-height:1.65;
   min-height:100vh;min-height:100dvh;
-  overscroll-behavior-y:none;
   padding-bottom:104px;
   padding-bottom:calc(var(--tab-h) + 32px + env(safe-area-inset-bottom, 0px));
 }
@@ -84,7 +83,6 @@ input,textarea,select{font:inherit;color:inherit}
   display:grid;place-items:center;flex:0 0 auto;
 }
 .app{width:100%;max-width:var(--maxw);margin:0 auto;padding:18px 16px 24px;padding-bottom:calc(var(--tab-h) + 32px + env(safe-area-inset-bottom, 0px));display:flex;flex-direction:column;min-height:calc(100dvh - 104px)}
-.app.short{justify-content:safe center}
 .app.short > *:first-child{margin-top:auto}
 .app.short > *:last-child{margin-bottom:auto}
 .tabbar{
@@ -287,7 +285,7 @@ textarea{min-height:120px;direction:ltr;text-align:left}
 
 
 /* ---------- layout safety (mobile) ---------- */
-html,body{max-width:100%;overflow-x:hidden}
+html,body{max-width:100%;overflow-x:clip}
 .app,.topbar,.tabbar{max-width:100%}
 .card,.lvl,.voc,.item,.qopt,.verdict,.note,.steps{min-width:0}
 .lvl .nm{display:block}
