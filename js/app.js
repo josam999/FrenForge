@@ -209,6 +209,98 @@ function attachExtraAudio(texts) {
   return extraAudioReady;
 }
 
+const AUDIO_SETS = {"a1":[5009714,["audio/units/a1-u01.b64","audio/units/a1-u02.b64","audio/units/a1-u03-d.b64","audio/units/a1-u03.b64","audio/units/a1-u04.b64","audio/units/a1-u05-d.b64","audio/units/a1-u05.b64","audio/units/a1-u06.b64","audio/units/a1-u07.b64","audio/units/a1-u08-d.b64","audio/units/a1-u08.b64","audio/units/a1-u09-d.b64","audio/units/a1-u09.b64","audio/units/a1-u10-d.b64","audio/units/a1-u10.b64"]],"a2":[10301722,["audio/units/a2-u01-a.b64","audio/units/a2-u01-b.b64","audio/units/a2-u01-c.b64","audio/units/a2-u01.b64","audio/units/a2-u02-a.b64","audio/units/a2-u02-b.b64","audio/units/a2-u02-c.b64","audio/units/a2-u02.b64","audio/units/a2-u03-a.b64","audio/units/a2-u03-b.b64","audio/units/a2-u03-c.b64","audio/units/a2-u03.b64","audio/units/a2-u04-a.b64","audio/units/a2-u04-b.b64","audio/units/a2-u04-d.b64","audio/units/a2-u04.b64","audio/units/a2-u05-a.b64","audio/units/a2-u05-b.b64","audio/units/a2-u05-d.b64","audio/units/a2-u05.b64","audio/units/a2-u06-a.b64","audio/units/a2-u06-b.b64","audio/units/a2-u06-c.b64","audio/units/a2-u06.b64","audio/units/a2-u07-a.b64","audio/units/a2-u07-b.b64","audio/units/a2-u07.b64","audio/units/a2-u08-a.b64","audio/units/a2-u08-b.b64","audio/units/a2-u08-c.b64","audio/units/a2-u08.b64","audio/units/a2-u09-a.b64","audio/units/a2-u09-b.b64","audio/units/a2-u09-c.b64","audio/units/a2-u09.b64","audio/units/a2-u10-a.b64","audio/units/a2-u10-b.b64","audio/units/a2-u10-c.b64","audio/units/a2-u10-d.b64","audio/units/a2-u10.b64"]],"b1":[11683322,["audio/units/b1-u01-a.b64","audio/units/b1-u01-b.b64","audio/units/b1-u01-c.b64","audio/units/b1-u01.b64","audio/units/b1-u02-a.b64","audio/units/b1-u02-b.b64","audio/units/b1-u02-c.b64","audio/units/b1-u02.b64","audio/units/b1-u03-a.b64","audio/units/b1-u03-b.b64","audio/units/b1-u03-c.b64","audio/units/b1-u03.b64","audio/units/b1-u04-a.b64","audio/units/b1-u04-b.b64","audio/units/b1-u04-c.b64","audio/units/b1-u04-d.b64","audio/units/b1-u04.b64","audio/units/b1-u05-a.b64","audio/units/b1-u05-b.b64","audio/units/b1-u05-c.b64","audio/units/b1-u05-d.b64","audio/units/b1-u05.b64","audio/units/b1-u06-a.b64","audio/units/b1-u06-b.b64","audio/units/b1-u06-c.b64","audio/units/b1-u06-d.b64","audio/units/b1-u06.b64","audio/units/b1-u07-a.b64","audio/units/b1-u07-b.b64","audio/units/b1-u07-c.b64","audio/units/b1-u07-d.b64","audio/units/b1-u07.b64","audio/units/b1-u08-a.b64","audio/units/b1-u08-b.b64","audio/units/b1-u08-c.b64","audio/units/b1-u08.b64","audio/units/b1-u09-a.b64","audio/units/b1-u09-b.b64","audio/units/b1-u09-c.b64","audio/units/b1-u09.b64","audio/units/b1-u10-a.b64","audio/units/b1-u10-b.b64","audio/units/b1-u10-c.b64","audio/units/b1-u10-d.b64","audio/units/b1-u10.b64"]],"b2":[12221080,["audio/units/b2-u01-a.b64","audio/units/b2-u01-b.b64","audio/units/b2-u01-c.b64","audio/units/b2-u01.b64","audio/units/b2-u02-a.b64","audio/units/b2-u02-b.b64","audio/units/b2-u02-c.b64","audio/units/b2-u02.b64","audio/units/b2-u03-a.b64","audio/units/b2-u03-b.b64","audio/units/b2-u03-c.b64","audio/units/b2-u03.b64","audio/units/b2-u04-a.b64","audio/units/b2-u04-b.b64","audio/units/b2-u04-c.b64","audio/units/b2-u04-d.b64","audio/units/b2-u04.b64","audio/units/b2-u05-a.b64","audio/units/b2-u05-b.b64","audio/units/b2-u05-c.b64","audio/units/b2-u05-d.b64","audio/units/b2-u05.b64","audio/units/b2-u06-a.b64","audio/units/b2-u06-b.b64","audio/units/b2-u06-c.b64","audio/units/b2-u06-d.b64","audio/units/b2-u06.b64","audio/units/b2-u07-a.b64","audio/units/b2-u07-b.b64","audio/units/b2-u07-c.b64","audio/units/b2-u07.b64","audio/units/b2-u08-a.b64","audio/units/b2-u08-b.b64","audio/units/b2-u08-c.b64","audio/units/b2-u08-d.b64","audio/units/b2-u08.b64","audio/units/b2-u09-a.b64","audio/units/b2-u09-b.b64","audio/units/b2-u09-c.b64","audio/units/b2-u09.b64","audio/units/b2-u10-a.b64","audio/units/b2-u10-b.b64","audio/units/b2-u10-c.b64","audio/units/b2-u10-d.b64","audio/units/b2-u10.b64"]],"c1":[11829116,["audio/units/c1-u01-a.b64","audio/units/c1-u01-b.b64","audio/units/c1-u01-c.b64","audio/units/c1-u01.b64","audio/units/c1-u02-a.b64","audio/units/c1-u02-b.b64","audio/units/c1-u02-c.b64","audio/units/c1-u02.b64","audio/units/c1-u03-a.b64","audio/units/c1-u03-b.b64","audio/units/c1-u03-c.b64","audio/units/c1-u03.b64","audio/units/c1-u04-a.b64","audio/units/c1-u04-b.b64","audio/units/c1-u04-c.b64","audio/units/c1-u04.b64","audio/units/c1-u05-a.b64","audio/units/c1-u05-b.b64","audio/units/c1-u05-c.b64","audio/units/c1-u05.b64","audio/units/c1-u06-a.b64","audio/units/c1-u06-b.b64","audio/units/c1-u06-c.b64","audio/units/c1-u06.b64","audio/units/c1-u07-a.b64","audio/units/c1-u07-b.b64","audio/units/c1-u07-c.b64","audio/units/c1-u07.b64","audio/units/c1-u08-a.b64","audio/units/c1-u08-b.b64","audio/units/c1-u08-c.b64","audio/units/c1-u08.b64","audio/units/c1-u09-a.b64","audio/units/c1-u09-b.b64","audio/units/c1-u09-c.b64","audio/units/c1-u09.b64","audio/units/c1-u10-a.b64","audio/units/c1-u10-b.b64","audio/units/c1-u10-c.b64","audio/units/c1-u10.b64"]],"c2":[12827836,["audio/units/c2-u01-a.b64","audio/units/c2-u01-b.b64","audio/units/c2-u01-c.b64","audio/units/c2-u01.b64","audio/units/c2-u02-a.b64","audio/units/c2-u02-b.b64","audio/units/c2-u02-c.b64","audio/units/c2-u02-d.b64","audio/units/c2-u02.b64","audio/units/c2-u03-a.b64","audio/units/c2-u03-b.b64","audio/units/c2-u03-c.b64","audio/units/c2-u03.b64","audio/units/c2-u04-a.b64","audio/units/c2-u04-b.b64","audio/units/c2-u04-c.b64","audio/units/c2-u04.b64","audio/units/c2-u05-a.b64","audio/units/c2-u05-b.b64","audio/units/c2-u05-c.b64","audio/units/c2-u05-d.b64","audio/units/c2-u05.b64","audio/units/c2-u06-a.b64","audio/units/c2-u06-b.b64","audio/units/c2-u06-c.b64","audio/units/c2-u06-d.b64","audio/units/c2-u06.b64","audio/units/c2-u07-a.b64","audio/units/c2-u07-b.b64","audio/units/c2-u07-c.b64","audio/units/c2-u07-d.b64","audio/units/c2-u07.b64","audio/units/c2-u08-a.b64","audio/units/c2-u08-b.b64","audio/units/c2-u08-c.b64","audio/units/c2-u08.b64","audio/units/c2-u09-a.b64","audio/units/c2-u09-b.b64","audio/units/c2-u09-c.b64","audio/units/c2-u09-d.b64","audio/units/c2-u09.b64","audio/units/c2-u10-a.b64","audio/units/c2-u10-b.b64","audio/units/c2-u10-c.b64","audio/units/c2-u10-d.b64","audio/units/c2-u10.b64"]],"starter":[9274306,["audio/units/starter-u01-a.b64","audio/units/starter-u01-b.b64","audio/units/starter-u01.b64","audio/units/starter-u02-a.b64","audio/units/starter-u02-b.b64","audio/units/starter-u02.b64","audio/units/starter-u03-a.b64","audio/units/starter-u03-b.b64","audio/units/starter-u03.b64","audio/units/starter-u04-a.b64","audio/units/starter-u04-b.b64","audio/units/starter-u04-c.b64","audio/units/starter-u04.b64","audio/units/starter-u05-a.b64","audio/units/starter-u05-b.b64","audio/units/starter-u05.b64","audio/units/starter-u06-a.b64","audio/units/starter-u06-b.b64","audio/units/starter-u06-c.b64","audio/units/starter-u06.b64","audio/units/starter-u07-a.b64","audio/units/starter-u07-b.b64","audio/units/starter-u07.b64","audio/units/starter-u08-a.b64","audio/units/starter-u08-b.b64","audio/units/starter-u08.b64","audio/units/starter-u09-a.b64","audio/units/starter-u09-b.b64","audio/units/starter-u09-c.b64","audio/units/starter-u09.b64","audio/units/starter-u10-a.b64","audio/units/starter-u10-b.b64","audio/units/starter-u10.b64"]]};
+
+/* ---------------- offline audio packs ---------------- */
+// Per-level audio, downloaded on demand into its own cache so a level works with no network.
+const AUDIO_CACHE = 'frenforge-audio-v1';
+async function audioCached(level) {
+  const set = AUDIO_SETS[level];
+  const files = set ? set[1] : [];
+  const out = { have: 0, total: files.length, bytes: 0, full: false };
+  if (!files.length) return out;
+  try {
+    const c = await caches.open(AUDIO_CACHE);
+    for (const p of files) {
+      if (await c.match(p, { ignoreSearch: true })) { out.have++; out.bytes += 0; }
+    }
+  } catch (e) {}
+  out.full = out.have === out.total;
+  return out;
+}
+async function downloadLevelAudio(level, bar, label) {
+  const set = AUDIO_SETS[level];
+  if (!set) return;
+  const total = set[1].length, bytes = set[0];
+  let c;
+  try { c = await caches.open(AUDIO_CACHE); } catch (e) { toast('التخزين مش متاح'); return; }
+  let done = 0;
+  for (const p of set[1]) {
+    try {
+      const hit = await c.match(p, { ignoreSearch: true });
+      if (!hit) {
+        const r = await fetch(p, { cache: 'no-store' });
+        if (r && r.ok) await c.put(p, r.clone());
+      }
+    } catch (e) {}
+    done++;
+    if (bar) bar.style.width = Math.round(done / total * 100) + '%';
+    if (label) label.textContent = arDigits(done) + ' من ' + arDigits(total) + ' ملف · ' + arDigits((bytes / 1048576).toFixed(1)) + ' م.ب';
+  }
+}
+
+/* ---------------- add to home screen ---------------- */
+let installEvt = null;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; });
+function isStandalone() { return (matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; }
+function installCard() {
+  let inner;
+  if (isStandalone()) {
+    inner = '<p class="sub">التطبيق متثبت على الشاشة الرئيسية خلاص.</p>';
+  } else if (installEvt) {
+    inner = '<p class="sub">دوس الزرار وهتظهر أيقونة FrenForge على شاشتك الرئيسية.</p>' +
+      '<button class="btn" data-act="install">أضف للشاشة الرئيسية</button>';
+  } else {
+    inner = '<p class="sub">من كروم على أندرويد: دوس على الثلاث نقط فوق ← «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</p>' +
+      '<p class="sub">من سفاري على الآيفون: دوس على زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».</p>';
+  }
+  return '<div class="card"><h3>أضف للشاشة الرئيسية</h3>' + inner + '</div>';
+}
+async function audioCard() {
+  const ids = (LEVELS || []).map(L => L.id).filter(id => AUDIO_SETS[id]);
+  const rows = [];
+  for (const id of ids) {
+    const st = await audioCached(id);
+    const mb = (AUDIO_SETS[id][0] / 1048576).toFixed(1);
+    const nm = (LEVEL_INFO[id] && LEVEL_INFO[id].ar) || id;
+    let state, right;
+    if (st.full) { state = 'متشال بالكامل · ' + arDigits(mb) + ' م.ب'; right = '<span class="chip good">موجود</span>'; }
+    else if (st.have) { state = 'جزء منه موجود (' + arDigits(st.have) + ' من ' + arDigits(st.total) + ') · ' + arDigits(mb) + ' م.ب'; right = '<button class="btn ghost" data-act="audiodl" data-lv="' + esc(id) + '">كمّل</button>'; }
+    else { state = arDigits(mb) + ' م.ب'; right = '<button class="btn ghost" data-act="audiodl" data-lv="' + esc(id) + '">نزّل</button>'; }
+    rows.push('<div class="row between" style="gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)">' +
+      '<div style="min-width:0"><div style="font-weight:700">' + esc(nm) + '</div><div class="sub">' + state + '</div></div>' +
+      '<div style="flex:0 0 auto">' + right + '</div></div>');
+  }
+  return '<div class="card"><h3>صوت أوفلاين</h3>' +
+    '<p class="sub">نزّل تسجيلات مستوى كامل مرة واحدة، وبعدها وحداته تشتغل من غير نت.</p>' +
+    rows.join('') +
+    '<div class="mt" id="dlWrap" hidden><span class="bar"><i id="dlBar" style="width:0%"></i></span><div class="sub" id="dlLabel"></div></div></div>';
+}
+async function doAudioDownload(level) {
+  const wrap = document.getElementById('dlWrap');
+  if (wrap) wrap.hidden = false;
+  await downloadLevelAudio(level, document.getElementById('dlBar'), document.getElementById('dlLabel'));
+  toast('صوت المستوى اتنزل ✅');
+  await viewSettings();
+}
+async function doInstall() {
+  if (!installEvt) { toast('اتبع الخطوات المكتوبة تحت'); return; }
+  installEvt.prompt();
+  try { await installEvt.userChoice; } catch (e) {}
+  installEvt = null;
+  await viewSettings();
+}
+
 /* ---------------- audio ---------------- */
 const player = new Audio();
 let playingBtn = null;
@@ -583,6 +675,8 @@ async function viewReview() {
 async function viewSettings() {
   let h = '<h1>الإعدادات</h1><div class="card"><h3>سرعة التسجيل</h3><div class="chips">' +
     [0.8, 0.9, 1, 1.1].map(r => '<button class="chip' + (S.settings.rate === r ? ' good' : '') + '" data-act="rate" data-r="' + r + '">' + r + '×</button>').join('') + '</div></div>';
+  h += installCard();
+  h += await audioCard();
   h += '<div class="card"><h3>التقدم</h3><p class="sub">' + arDigits(S.xp) + ' XP · سلسلة ' + arDigits(S.streak) + ' يوم · ' + arDigits(S.review.length) + ' سؤال مراجعة</p>' +
     '<div class="grid"><button class="btn ghost" data-act="export">تصدير التقدم</button>' +
     '<button class="btn ghost" data-act="import">استيراد التقدم</button></div>' +
@@ -660,6 +754,8 @@ document.addEventListener('click', async e => {
     if (S.review.length) { S.review.push(S.review.shift()); saveState(); }
     ui.reviewPicked = {}; await viewReview(); return;
   }
+  if (act === 'install') { await doInstall(); return; }
+  if (act === 'audiodl') { await doAudioDownload(b.getAttribute('data-lv')); return; }
   if (act === 'rate') { S.settings.rate = +b.getAttribute('data-r'); saveState(); await viewSettings(); return; }
   if (act === 'export') {
     const blob = new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' });
