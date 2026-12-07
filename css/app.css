@@ -316,7 +316,15 @@ img,svg,video{max-width:100%;height:auto}
   .lvl .dot{min-width:46px;height:38px;font-size:14px}
   .steps{margin-inline:-12px;padding-inline:12px}
 }
+@media(max-width:340px){
+  .topbar{padding-left:12px;padding-right:12px;gap:8px}
+  .brand{gap:7px}
+  .brandname{font-size:15px}
+  .logo{width:32px;height:32px;font-size:13px}
+  .badge{font-size:12px;padding:4px 7px;min-width:0}
+  .steps{gap:3px}
+  .steps button{padding:4px 6px;font-size:10.5px;gap:3px}
+}
 @media(max-width:330px){
-  .brandname{display:none}
   .lvl .bl{white-space:normal}
 }
