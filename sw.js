@@ -1,4 +1,4 @@
-const CACHE = 'frenforge-v31';
+const CACHE = 'frenforge-v32';
 const AUDIO_CACHE = 'frenforge-audio-v1';
 const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
   'content/levels.json', 'content/starter.json', 'content/a1.json', 'content/a2.json', 'content/b1.json',
@@ -33,7 +33,7 @@ self.addEventListener('fetch', e => {
     const hit = await cache.match(req, { ignoreSearch: true });
     if (hit) return hit;
     // level audio downloaded from settings lives in its own cache; serve it before the network
-    if (/\/audio\/units\//.test(pathname)) {
+    if (/\/(audio\/units\/|(starter|a1|a2|b1|b2|c1|c2)\/[^/]+\.mp3$)/.test(pathname)) {
       try {
         const ac = await caches.open(AUDIO_CACHE);
         const pack = await ac.match(req, { ignoreSearch: true });
