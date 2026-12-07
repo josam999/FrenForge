@@ -96,7 +96,7 @@ async function loadUnitBundle(level, n) {
   for (const suf of ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']) urls.push('audio/units/' + key + '-' + suf + '.b64');
   for (const u of urls) {
     try {
-      const r = await fetch(u, { cache: 'force-cache' });
+      const r = await fetch(u, { cache: 'no-store' });
       if (!r.ok) continue;
       const j = await r.json();
       for (const h in j) {
