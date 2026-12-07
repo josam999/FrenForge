@@ -181,6 +181,30 @@ async function attachUnitBundle(level, u) {
   } catch (e) {}
 }
 
+// the listening test and the placement audio questions have their own recordings, kept in one
+// bundle so they work on a cold visit instead of depending on which unit bundles loaded first.
+let extraAudioReady = null;
+function attachExtraAudio(texts) {
+  if (extraAudioReady) return extraAudioReady;
+  extraAudioReady = (async () => {
+    try {
+      const r = await fetch('audio/listening.b64', { cache: 'no-store' });
+      if (!r.ok) return;
+      const j = await r.json();
+      for (const t of texts) {
+        if (!t || AUDIO[t]) continue;
+        const h = await sha12(t);
+        if (!j[h]) continue;
+        const raw = atob(String(j[h]).replace(/\s+/g, ''));
+        const a = new Uint8Array(raw.length);
+        for (let i = 0; i < raw.length; i++) a[i] = raw.charCodeAt(i);
+        AUDIO[t] = URL.createObjectURL(new Blob([a], { type: 'audio/mpeg' }));
+      }
+    } catch (e) {}
+  })();
+  return extraAudioReady;
+}
+
 /* ---------------- audio ---------------- */
 const player = new Audio();
 let playingBtn = null;
@@ -435,6 +459,7 @@ async function viewPlacement(sub) {
 let PQ = null;
 async function startPlacement() {
   if (!PQ) PQ = await getJSON('content/placement.json');
+  await attachExtraAudio((PQ.questions || []).filter(q => q.audio).map(q => q.audio));
   ui.placement = { qi: 0, answers: {} };
   renderPlacementQuestion();
 }
@@ -502,6 +527,7 @@ function renderPlacementResult(res) {
 /* ---------------- listening ---------------- */
 async function viewListening() {
   const L = await getJSON('content/listening.json');
+  await attachExtraAudio((L.items || []).map(i => i.audio));
   ui.listening = ui.listening || { items: L.items, qi: 0, picked: {} };
   const st = ui.listening, q = st.items[st.qi];
   const answered = st.picked[st.qi];
