@@ -187,20 +187,24 @@ let extraAudioReady = null;
 function attachExtraAudio(texts) {
   if (extraAudioReady) return extraAudioReady;
   extraAudioReady = (async () => {
-    try {
-      const r = await fetch('audio/listening.b64', { cache: 'no-store' });
-      if (!r.ok) return;
-      const j = await r.json();
-      for (const t of texts) {
-        if (!t || AUDIO[t]) continue;
-        const h = await sha12(t);
-        if (!j[h]) continue;
-        const raw = atob(String(j[h]).replace(/\s+/g, ''));
-        const a = new Uint8Array(raw.length);
-        for (let i = 0; i < raw.length; i++) a[i] = raw.charCodeAt(i);
-        AUDIO[t] = URL.createObjectURL(new Blob([a], { type: 'audio/mpeg' }));
-      }
-    } catch (e) {}
+    const map = {};
+    for (let part = 1; part <= 8; part++) {
+      try {
+        const r = await fetch('audio/listening-' + part + '.b64', { cache: 'no-store' });
+        if (!r.ok) continue;
+        const j = await r.json();
+        for (const k in j) map[k] = j[k];
+      } catch (e) {}
+    }
+    for (const t of texts) {
+      if (!t || AUDIO[t]) continue;
+      const h = await sha12(t);
+      if (!map[h]) continue;
+      const raw = atob(String(map[h]).replace(/\s+/g, ''));
+      const a = new Uint8Array(raw.length);
+      for (let i = 0; i < raw.length; i++) a[i] = raw.charCodeAt(i);
+      AUDIO[t] = URL.createObjectURL(new Blob([a], { type: 'audio/mpeg' }));
+    }
   })();
   return extraAudioReady;
 }
