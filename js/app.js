@@ -380,7 +380,7 @@ async function viewPlacement(sub) {
     '<a class="btn" href="#/placement/start">ابدأ الاختبار</a></div>';
   if (S.placement) h += '<a class="btn ghost" href="#/placement/redo">اختبار جديد</a>';
   appEl.innerHTML = h;
-  if (!S.placement) appEl.classList.add('short');
+  appEl.classList.add('short');
 }
 let PQ = null;
 async function startPlacement() {
@@ -440,7 +440,7 @@ function renderPlacementResult(res) {
   h += '<h2>نقاط تحتاج شغل</h2>';
   if (!weak.length) h += '<div class="card">مفيش نقطة ضعف واضحة في الاختبار ده. جرّب مستوى أعلى.</div>';
   weak.forEach(a => {
-    h += '<div class="card"><div class="row between"><div style="font-weight:700">' + esc(a.ar) + '</div><div class="sub"><span dir="ltr">' + arDigits(a.right) + ' / ' + arDigits(a.total) + '</span></div></div>' +
+    h += '<div class="card"><div class="row between"><div style="font-weight:700">' + esc(a.ar) + '</div><div class="sub">' + arDigits(a.right) + ' من ' + arDigits(a.total) + '</div></div>' +
       '<div class="chips mt">' + (a.units || []).map(u => '<a class="chip" href="#/u/' + u.level + '/' + u.unit + '/1">' + esc(u.label) + '</a>').join('') + '</div></div>';
   });
   if (strong.length) h += '<h2>قوي فيها</h2><div class="card"><div class="chips">' + strong.map(a => '<span class="chip good">' + esc(a.ar) + '</span>').join('') + '</div></div>';
