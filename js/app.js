@@ -79,6 +79,58 @@ function loadAudioIndex() {
   return AUDIO_READY;
 }
 
+
+/* ---------------- unit audio bundles ---------------- */
+// audio/units/<level>-u<NN>.b64 holds { sha1(text)[:12] : base64(mp3) } for one unit.
+// Parts (-a..-e) are tried too, because a whole unit is too large for one editor commit.
+const bundleCache = {};
+async function sha12(t) {
+  const b = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(t));
+  return Array.from(new Uint8Array(b)).map(x => x.toString(16).padStart(2, '0')).join('').slice(0, 12);
+}
+async function loadUnitBundle(level, n) {
+  const key = level + '-u' + String(n).padStart(2, '0');
+  if (bundleCache[key] !== undefined) return bundleCache[key];
+  const map = {};
+  const urls = ['audio/units/' + key + '.b64'];
+  for (const suf of ['a', 'b', 'c', 'd', 'e']) urls.push('audio/units/' + key + '-' + suf + '.b64');
+  for (const u of urls) {
+    try {
+      const r = await fetch(u, { cache: 'force-cache' });
+      if (!r.ok) continue;
+      const j = await r.json();
+      for (const h in j) {
+        if (map[h]) continue;
+        const raw = atob(String(j[h]).replace(/\s+/g, ''));
+        const a = new Uint8Array(raw.length);
+        for (let i = 0; i < raw.length; i++) a[i] = raw.charCodeAt(i);
+        map[h] = URL.createObjectURL(new Blob([a], { type: 'audio/mpeg' }));
+      }
+    } catch (e) {}
+  }
+  bundleCache[key] = map;
+  return map;
+}
+function unitTexts(u) {
+  const out = [];
+  const s = u.situation || {};
+  (s.fr || []).forEach(x => out.push(x.fr));
+  (u.vocab || []).forEach(v => { out.push(v.fr); if (v.ex) out.push(v.ex); });
+  ((u.grammar || {}).examples || []).forEach(x => out.push(x.fr));
+  return out.filter(Boolean);
+}
+async function attachUnitBundle(level, u) {
+  try {
+    if (!(u && u.n)) return;
+    const map = await loadUnitBundle(level, u.n);
+    for (const t of unitTexts(u)) {
+      if (AUDIO[t]) continue;
+      const h = await sha12(t);
+      if (map[h]) AUDIO[t] = map[h];
+    }
+  } catch (e) {}
+}
+
 /* ---------------- audio ---------------- */
 const player = new Audio();
 let playingBtn = null;
@@ -216,6 +268,7 @@ async function viewUnit(levelId, unitId, step) {
   const c = await loadLevel(levelId);
   const u = (c.units || []).find(x => x.id === unitId);
   if (!u) throw new Error('وحدة غير موجودة');
+  await attachUnitBundle(levelId, u);
   step = Math.min(5, Math.max(1, step || 1));
   S.lastUnit = levelId + ':' + unitId + ':' + u.titleAr; saveState();
   const flags = unitFlags(u.id);
