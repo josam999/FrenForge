@@ -121,7 +121,7 @@ p{margin:0 0 10px}
 
 /* ---------- level list ---------- */
 .lvl{
-  display:flex;align-items:center;gap:12px;
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;
   background:linear-gradient(180deg,var(--surface),var(--bg-2));
   border:1px solid var(--line);border-radius:var(--radius);padding:14px;
   color:var(--txt);transition:border-color .15s,transform .08s;
@@ -284,6 +284,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .app,.topbar,.tabbar{max-width:100%}
 .card,.lvl,.voc,.item,.qopt,.verdict,.note,.steps{min-width:0}
 .lvl .nm{display:block}
+.lvl .sub,.lc-pct{flex:0 0 auto;white-space:nowrap;min-width:38px;text-align:end;font-size:12px;font-weight:800;color:var(--muted);overflow-wrap:normal;word-break:normal}
 .lc-foot{display:flex;align-items:center;gap:10px;margin-top:8px}
 .lc-foot .bar{flex:1;margin:0}
 .lc-pct{flex:0 0 auto;font-size:12px;font-weight:800;color:var(--muted);min-width:38px;text-align:end;direction:rtl;unicode-bidi:isolate}
