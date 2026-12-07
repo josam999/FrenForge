@@ -131,13 +131,13 @@ p{margin:0 0 10px}
   font-weight:900;font-size:15px;letter-spacing:.02em;flex:0 0 auto;
   background:var(--surface-3);border:1px solid var(--line-2);color:var(--txt);
 }
-.lvl .meta{flex:1;min-width:0}
+.lvl .meta{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
 .lvl .nm{font-weight:800;font-size:16px;line-height:1.25}
 .lvl .bl{font-size:12.5px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:2px}
 .lvl .bar{margin-top:8px}
 
 /* ---------- progress ---------- */
-.bar{height:8px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar{display:block;height:8px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
 .bar>i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .35s ease}
 
 /* ---------- text isolation ---------- */
