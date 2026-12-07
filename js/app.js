@@ -91,7 +91,7 @@ async function resolveSrc(p) {
   if (b64urls[p]) return b64urls[p];
   const r = await fetch(p, { cache: 'force-cache' });
   if (!r.ok) throw new Error(p + ' ' + r.status);
-  const raw = atob((await r.text()).trim());
+  const raw = atob((await r.text()).replace(/\s+/g, ''));
   const u = new Uint8Array(raw.length);
   for (let i = 0; i < raw.length; i++) u[i] = raw.charCodeAt(i);
   const url = URL.createObjectURL(new Blob([u], { type: 'audio/mpeg' }));
