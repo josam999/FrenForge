@@ -1,4 +1,5 @@
-const CACHE = 'frenforge-v29';
+const CACHE = 'frenforge-v30';
+const AUDIO_CACHE = 'frenforge-audio-v1';
 const CORE = ['./', 'index.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
   'content/levels.json', 'content/starter.json', 'content/a1.json', 'content/a2.json', 'content/b1.json',
   'content/b2.json', 'content/c1.json', 'content/c2.json', 'content/placement.json', 'content/listening.json',
@@ -7,7 +8,7 @@ self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== AUDIO_CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 // Audio index files and course content must never be served stale: a stale manifest points at
 // old paths, and a stale lesson file would keep an old question set on a phone that never reloads.
@@ -31,6 +32,14 @@ self.addEventListener('fetch', e => {
     }
     const hit = await cache.match(req, { ignoreSearch: true });
     if (hit) return hit;
+    // level audio downloaded from settings lives in its own cache; serve it before the network
+    if (/\/audio\/units\//.test(pathname)) {
+      try {
+        const ac = await caches.open(AUDIO_CACHE);
+        const pack = await ac.match(req, { ignoreSearch: true });
+        if (pack) return pack;
+      } catch (err) {}
+    }
     try {
       const res = await fetch(req);
       if (res && res.ok) cache.put(req, res.clone());
