@@ -83,7 +83,8 @@ input,textarea,select{font:inherit;color:inherit}
   width:36px;height:36px;border-radius:11px;font-size:20px;line-height:1;
   display:grid;place-items:center;flex:0 0 auto;
 }
-.app{width:100%;max-width:var(--maxw);margin:0 auto;padding:18px 16px 24px;padding-bottom:calc(var(--tab-h) + 32px + env(safe-area-inset-bottom, 0px))}
+.app{width:100%;max-width:var(--maxw);margin:0 auto;padding:18px 16px 24px;padding-bottom:calc(var(--tab-h) + 32px + env(safe-area-inset-bottom, 0px));display:flex;flex-direction:column;min-height:calc(100dvh - 104px)}
+.app > .card:only-child{margin-block:auto}
 .tabbar{
   position:fixed;inset-inline:0;bottom:0;z-index:40;
   display:grid;grid-template-columns:repeat(4,1fr);
