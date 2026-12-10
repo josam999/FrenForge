@@ -9,6 +9,16 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp
 // option text often ends in its own full stop; don't add a second one
 const dot = s => { const t = String(s == null ? '' : s).trim(); return /[.!?…]$/.test(t) ? t : t + '.'; };
 const arDigits = s => String(s == null ? '' : s).replace(/[<>]/g, '').replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+/* Arabic counted noun: 1 -> its own form, 2 -> the dual, 3-10 -> plural, 0 and 11+ -> singular. */
+function arCount(n, one, two, few, many) {
+  n = Number(n) || 0;
+  if (n === 1) return one;
+  if (n === 2) return two;
+  if (n >= 3 && n <= 10) return arDigits(n) + ' ' + few;
+  return arDigits(n) + ' ' + many;
+}
+const arReview = n => arCount(n, 'سؤال واحد مستني', 'سؤالين مستنيين', 'أسئلة مستنية', 'سؤال مستني');
+const arDays = n => arCount(n, 'يوم واحد', 'يومين', 'أيام', 'يوم');
 let toastT = 0;
 function toast(m) {
   toastEl.textContent = m; toastEl.hidden = false;
@@ -413,7 +423,7 @@ async function viewHome() {
   html += '<h2>أدوات</h2><div class="grid">' +
     '<a class="item" href="#/placement"><span class="n">🎯</span><div><div>تحديد المستوى</div><div class="sub">اختبار يطلعلك مستواك ونقاط ضعفك</div></div></a>' +
     '<a class="item" href="#/listening"><span class="n">🎧</span><div><div>اختبار الاستماع</div><div class="sub">تسجيلات حقيقية من الكورس</div></div></a>' +
-    '<a class="item" href="#/review"><span class="n">🔁</span><div><div>المراجعة</div><div class="sub">' + arDigits(S.review.length) + ' سؤال مستني</div></div></a>' +
+    '<a class="item" href="#/review"><span class="n">🔁</span><div><div>المراجعة</div><div class="sub">' + arReview(S.review.length) + '</div></div></a>' +
     '</div>';
   appEl.innerHTML = html;
 }
@@ -701,7 +711,7 @@ async function viewReview() {
   if (!q) { S.review.shift(); saveState(); return viewReview(); }
   ui.reviewPicked = ui.reviewPicked && ui.reviewPicked.qid === item.qid ? ui.reviewPicked : { qid: item.qid };
   const answered = ui.reviewPicked.i;
-  let h = '<h1>مراجعة</h1><div class="sub mb">' + arDigits(S.review.length) + ' سؤال مستني · ' + esc(u.titleAr) + '</div>';
+  let h = '<h1>مراجعة</h1><div class="sub mb">' + arReview(S.review.length) + ' · ' + esc(u.titleAr) + '</div>';
   h += '<div class="card"><div style="font-weight:600;margin-bottom:10px">' + esc(q.q) + '</div>';
   if (q.qFr) h += '<div class="fr mb">' + esc(q.qFr) + '</div>';
   q.options.forEach((o, i) => {
@@ -721,7 +731,7 @@ async function viewSettings() {
     [0.8, 0.9, 1, 1.1].map(r => '<button class="chip' + (S.settings.rate === r ? ' good' : '') + '" data-act="rate" data-r="' + r + '">' + r + '×</button>').join('') + '</div></div>';
   h += installCard();
   h += await audioCard();
-  h += '<div class="card"><h3>التقدم</h3><p class="sub">' + arDigits(S.xp) + ' XP · سلسلة ' + arDigits(S.streak) + ' يوم · ' + arDigits(S.review.length) + ' سؤال مراجعة</p>' +
+  h += '<div class="card"><h3>التقدم</h3><p class="sub">' + arDigits(S.xp) + ' XP · سلسلة ' + arDays(S.streak) + ' · ' + arCount(S.review.length, 'سؤال واحد للمراجعة', 'سؤالين للمراجعة', 'أسئلة للمراجعة', 'سؤال للمراجعة') + '</p>' +
     '<div class="grid"><button class="btn ghost" data-act="export">تصدير التقدم</button>' +
     '<button class="btn ghost" data-act="import">استيراد التقدم</button></div>' +
     '<input type="file" id="importFile" accept="application/json" hidden></div>';
