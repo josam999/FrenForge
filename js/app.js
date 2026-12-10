@@ -463,10 +463,18 @@ async function viewUnit(levelId, unitId, step) {
   html += '</div>';
   appEl.innerHTML = html;
   if (step === 4 && ui.picked[0] == null) appEl.classList.add('short');
-  if (step === 1) setStep(u.id, 0);
-  if (step === 2) setStep(u.id, 1);
-  if (step === 3) setStep(u.id, 2);
-  if (step === 5) setStep(u.id, 4);
+  /* A passive step (situation, words, rule, writing) counts when the learner
+     moves on from it with its continue button, not when the page happens to
+     render: opening the five steps and leaving used to finish the whole unit,
+     give the XP and keep the streak for nothing. Practice still marks itself
+     when its last question is answered. */
+  const stepBody = document.getElementById('stepBody');
+  if (stepBody) stepBody.addEventListener('click', (ev) => {
+    const a = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+    if (!a || step === 4) return;
+    const href = a.getAttribute('href') || '';
+    if (href.indexOf('#/u/' + levelId + '/' + u.id + '/') === 0 || href === '#/l/' + levelId) setStep(u.id, step - 1);
+  });
   bindWriting(u);
 }
 
