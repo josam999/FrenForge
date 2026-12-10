@@ -403,7 +403,7 @@ async function viewHome() {
     totalQ += units.reduce((n, u) => n + (u.practice ? u.practice.length : 0), 0);
     const pct = units.length ? Math.round(done / units.length * 100) : 0;
     html += '<a class="lvl" href="#/l/' + L.id + '">' +
-      '<span class="dot" style="background:' + (LEVEL_COLORS[L.id] || '#93c5fd') + '">' + esc(L.cefr) + '</span>' +
+      '<span class="dot" style="background:' + (LEVEL_COLORS[L.id] || '#93c5fd') + ';color:#0b1220">' + esc(L.cefr) + '</span>' +
       '<span class="meta"><span class="nm">' + esc(L.titleAr) + '</span>' +
       '<span class="bl">' + esc(L.blurb) + '</span>' +
       '<span class="lc-foot"><span class="bar"><i style="width:' + pct + '%"></i></span>' +
