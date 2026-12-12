@@ -472,7 +472,25 @@ async function render() {
   }
   window.scrollTo(0, 0);
 }
+
+/* Screen readers read the letter key first, so an option announced itself as
+   "A …" before the answer. The letter stays visible and leaves the accessibility
+   tree; the button's name becomes the answer text alone. */
+function labelOptions(root) {
+  (root || document).querySelectorAll('button').forEach(function (b) {
+    var key = b.querySelector('.key, .k');
+    if (!key || b.getAttribute('aria-label')) return;
+    var full = (b.textContent || '').trim();
+    var letter = (key.textContent || '').trim();
+    var text = full.indexOf(letter) === 0 ? full.slice(letter.length).trim() : full;
+    if (!text) return;
+    key.setAttribute('aria-hidden', 'true');
+    b.setAttribute('aria-label', text);
+  });
+}
+
 window.addEventListener('hashchange', render);
+new MutationObserver(function () { labelOptions(appEl); }).observe(appEl, { childList: true, subtree: true });
 backBtn.addEventListener('click', () => history.length > 1 ? history.back() : (location.hash = '#/'));
 
 /* ---------------- views ---------------- */
