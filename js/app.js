@@ -165,7 +165,13 @@ function paintBadges() {
 function addXp(n) {
   S.xp += n;
   const t = today();
-  if (S.lastDay !== t) { S.streak = (S.lastDay === yesterday()) ? (S.streak + 1) : 1; S.lastDay = t; }
+  /* A device clock that jumps backwards - a wrong date after a restart, a timezone or a flight
+     crossing the date line - used to reset the streak to one. The streak only ever moves
+     forward, so a day earlier than the last one we recorded changes nothing. */
+  if (S.lastDay !== t && (!S.lastDay || t > S.lastDay)) {
+    S.streak = (S.lastDay === yesterday()) ? (S.streak + 1) : 1;
+    S.lastDay = t;
+  }
   saveState();
 }
 function unitFlags(id) { return S.progress[id] || (S.progress[id] = [false,false,false,false,false]); }
