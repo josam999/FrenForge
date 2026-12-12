@@ -48,7 +48,7 @@ const yesterday = () => { const d = new Date(Date.now() - 864e5); return d.getFu
 function defaultState() {
   return { v: 1, xp: 0, streak: 0, lastDay: null, progress: {}, wrong: {}, review: [],
            drafts: {}, placement: null, listening: null, lastUnit: null,
-           settings: { rate: 1 }, started: Date.now() };
+           settings: { rate: 1, translations: true }, started: Date.now() };
 }
 const RATES = [0.8, 0.9, 1, 1.1];
 const KEY_RE = /^[A-Za-z0-9:_-]{1,64}$/;
@@ -80,6 +80,7 @@ function sanitizeState(raw) {
   }
   d.drafts = cleanMap(raw.drafts, v => typeof v === 'string' ? v.slice(0, 5000) : undefined);
   if (isPlain(raw.settings) && RATES.indexOf(raw.settings.rate) >= 0) d.settings.rate = raw.settings.rate;
+  if (isPlain(raw.settings) && typeof raw.settings.translations === 'boolean') d.settings.translations = raw.settings.translations;
   if (isPlain(raw.placement) && typeof raw.placement.level === 'string' && KEY_RE.test(raw.placement.level) && Array.isArray(raw.placement.areas)) {
     const p = raw.placement;
     d.placement = {
@@ -575,15 +576,19 @@ async function viewLevel(id) {
   const done = (c.units || []).filter(u => unitDone(u.id)).length;
   let html = '<h1>' + esc(L.titleAr) + ' <span class="sub">' + esc(L.cefr) + '</span></h1>' +
     '<p class="sub">' + esc(L.blurb) + '</p>' +
-    '<div class="bar mb"><i style="width:' + Math.round(done / (c.units.length || 1) * 100) + '%"></i></div><div class="list">';
+    '<div class="bar mb"><i style="width:' + Math.round(done / (c.units.length || 1) * 100) + '%"></i></div>' +
+    /* A real list, not a row of links in a div: a screen reader then says how
+       many units there are and which one you are on ("2 من 10"), and the
+       level can be jumped through as a list. */
+    '<ul class="list">';
   for (const u of c.units) {
     const f = unitFlags(u.id), st = f.filter(Boolean).length;
-    html += '<a class="item' + (unitDone(u.id) ? ' done' : '') + '" href="#/u/' + id + '/' + u.id + '/1">' +
+    html += '<li><a class="item' + (unitDone(u.id) ? ' done' : '') + '" href="#/u/' + id + '/' + u.id + '/1">' +
       '<span class="n">' + (unitDone(u.id) ? '✓' : num(u.n)) + '</span>' +
       '<div style="flex:1;min-width:0"><div style="font-weight:600">' + esc(u.titleAr) + '</div>' +
-      '<div class="sub">' + esc(u.titleFr) + ' · ' + num(st) + '/5 خطوات</div></div></a>';
+      '<div class="sub">' + esc(u.titleFr) + ' · ' + num(st) + '/5 خطوات</div></div></a></li>';
   }
-  html += '</div>';
+  html += '</ul>';
   appEl.innerHTML = html;
 }
 
@@ -627,25 +632,32 @@ async function viewUnit(levelId, unitId, step) {
   bindWriting(u);
 }
 
+/* The Arabic under a French line can be hidden, the way EngForge does it: read
+   the French first and check yourself, then show it. On by default, so nothing
+   changes for a learner who never touches the switch. */
+function arOn() { return S.settings.translations !== false; }
 function frLine(o) {
   return '<div class="row" style="align-items:flex-start;gap:10px;padding:8px 0">' + spk(o.fr) +
     '<div style="flex:1;min-width:0"><div class="fr">' + esc(o.fr) + '</div>' +
-    (o.ar ? '<div class="ar">' + esc(o.ar) + '</div>' : '') + '</div></div>';
+    (o.ar && arOn() ? '<div class="ar">' + esc(o.ar) + '</div>' : '') + '</div></div>';
+}
+function transBtn() {
+  return '<div class="mt"><button class="btn ghost sm" data-act="trans">' + (arOn() ? 'اخفي الترجمة' : 'أظهر الترجمة') + '</button></div>';
 }
 function stepSituation(u) {
   const s = u.situation || {};
   let h = '<div class="card"><div class="tag">الهدف</div><p style="margin:6px 0 0">' + esc(u.goal || '') + '</p></div>';
   if (s.ar && s.ar.length) h += '<div class="card">' + s.ar.map(p => '<p>' + esc(p) + '</p>').join('') + '</div>';
-  if (s.fr && s.fr.length) h += '<div class="card"><h2 style="font-size:17px">الموقف بالفرنساوي</h2>' + s.fr.map(frLine).join('') + '</div>';
+  if (s.fr && s.fr.length) h += '<div class="card"><h2 style="font-size:17px">الموقف بالفرنساوي</h2>' + s.fr.map(frLine).join('') + transBtn() + '</div>';
   h += '<a class="btn" href="#/u/' + u._level + '/' + u.id + '/2">كمّل للكلمات</a>';
   return h;
 }
 function stepVocab(u) {
   let h = '<div class="card"><h2 style="font-size:17px">كلمات الوحدة</h2>' + (u.vocab || []).map(v =>
     '<div class="voc">' + spk(v.fr) + '<div class="w"><div class="fr">' + esc(v.fr) + '</div>' +
-    '<div class="ar">' + esc(v.ar) + '</div>' +
+    (arOn() ? '<div class="ar">' + esc(v.ar) + '</div>' : '') +
     (v.ex ? '<div class="fr" style="font-size:14px;font-weight:500;color:#cfd9ee;margin-top:2px">' + esc(v.ex) + '</div>' : '') +
-    '</div></div>').join('') + '</div>';
+    '</div></div>').join('') + transBtn() + '</div>';
   h += '<a class="btn" href="#/u/' + u._level + '/' + u.id + '/3">القاعدة</a>';
   return h;
 }
@@ -683,12 +695,17 @@ function stepPractice(u, qi) {
   h += '</div>';
   return h;
 }
+/* EngForge counts the words as you write, and the writing step here is the same
+   kind of box: French words are separated by spaces too, so the same count works. */
+function countWords(s) { const t = String(s == null ? '' : s).trim(); return t ? t.split(/\s+/).length : 0; }
+function arWords(n) { return arCount(n, 'كلمة واحدة', 'كلمتين', 'كلمات', 'كلمة'); }
 function stepWriting(u) {
   const w = u.writing || {};
   let h = '<div class="card"><h2 style="font-size:17px">اكتب بنفسك</h2><p>' + esc(w.promptAr || '') + '</p>';
   if (w.hint) h += '<div class="note">' + esc(w.hint) + '</div>';
-  h += '<div class="mt"><textarea id="draft" rows="5" placeholder="اكتب هنا…">' + esc(S.drafts[u.id] || '') + '</textarea></div>';
-  if (w.sample) h += '<div class="mt"><button class="btn ghost sm" data-act="sample">شوف نموذج إجابة</button><div id="sampleBox" hidden class="card tight mt"><div class="fr">' + esc(w.sample) + '</div>' + (w.sampleAr ? '<div class="ar">' + esc(w.sampleAr) + '</div>' : '') + '</div></div>';
+  h += '<div class="mt"><textarea id="draft" rows="5" placeholder="اكتب هنا…">' + esc(S.drafts[u.id] || '') + '</textarea>' +
+    '<div class="wc"><span id="draftWc">' + arWords(countWords(S.drafts[u.id] || '')) + '</span></div></div>';
+  if (w.sample) h += '<div class="mt"><button class="btn ghost sm" data-act="sample">شوف نموذج إجابة</button><div id="sampleBox" hidden class="card tight mt"><div class="fr">' + esc(w.sample) + '</div>' + (w.sampleAr && arOn() ? '<div class="ar">' + esc(w.sampleAr) + '</div>' : '') + '</div></div>';
   h += '</div>';
   h += '<a class="btn" href="#/l/' + u._level + '">خلصت الوحدة</a>';
   return h;
@@ -698,7 +715,11 @@ function bindWriting(u) {
   if (!ta) return;
   let t = 0;
   lastDraftUnit = u.id;
-  ta.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { S.drafts[u.id] = ta.value; saveState(); }, 400); });
+  ta.addEventListener('input', () => {
+    const wc = document.getElementById('draftWc');
+    if (wc) wc.textContent = arWords(countWords(ta.value));
+    clearTimeout(t); t = setTimeout(() => { S.drafts[u.id] = ta.value; saveState(); }, 400);
+  });
 }
 
 /* ---------------- placement ---------------- */
@@ -889,6 +910,9 @@ async function viewReview() {
 async function viewSettings() {
   let h = '<h1>الإعدادات</h1><div class="card"><h2 style="font-size:17px">سرعة التسجيل</h2><div class="chips">' +
     [0.8, 0.9, 1, 1.1].map(r => '<button class="chip' + (S.settings.rate === r ? ' good' : '') + '" data-act="rate" data-r="' + r + '">' + r + '×</button>').join('') + '</div></div>';
+  h += '<div class="card"><h2 style="font-size:17px">الترجمة</h2><p class="sub">العربي اللي تحت كل جملة فرنساوي</p><div class="chips">' +
+    '<button class="chip' + (arOn() ? ' good' : '') + '" data-act="trans" data-v="1">شغالة</button>' +
+    '<button class="chip' + (!arOn() ? ' good' : '') + '" data-act="trans" data-v="0">مقفولة</button></div></div>';
   h += installCard();
   h += await audioCard();
   h += '<div class="card"><h2 style="font-size:17px">التقدم</h2><p class="sub">' + num(S.xp) + ' XP · سلسلة ' + arDays(S.streak) + ' · ' + arCount(S.review.length, 'سؤال واحد للمراجعة', 'سؤالين للمراجعة', 'أسئلة للمراجعة', 'سؤال للمراجعة') + '</p>' +
@@ -980,6 +1004,13 @@ document.addEventListener('click', async e => {
   if (act === 'audiodl') { await doAudioDownload(b.getAttribute('data-lv')); return; }
   if (act === 'audiodel') { await doAudioDelete(b.getAttribute('data-lv')); return; }
   if (act === 'rate') { S.settings.rate = +b.getAttribute('data-r'); saveState(); await viewSettings(); return; }
+  if (act === 'trans') {
+    const v = b.getAttribute('data-v');
+    S.settings.translations = v === null ? !arOn() : v === '1';
+    saveState();
+    if (p[0] === 'settings') await viewSettings(); else await viewUnit(p[1], p[2], +(p[3] || 1));
+    return;
+  }
   if (act === 'export') {
     const blob = new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
@@ -991,14 +1022,45 @@ document.addEventListener('click', async e => {
     return;
   }
 });
+/* An exported file is written with Latin digits, but a person who edits one by
+   hand on an Arabic keyboard types ٠-٩, and JSON only knows 0-9: the file was
+   refused with a message about Latin digits, which is a rule nobody could see.
+   Convert the Arabic-Indic and Persian digits that sit outside a string literal,
+   where JSON numbers live, and leave every character inside a string exactly as
+   it was typed (a draft can legitimately hold Arabic digits). */
+const AR_DIGITS = { '٠':'0','١':'1','٢':'2','٣':'3','٤':'4','٥':'5','٦':'6','٧':'7','٨':'8','٩':'9',
+                    '۰':'0','۱':'1','۲':'2','۳':'3','۴':'4','۵':'5','۶':'6','۷':'7','۸':'8','۹':'9' };
+function latinDigits(text) {
+  let out = '', inStr = false, esc = false;
+  for (const ch of String(text)) {
+    if (inStr) {
+      out += ch;
+      if (esc) esc = false;
+      else if (ch === '\\') esc = true;
+      else if (ch === '"') inStr = false;
+      continue;
+    }
+    if (ch === '"') { inStr = true; out += ch; continue; }
+    if (ch === '٫') { out += '.'; continue; }   // Arabic decimal separator
+    if (ch === '٬') continue;                    // Arabic thousands separator
+    out += AR_DIGITS[ch] || ch;
+  }
+  return out;
+}
+
 document.addEventListener('change', async e => {
   if (e.target.id === 'importFile') {
     const f = e.target.files[0]; if (!f) return;
+    let j;
     try {
-      const j = JSON.parse(await f.text());
-      if (!j || j.v !== 1) throw new Error('ملف مش بتاع FrenForge');
-      S = sanitizeState(j); saveState(); toast('اتستورد التقدم ✅'); location.hash = '#/';
-    } catch (err) { toast('الملف مش صالح: لازم يكون ملف JSON بأرقام لاتينية زي 0-9'); }
+      j = JSON.parse(latinDigits(await f.text()));
+    } catch (err) {
+      toast('الملف مش صالح: لازم يكون ملف JSON زي اللي بيطلع من "تصدير التقدم"');
+      return;
+    }
+    if (!j || j.v !== 1) { toast('الملف ده مش ملف تقدم FrenForge'); return; }
+    S = sanitizeState(j); saveState(); paintBadges();
+    toast('اتستورد التقدم ✅'); location.hash = '#/';
   }
 });
 

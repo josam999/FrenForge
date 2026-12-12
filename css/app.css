@@ -262,6 +262,11 @@ textarea{min-height:120px;direction:ltr;text-align:left}
 
 /* ---------- unit list ---------- */
 .list{display:grid;gap:10px}
+/* The unit rows are a real <ul> now, so a screen reader counts them. These two
+   rules keep the grid look: no bullets, no indent, and the row still fills it. */
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{min-width:0}
+.wc{font-size:13px;color:var(--dim);margin-top:6px}
 .item{
   display:flex;align-items:center;gap:12px;padding:13px 14px;
   background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);
