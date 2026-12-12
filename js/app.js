@@ -252,21 +252,35 @@ async function audioCached(level) {
   const out = { have: 0, total: files.length, bytes: 0, full: false };
   if (!files.length) return out;
   try {
+    /* one listing of the cache beats a lookup per file: seven levels hold around
+       a thousand recordings, and a lookup each kept the settings screen on its
+       loading line for seconds on a phone */
     const c = await caches.open(AUDIO_CACHE);
-    for (const p of files) {
-      if (await c.match(p, { ignoreSearch: true })) { out.have++; out.bytes += 0; }
+    const keys = await c.keys();
+    const paths = keys.map(k => { try { return new URL(k.url).pathname; } catch (e) { return ''; } });
+    for (const f of files) {
+      if (paths.some(x => x === '/' + f || x.endsWith('/' + f))) out.have++;
     }
   } catch (e) {}
   out.full = out.have === out.total;
   return out;
 }
+// the device can refuse a write when its storage is full; that is not the same
+// problem as a dropped connection and the two need different words
+function isQuotaError(e) {
+  if (!e) return false;
+  const name = String(e.name || '');
+  const msg = String(e.message || '');
+  return name === 'QuotaExceededError' || name === 'NS_ERROR_DOM_QUOTA_REACHED' ||
+    e.code === 22 || e.code === 1014 || /quota|storage.*full|exceeded/i.test(msg);
+}
 async function downloadLevelAudio(level, bar, label) {
   const set = AUDIO_SETS[level];
-  if (!set) return;
+  if (!set) return { fails: 0, quota: false };
   const total = set[1].length, bytes = set[0];
   let c;
-  try { c = await caches.open(AUDIO_CACHE); } catch (e) { toast('التخزين مش متاح'); return; }
-  let done = 0, fails = 0;
+  try { c = await caches.open(AUDIO_CACHE); } catch (e) { return { fails: total, quota: isQuotaError(e), open: true }; }
+  let done = 0, fails = 0, quota = false;
   for (const p of set[1]) {
     try {
       const hit = await c.match(p, { ignoreSearch: true });
@@ -274,12 +288,13 @@ async function downloadLevelAudio(level, bar, label) {
         const r = await fetch(p, { cache: 'no-store' });
         if (r && r.ok) await c.put(p, r.clone()); else fails++;
       }
-    } catch (e) { fails++; }
+    } catch (e) { fails++; if (isQuotaError(e)) quota = true; }
     done++;
     if (bar) bar.style.width = Math.round(done / total * 100) + '%';
     if (label) label.textContent = arDigits(done) + ' من ' + arDigits(total) + ' ملف · ' + arDigits((bytes / 1048576).toFixed(1)) + ' م.ب';
+    if (quota) break; // no point hammering a full device with the rest of the level
   }
-  return fails;
+  return { fails, quota };
 }
 
 /* ---------------- add to home screen ---------------- */
@@ -307,7 +322,7 @@ async function audioCard() {
     const mb = (AUDIO_SETS[id][0] / 1048576).toFixed(1);
     const nm = (LEVEL_INFO[id] && LEVEL_INFO[id].ar) || id;
     let state, right;
-    if (st.full) { state = 'متشال بالكامل · ' + arDigits(mb) + ' م.ب'; right = '<span class="chip good">موجود</span>'; }
+    if (st.full) { state = 'متشال بالكامل · ' + arDigits(mb) + ' م.ب'; right = '<span class="chip good">موجود</span> <button class="btn ghost" data-act="audiodel" data-lv="' + esc(id) + '">امسح</button>'; }
     else if (st.have) { state = 'جزء منه موجود (' + arDigits(st.have) + ' من ' + arDigits(st.total) + ') · ' + arDigits(mb) + ' م.ب'; right = '<button class="btn ghost" data-act="audiodl" data-lv="' + esc(id) + '">كمّل</button>'; }
     else { state = arDigits(mb) + ' م.ب'; right = '<button class="btn ghost" data-act="audiodl" data-lv="' + esc(id) + '">نزّل</button>'; }
     rows.push('<div class="row between" style="gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)">' +
@@ -322,8 +337,21 @@ async function audioCard() {
 async function doAudioDownload(level) {
   const wrap = document.getElementById('dlWrap');
   if (wrap) wrap.hidden = false;
-  const bad = await downloadLevelAudio(level, document.getElementById('dlBar'), document.getElementById('dlLabel'));
-  toast(bad ? 'اتنزل جزء بس، دوس «كمّل»' : 'صوت المستوى اتنزل ✅');
+  const res = await downloadLevelAudio(level, document.getElementById('dlBar'), document.getElementById('dlLabel'));
+  if (res.quota) toast('مساحة الجهاز اتملّت قبل ما الصوت يخلص. امسح صوت مستوى مش محتاجه من نفس الشاشة، وبعدها دوس «كمّل»');
+  else if (res.fails) toast('اتنزل جزء بس، غالبًا النت قطع. دوس «كمّل»');
+  else toast('صوت المستوى اتنزل ✅');
+  await viewSettings();
+}
+async function doAudioDelete(level) {
+  const set = AUDIO_SETS[level];
+  if (!set) return;
+  if (!confirm('تمسح صوت المستوى ده من الجهاز؟ هتقدر تنزّله تاني في أي وقت.')) return;
+  try {
+    const c = await caches.open(AUDIO_CACHE);
+    for (const p of set[1]) { try { await c.delete(p, { ignoreSearch: true }); } catch (e) {} }
+    toast('اتمسح، مساحة الجهاز رجعت');
+  } catch (e) { toast('مش عارف أمسح، جرّب من إعدادات المتصفح'); }
   await viewSettings();
 }
 async function doInstall() {
@@ -836,6 +864,7 @@ document.addEventListener('click', async e => {
   }
   if (act === 'install') { await doInstall(); return; }
   if (act === 'audiodl') { await doAudioDownload(b.getAttribute('data-lv')); return; }
+  if (act === 'audiodel') { await doAudioDelete(b.getAttribute('data-lv')); return; }
   if (act === 'rate') { S.settings.rate = +b.getAttribute('data-r'); saveState(); await viewSettings(); return; }
   if (act === 'export') {
     const blob = new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' });
