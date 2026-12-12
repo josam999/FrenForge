@@ -126,6 +126,7 @@ function saveState() {
    merge only when it actually added something, so two tabs cannot bounce writes. */
 function mergeState(raw) {
   const r = sanitizeState(raw);
+  const before = JSON.stringify(S);
   S.xp = Math.max(S.xp || 0, r.xp || 0);
   if (!S.lastDay || (r.lastDay && r.lastDay > S.lastDay)) { S.lastDay = r.lastDay; S.streak = Math.max(S.streak || 0, r.streak || 0); }
   else if (S.lastDay === r.lastDay) S.streak = Math.max(S.streak || 0, r.streak || 0);
@@ -144,14 +145,17 @@ function mergeState(raw) {
   if (r.placement && (!S.placement || (r.placement.date || 0) > (S.placement.date || 0))) S.placement = r.placement;
   if (r.settings) S.settings = Object.assign({}, S.settings, r.settings);
   if (r.lastUnit && !S.lastUnit) S.lastUnit = r.lastUnit;
+  return JSON.stringify(S) !== before;
 }
 window.addEventListener('storage', (e) => {
   if (e.key !== NS || !e.newValue) return;
   let raw;
   try { raw = JSON.parse(e.newValue); } catch (err) { return; }
-  mergeState(raw);
-  const merged = JSON.stringify(S);
-  if (merged !== e.newValue) { try { localStorage.setItem(NS, merged); } catch (err) { if (!saveWarned) { saveWarned = true; saveBar(SAVE_FAIL_MSG); } } }
+  /* Write back only when the merge actually added something. Comparing our own serialised
+     state against the incoming string never converges - the two tabs order keys differently -
+     and two open tabs then rewrote each other's copy thousands of times a second. */
+  const added = mergeState(raw);
+  if (added) { try { localStorage.setItem(NS, JSON.stringify(S)); } catch (err) { if (!saveWarned) { saveWarned = true; saveBar(SAVE_FAIL_MSG); } } }
   paintBadges();
 });
 function paintBadges() {
