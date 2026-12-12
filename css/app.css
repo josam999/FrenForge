@@ -340,5 +340,12 @@ img,svg,video{max-width:100%;height:auto}
   .app{max-width:1180px}
   .grid:has(> .lvl){grid-template-columns:1fr 1fr}
   .grid:has(> .item){grid-template-columns:repeat(3,1fr)}
+  /* settings buttons sat full width; give them their own width in a row, and make the
+     destructive one look like one (same tokens EngForge uses for .btn-bad) */
+  .grid:has(> .btn){display:flex;flex-wrap:wrap;gap:10px}
+  .grid:has(> .btn) > .btn{flex:0 0 auto;min-width:190px;max-width:320px}
+  /* a lone button in a card (clear progress) was 1114px wide */
+  .card > .btn{width:auto;min-width:190px;max-width:320px}
+  .btn.bad{background:var(--bad-soft);border-color:rgba(255,107,107,.35);color:var(--bad)}
   .tabbar{max-width:1180px;margin-inline:auto}
 }

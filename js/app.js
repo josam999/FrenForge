@@ -896,7 +896,7 @@ async function viewSettings() {
     '<button class="btn ghost" data-act="import">استيراد التقدم</button></div>' +
     '<input type="file" id="importFile" accept="application/json" hidden></div>';
   h += '<div class="card"><h3>الموقع</h3><p class="sub">FrenForge — كورس فرنساوي بالعربي. الصوت بصوت <span class="fr inline">ff_siwis</span> (Kokoro).</p>' +
-    '<button class="btn ghost" data-act="reset">مسح كل التقدم</button></div>';
+    '<button class="btn ghost bad" data-act="reset">مسح كل التقدم</button></div>';
   appEl.innerHTML = h;
 }
 
