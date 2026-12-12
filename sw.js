@@ -1,4 +1,4 @@
-const CACHE = 'frenforge-v42';
+const CACHE = 'frenforge-v43';
 const AUDIO_CACHE = 'frenforge-audio-v1';
 const CORE = ['./', 'index.html', 'about.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
   'content/levels.json', 'content/starter.json', 'content/a1.json', 'content/a2.json', 'content/b1.json',
@@ -19,6 +19,18 @@ self.addEventListener('fetch', e => {
   const pathname = new URL(req.url).pathname;
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
+    // Navigations go to the network first so a returning visitor gets a new build on the
+    // first reload, not on the one after it. The cache answers when there is no network.
+    if (req.mode === 'navigate') {
+      try {
+        const res = await fetch(req, { cache: 'no-store' });
+        if (res && res.ok) { cache.put('index.html', res.clone()); return res; }
+        return res;
+      } catch (err) {
+        const page = (await cache.match('index.html', { ignoreSearch: true })) || (await cache.match('./', { ignoreSearch: true }));
+        return page || Response.error();
+      }
+    }
     if (isFresh(pathname)) {
       try {
         const res = await fetch(req, { cache: 'no-store' });
