@@ -386,7 +386,7 @@ function installCard() {
     inner = '<p class="sub">من كروم على أندرويد: دوس على الثلاث نقط فوق ← «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</p>' +
       '<p class="sub">من سفاري على الآيفون: دوس على زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».</p>';
   }
-  return '<div class="card"><h3>أضف للشاشة الرئيسية</h3>' + inner + '</div>';
+  return '<div class="card"><h2 style="font-size:17px">أضف للشاشة الرئيسية</h2>' + inner + '</div>';
 }
 async function audioCard() {
   const ids = (LEVELS || []).map(L => L.id).filter(id => AUDIO_SETS[id]);
@@ -403,7 +403,7 @@ async function audioCard() {
       '<div style="min-width:0"><div style="font-weight:700">' + esc(nm) + '</div><div class="sub">' + state + '</div></div>' +
       '<div style="flex:0 0 auto">' + right + '</div></div>');
   }
-  return '<div class="card"><h3>صوت أوفلاين</h3>' +
+  return '<div class="card"><h2 style="font-size:17px">صوت أوفلاين</h2>' +
     '<p class="sub">نزّل تسجيلات مستوى كامل مرة واحدة، وبعدها وحداته تشتغل من غير نت.</p>' +
     rows.join('') +
     '<div class="mt" id="dlWrap" hidden><span class="bar"><i id="dlBar" style="width:0%"></i></span><div class="sub" id="dlLabel"></div></div></div>';
@@ -500,7 +500,7 @@ async function render() {
     if (p[0] === 'settings') return await viewSettings();
     appEl.innerHTML = '<div class="card">الصفحة مش موجودة. <a href="#/">الرئيسية</a></div>';
   } catch (e) {
-    appEl.innerHTML = '<div class="card"><h3>حصلت مشكلة في التحميل</h3><p class="sub">' + esc(e.message) + '</p><a class="btn ghost" href="#/">رجوع للرئيسية</a></div>';
+    appEl.innerHTML = '<div class="card"><h1 style="font-size:17px">حصلت مشكلة في التحميل</h1><p class="sub">' + esc(e.message) + '</p><a class="btn ghost" href="#/">رجوع للرئيسية</a></div>';
   }
   window.scrollTo(0, 0);
 }
@@ -533,7 +533,7 @@ async function viewHome() {
   const levels = await loadLevels();
   let totalUnits = 0, doneUnits = 0, totalQ = 0;
   let html = '<div class="card">' +
-    '<h2 style="margin-top:0">أهلاً 👋</h2>' +
+    '<h1 style="margin-top:0;font-size:20px">أهلاً 👋</h1>' +
     '<p class="sub" style="margin-bottom:0">كورس فرنساوي من الصفر لـ C2، بالعربي، بسبع مستويات و70 وحدة. كل وحدة موقف حقيقي: كلمات، قاعدة، تدريب، وكتابة.</p>' +
     '</div>';
   const continueId = S.lastUnit;
@@ -636,12 +636,12 @@ function stepSituation(u) {
   const s = u.situation || {};
   let h = '<div class="card"><div class="tag">الهدف</div><p style="margin:6px 0 0">' + esc(u.goal || '') + '</p></div>';
   if (s.ar && s.ar.length) h += '<div class="card">' + s.ar.map(p => '<p>' + esc(p) + '</p>').join('') + '</div>';
-  if (s.fr && s.fr.length) h += '<div class="card"><h3>الموقف بالفرنساوي</h3>' + s.fr.map(frLine).join('') + '</div>';
+  if (s.fr && s.fr.length) h += '<div class="card"><h2 style="font-size:17px">الموقف بالفرنساوي</h2>' + s.fr.map(frLine).join('') + '</div>';
   h += '<a class="btn" href="#/u/' + u._level + '/' + u.id + '/2">كمّل للكلمات</a>';
   return h;
 }
 function stepVocab(u) {
-  let h = '<div class="card"><h3>كلمات الوحدة</h3>' + (u.vocab || []).map(v =>
+  let h = '<div class="card"><h2 style="font-size:17px">كلمات الوحدة</h2>' + (u.vocab || []).map(v =>
     '<div class="voc">' + spk(v.fr) + '<div class="w"><div class="fr">' + esc(v.fr) + '</div>' +
     '<div class="ar">' + esc(v.ar) + '</div>' +
     (v.ex ? '<div class="fr" style="font-size:14px;font-weight:500;color:#cfd9ee;margin-top:2px">' + esc(v.ex) + '</div>' : '') +
@@ -651,11 +651,11 @@ function stepVocab(u) {
 }
 function stepGrammar(u) {
   const g = u.grammar || {};
-  let h = '<div class="card"><div class="tag">' + esc(g.titleFr || '') + '</div><h3>' + esc(g.titleAr || '') + '</h3>';
+  let h = '<div class="card"><div class="tag">' + esc(g.titleFr || '') + '</div><h2 style="font-size:17px">' + esc(g.titleAr || '') + '</h2>';
   if (g.bodyAr) h += '<p>' + esc(g.bodyAr) + '</p>';
   if (g.bodyFr) h += '<p class="fr" style="font-size:15px;font-weight:500;color:#cfd9ee">' + esc(g.bodyFr) + '</p>';
   h += '</div>';
-  if (g.examples && g.examples.length) h += '<div class="card"><h3>أمثلة</h3>' + g.examples.map(frLine).join('') + '</div>';
+  if (g.examples && g.examples.length) h += '<div class="card"><h2 style="font-size:17px">أمثلة</h2>' + g.examples.map(frLine).join('') + '</div>';
   if (g.table) {
     h += '<div class="card"><table style="width:100%;border-collapse:collapse">' + g.table.map(r =>
       '<tr>' + r.map((c, i) => '<td style="padding:6px;border-bottom:1px solid #232d46;' + (i === 0 ? 'color:var(--dim);font-size:13px' : '') + '">' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table></div>';
@@ -685,7 +685,7 @@ function stepPractice(u, qi) {
 }
 function stepWriting(u) {
   const w = u.writing || {};
-  let h = '<div class="card"><h3>اكتب بنفسك</h3><p>' + esc(w.promptAr || '') + '</p>';
+  let h = '<div class="card"><h2 style="font-size:17px">اكتب بنفسك</h2><p>' + esc(w.promptAr || '') + '</p>';
   if (w.hint) h += '<div class="note">' + esc(w.hint) + '</div>';
   h += '<div class="mt"><textarea id="draft" rows="5" placeholder="اكتب هنا…">' + esc(S.drafts[u.id] || '') + '</textarea></div>';
   if (w.sample) h += '<div class="mt"><button class="btn ghost sm" data-act="sample">شوف نموذج إجابة</button><div id="sampleBox" hidden class="card tight mt"><div class="fr">' + esc(w.sample) + '</div>' + (w.sampleAr ? '<div class="ar">' + esc(w.sampleAr) + '</div>' : '') + '</div></div>';
@@ -788,7 +788,7 @@ const LEVEL_INFO = {
 function renderPlacementResult(res) {
   const info = LEVEL_INFO[res.level] || LEVEL_INFO.starter;
   const weak = res.areas.filter(a => a.weak), thin = res.areas.filter(a => !a.conclusive), strong = res.areas.filter(a => a.conclusive && a.right === a.total);
-  let h = '<div class="verdict"><div class="sub">مستواك</div><div class="lv">' + esc(info.ar) + '</div>' +
+  let h = '<div class="verdict"><div class="sub">مستواك</div><h1 class="lv">' + esc(info.ar) + '</h1>' +
     '<p style="margin:6px 0 0">' + esc(info.note) + '</p>' +
     '<div class="sub" style="margin-top:6px">' + num(res.right) + ' من ' + num(res.total) + ' صح</div></div>';
   h += '<h2>نقاط تحتاج شغل</h2>';
@@ -887,15 +887,15 @@ async function viewReview() {
 
 /* ---------------- settings ---------------- */
 async function viewSettings() {
-  let h = '<h1>الإعدادات</h1><div class="card"><h3>سرعة التسجيل</h3><div class="chips">' +
+  let h = '<h1>الإعدادات</h1><div class="card"><h2 style="font-size:17px">سرعة التسجيل</h2><div class="chips">' +
     [0.8, 0.9, 1, 1.1].map(r => '<button class="chip' + (S.settings.rate === r ? ' good' : '') + '" data-act="rate" data-r="' + r + '">' + r + '×</button>').join('') + '</div></div>';
   h += installCard();
   h += await audioCard();
-  h += '<div class="card"><h3>التقدم</h3><p class="sub">' + num(S.xp) + ' XP · سلسلة ' + arDays(S.streak) + ' · ' + arCount(S.review.length, 'سؤال واحد للمراجعة', 'سؤالين للمراجعة', 'أسئلة للمراجعة', 'سؤال للمراجعة') + '</p>' +
+  h += '<div class="card"><h2 style="font-size:17px">التقدم</h2><p class="sub">' + num(S.xp) + ' XP · سلسلة ' + arDays(S.streak) + ' · ' + arCount(S.review.length, 'سؤال واحد للمراجعة', 'سؤالين للمراجعة', 'أسئلة للمراجعة', 'سؤال للمراجعة') + '</p>' +
     '<div class="grid"><button class="btn ghost" data-act="export">تصدير التقدم</button>' +
     '<button class="btn ghost" data-act="import">استيراد التقدم</button></div>' +
     '<input type="file" id="importFile" accept="application/json" hidden></div>';
-  h += '<div class="card"><h3>الموقع</h3><p class="sub">FrenForge — كورس فرنساوي بالعربي. الصوت بصوت <span class="fr inline">ff_siwis</span> (Kokoro).</p>' +
+  h += '<div class="card"><h2 style="font-size:17px">الموقع</h2><p class="sub">FrenForge — كورس فرنساوي بالعربي. الصوت بصوت <span class="fr inline">ff_siwis</span> (Kokoro).</p>' +
     '<button class="btn ghost bad" data-act="reset">مسح كل التقدم</button></div>';
   appEl.innerHTML = h;
 }
