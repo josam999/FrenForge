@@ -1,4 +1,4 @@
-const CACHE = 'frenforge-v36';
+const CACHE = 'frenforge-v37';
 const AUDIO_CACHE = 'frenforge-audio-v1';
 const CORE = ['./', 'index.html', 'about.html', 'css/app.css', 'js/app.js', 'manifest.webmanifest',
   'content/levels.json', 'content/starter.json', 'content/a1.json', 'content/a2.json', 'content/b1.json',
