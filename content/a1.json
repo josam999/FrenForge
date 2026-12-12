@@ -77,6 +77,7 @@
     "titleAr": "السؤال بـ est-ce que",
     "titleFr": "Poser une question avec est-ce que",
     "bodyAr": "أسهل طريقة تسأل بيها في الفرنساوي: est-ce que + جملة عادية، والنغمة بترتفع. بتحط كلمة السؤال في الأول: Où (فين)، Quand (امتى)، Comment (إزاي)، Pourquoi (ليه)، Combien (كام).",
+    "bodyFr": "est-ce que + phrase normale, l'intonation monte. Mot interrogatif en tête : où · quand · comment · pourquoi · combien.",
     "table": [
      [
       "السؤال",
@@ -281,6 +282,7 @@
     "titleAr": "النفي ne … pas",
     "titleFr": "La négation ne … pas",
     "bodyAr": "عشان تنفي، بتحط ne قبل الفعل و pas بعده. لو الفعل بيبدأ بحرف متحرك، ne بتبقى n'. ومع المية أو الشنط بنقول pas de بدل pas un/une.",
+    "bodyFr": "ne + verbe + pas. «ne» devient «n'» devant une voyelle. Après une négation, un/une/du deviennent de : je n'ai pas de réservation.",
     "table": [
      [
       "مثبت",
@@ -485,6 +487,7 @@
     "titleAr": "أفعال -ir و -re",
     "titleFr": "Les verbes en -ir et -re",
     "bodyAr": "فيه مجموعتين تانيين من الأفعال. -ir زي choisir و finir: je choisis, nous choisissons. و -re زي prendre: je prends, tu prends, il prend, nous prenons, vous prenez, ils prennent.",
+    "bodyFr": "-ir : je choisis, nous choisissons (le -ss- revient au pluriel). -re : je prends, il prend, nous prenons, ils prennent.",
     "table": [
      [
       "الضمير",
@@ -704,6 +707,7 @@
     "titleAr": "الأرقام من ٢٠ لـ ١٠٠ والكميات",
     "titleFr": "Les nombres et les quantités",
     "bodyAr": "من ٢٠ لـ ٦٩ النظام سهل: vingt et un (٢١)، trente (٣٠)، quarante (٤٠)، cinquante (٥٠)، soixante (٦٠). ومن ٧٠ لـ ٩٩ بيبقى حساب: soixante-dix (٦٠+١٠)، quatre-vingts (٤×٢٠)، quatre-vingt-dix (٤×٢٠+١٠).",
+    "bodyFr": "20 à 69 : vingt et un, trente, quarante, cinquante, soixante. 70 à 99 : on additionne et on multiplie — soixante-dix (60+10), quatre-vingts (4×20), quatre-vingt-dix (4×20+10).",
     "table": [
      [
       "الرقم",
@@ -920,6 +924,7 @@
     "titleAr": "صيغة الأمر",
     "titleFr": "L'impératif",
     "bodyAr": "لما تعطي أمر أو نصيحة، بتشيل الضمير: Prenez (خد)، Descendez (انزل)، Tournez (خُد). مع tu بتبقى: prends, descends, tourne. وفي النفي: Ne descendez pas.",
+    "bodyFr": "Ordre et conseil : on enlève le sujet. vous → prenez, descendez, tournez. tu → prends, descends, tourne. Négation : ne descendez pas.",
     "table": [
      [
       "vous (رسمي/جمع)",
@@ -1129,6 +1134,7 @@
     "titleAr": "المستقبل القريب",
     "titleFr": "Le futur proche",
     "bodyAr": "aller في المضارع + الفعل في المصدر = هعمل كذا. je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+    "bodyFr": "aller au présent + infinitif = ce qui va se passer. je vais, tu vas, il va, nous allons, vous allez, ils vont.",
     "table": [
      [
       "الضمير",
@@ -1341,6 +1347,7 @@
     "titleAr": "aimer + الفعل في المصدر",
     "titleFr": "aimer + infinitif",
     "bodyAr": "aimer / adorer / détester + الفعل زي ما هو (lire, danser, sortir). ولو حبيت تتكلم عن لعبة أو رياضة: jouer au foot (مذكر)، jouer à la pétanque (مؤنث)، jouer aux cartes (جمع).",
+    "bodyFr": "aimer / adorer / détester + infinitif (j'aime danser) ou + nom (j'aime la musique). Sport et jeu : jouer au foot, à la pétanque, aux cartes.",
     "table": [
      [
       "الصيغة",
@@ -1545,6 +1552,7 @@
     "titleAr": "من … لـ … والمواعيد",
     "titleFr": "De … à … et les horaires",
     "bodyAr": "de + وقت + à + وقت = من … لـ …. وبنستخدم du / au مع الأيام: du lundi au vendredi = من الاتنين للجمعة.",
+    "bodyFr": "de … à … pour les heures, du … au … pour les jours : de neuf heures à cinq heures, du lundi au vendredi.",
     "table": [
      [
       "الصيغة",
@@ -1745,6 +1753,7 @@
     "titleAr": "pouvoir و vouloir بأدب",
     "titleFr": "pouvoir et vouloir",
     "bodyAr": "pouvoir = يقدر، vouloir = يريد. في التليفون بنستخدمهم للأدب: Pouvez-vous… ? (تقدر…؟) و je voudrais… (كنت عايز…). التصريف: je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent.",
+    "bodyFr": "pouvoir = capacité et permission, vouloir = envie. je peux / je veux, il peut / il veut, nous pouvons / nous voulons, ils peuvent / ils veulent.",
     "table": [
      [
       "الضمير",
@@ -1964,6 +1973,7 @@
     "titleAr": "الماضي المركب passé composé",
     "titleFr": "Le passé composé",
     "bodyAr": "avoir في المضارع + participe passé. الأفعال -er بتاخد é (mangé)، و -ir بتاخد i (fini)، و -re بتاخد u (vendu). وفيه أفعال حركة بتيجي بـ être وبتطابق: je suis allé(e).",
+    "bodyFr": "avoir au présent + participe passé : mangé (-er), fini (-ir), vendu (-re). Verbes de mouvement avec être, et le participe s'accorde : je suis allé(e).",
     "table": [
      [
       "الفعل",

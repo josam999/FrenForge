@@ -77,6 +77,7 @@
     "titleAr": "depuis و pendant",
     "titleFr": "Depuis et pendant",
     "bodyAr": "depuis = من مدة ولسه مستمر (j'habite ici depuis deux ans). pendant = لمدة خلصت (j'ai habité là pendant deux ans). ومهم: مع depuis بنستخدم المضارع مش الماضي.",
+    "bodyFr": "depuis + présent = ça continue (j'habite ici depuis deux ans). pendant = durée finie (j'ai habité là pendant deux ans). il y a = point de départ dans le passé.",
     "table": [
      [
       "الصيغة",
@@ -277,6 +278,7 @@
     "titleAr": "avoir mal à",
     "titleFr": "Avoir mal à + partie du corps",
     "bodyAr": "avoir mal à + العضو اللي بيوجعك. و à بتندمج مع le/la/les: au dos، à la tête، aux dents، à l'estomac.",
+    "bodyFr": "avoir mal à + partie du corps. à + le → au (au dos), à + les → aux (aux dents) ; à la et à l' ne changent pas.",
     "table": [
      [
       "العضو",
@@ -481,6 +483,7 @@
     "titleAr": "il faut و il faut + المصدر",
     "titleFr": "Il faut + infinitif",
     "bodyAr": "il faut = لازم. بعدها الفعل في المصدر أو الاسم: il faut changer (لازم تغيّر)، il faut un billet (لازم تذكرة). وللسؤال: est-ce qu'il faut… ?",
+    "bodyFr": "il faut = obligation impersonnelle : il faut + infinitif (il faut réserver) ou + nom (il faut un billet). Négation : il ne faut pas fumer.",
     "table": [
      [
       "الصيغة",
@@ -685,6 +688,7 @@
     "titleAr": "الضمائر COD: le, la, les",
     "titleFr": "Les pronoms compléments le, la, les",
     "bodyAr": "عشان متكررش الاسم، بتحط ضمير: le (مذكر)، la (مؤنث)، les (جمع) قبل الفعل. Je prends la chemise ← Je la prends. وفي الماضي: Je l'ai achetée.",
+    "bodyFr": "le / la / les remplacent le nom et se placent devant le verbe : je prends la chemise → je la prends. Au passé composé le participe s'accorde : je l'ai achetée.",
     "table": [
      [
       "الاسم",
@@ -894,6 +898,7 @@
     "titleAr": "المقارنة",
     "titleFr": "Le comparatif",
     "bodyAr": "plus + صفة + que = أكتر من. moins + صفة + que = أقل من. aussi + صفة + que = زي. وفيه شواذ: bon ← meilleur، bien ← mieux.",
+    "bodyFr": "plus … que, moins … que, aussi … que. Irréguliers : bon → meilleur, bien → mieux. Superlatif : le plus / le moins.",
     "table": [
      [
       "الصيغة",
@@ -1098,6 +1103,7 @@
     "titleAr": "الضمائر COI: lui, leur + me, te, nous, vous",
     "titleFr": "Les pronoms lui, leur",
     "bodyAr": "لما الفعل بياخد à + شخص (parler à, téléphoner à, offrir à)، بنستبدله بـ lui (مفرد) أو leur (جمع) قبل الفعل.",
+    "bodyFr": "lui (singulier) et leur (pluriel) remplacent à + personne : je parle à Karim → je lui parle ; je parle aux enfants → je leur parle.",
     "table": [
      [
       "الأصل",
@@ -1302,6 +1308,7 @@
     "titleAr": "السؤال المهذب: est-ce que je peux…",
     "titleFr": "Est-ce que je peux… ?",
     "bodyAr": "أسهل طريقة تطلب حاجة في البنك أو أي مكان: Est-ce que je peux + المصدر؟ وللسؤال عن المعنى: Qu'est-ce que ça veut dire ?",
+    "bodyFr": "Est-ce que je peux + infinitif ? pour demander une permission. Qu'est-ce que ça veut dire ? pour demander le sens.",
     "table": [
      [
       "السؤال",
@@ -1502,6 +1509,7 @@
     "titleAr": "الأمر مع الضمائر + الطلب المهذب",
     "titleFr": "Demander poliment",
     "bodyAr": "في الشكوى بنستخدم صيغ مهذبة: je voudrais، pourriez-vous… ? (تقدر…؟)، je serais reconnaissant (هكون شاكر). والأهم إنك تفضل هادي: النبرة الهادية بتجيب نتيجة أكتر.",
+    "bodyFr": "je voudrais · pourriez-vous… ? · ce serait possible de… ? remplacent je veux et l'impératif. Le conditionnel adoucit la demande.",
     "table": [
      [
       "مهذب",
@@ -1702,6 +1710,7 @@
     "titleAr": "المستقبل البسيط",
     "titleFr": "Le futur simple",
     "bodyAr": "بناخد المصدر ونزوّد النهايات: ai, as, a, ons, ez, ont. مثال parler: je parlerai, tu parleras, il parlera, nous parlerons, vous parlerez, ils parleront.",
+    "bodyFr": "infinitif + ai, as, a, ons, ez, ont : je parlerai, nous parlerons. être : je serai, il sera, ils seront.",
     "table": [
      [
       "الضمير",
@@ -1921,6 +1930,7 @@
     "titleAr": "l'imparfait للوصف",
     "titleFr": "L'imparfait",
     "bodyAr": "بنشيل ons من صيغة nous في المضارع ونزوّد: ais, ais, ait, ions, iez, aient. مثال parler: nous parlons ← je parlais, tu parlais, il parlait, nous parlions, vous parliez, ils parlaient.",
+    "bodyFr": "on part de nous au présent, on enlève -ons et on ajoute ais, ais, ait, ions, iez, aient : nous parlons → je parlais, nous parlions. être : j'étais.",
     "table": [
      [
       "الضمير",
