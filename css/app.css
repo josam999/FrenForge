@@ -346,6 +346,10 @@ img,svg,video{max-width:100%;height:auto}
   .grid:has(> .btn) > .btn{flex:0 0 auto;min-width:190px;max-width:320px}
   /* a lone button in a card (clear progress) was 1114px wide */
   .card > .btn{width:auto;min-width:190px;max-width:320px}
+  /* A level's ten units were ten full-width rows: a badge, a title and a progress line with
+     the rest of the row empty. Two columns of five, same rows, same height; the grid fills
+     right to left so unit 1 and 2 stay on the first row. */
+  .list{grid-template-columns:1fr 1fr}
   .btn.bad{background:var(--bad-soft);border-color:rgba(255,107,107,.35);color:var(--bad)}
   .tabbar{max-width:1180px;margin-inline:auto}
 }
