@@ -26,6 +26,20 @@ function toast(m) {
   toastEl.textContent = m; toastEl.hidden = false;
   clearTimeout(toastT); toastT = setTimeout(() => { toastEl.hidden = true; }, 2200);
 }
+/* A save failure and the confirmation for the action that caused it can land in the same
+   second, and the toast holds one message: the warning was being wiped by the tick that
+   followed it, and saveWarned then stopped it from ever coming back. The warning gets its
+   own line that stays until the page is reloaded. */
+const SAVE_FAIL_MSG = 'مش قادر يحفظ تقدمك على الجهاز ده: المساحة مليانة أو التخزين مقفول.';
+function saveBar(m) {
+  let n = document.getElementById('saveWarn');
+  if (!n) {
+    n = document.createElement('div'); n.id = 'saveWarn';
+    n.style.cssText = 'position:fixed;inset-inline:12px;top:calc(8px + env(safe-area-inset-top));z-index:99;background:#7f1d1d;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.35)';
+    document.body.appendChild(n);
+  }
+  n.textContent = m;
+}
 const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); };
 const yesterday = () => { const d = new Date(Date.now() - 864e5); return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0'); };
 
@@ -100,7 +114,7 @@ let saveWarned = false;
 function saveState() {
   try { localStorage.setItem(NS, JSON.stringify(S)); }
   catch (e) {
-    if (!saveWarned) { saveWarned = true; toast('مش قادر يحفظ تقدمك على الجهاز ده: المساحة مليانة أو التخزين مقفول.'); }
+    if (!saveWarned) { saveWarned = true; saveBar(SAVE_FAIL_MSG); }
   }
   paintBadges();
 }
@@ -136,7 +150,7 @@ window.addEventListener('storage', (e) => {
   try { raw = JSON.parse(e.newValue); } catch (err) { return; }
   mergeState(raw);
   const merged = JSON.stringify(S);
-  if (merged !== e.newValue) { try { localStorage.setItem(NS, merged); } catch (err) { saveWarned = true; } }
+  if (merged !== e.newValue) { try { localStorage.setItem(NS, merged); } catch (err) { if (!saveWarned) { saveWarned = true; saveBar(SAVE_FAIL_MSG); } } }
   paintBadges();
 });
 function paintBadges() {
