@@ -82,6 +82,7 @@ function sanitizeState(raw) {
   return d;
 }
 let S = loadState();
+let lastDraftUnit = null;
 function loadState() {
   try {
     const raw = JSON.parse(localStorage.getItem(NS));
@@ -664,6 +665,7 @@ function bindWriting(u) {
   const ta = document.getElementById('draft');
   if (!ta) return;
   let t = 0;
+  lastDraftUnit = u.id;
   ta.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { S.drafts[u.id] = ta.value; saveState(); }, 400); });
 }
 
@@ -981,3 +983,13 @@ document.addEventListener('change', async e => {
   render();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
+
+/* The writing draft waits 400 ms before it is stored, so closing the tab right
+   after typing lost it. Take whatever is in the box when the page goes away. */
+function flushDraft() {
+  const ta = document.getElementById('draft');
+  if (ta && lastDraftUnit) { S.drafts[lastDraftUnit] = ta.value; }
+  saveState();
+}
+window.addEventListener('pagehide', flushDraft);
+document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') flushDraft(); });
