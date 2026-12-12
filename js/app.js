@@ -148,12 +148,30 @@ async function sha12(t) {
   const b = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(t));
   return Array.from(new Uint8Array(b)).map(x => x.toString(16).padStart(2, '0')).join('').slice(0, 12);
 }
+/* The unit bundles that exist are listed in AUDIO_SETS, and they are not
+   contiguous: a2-u04 has a, b and d. Probing a..h blindly cost six 404s on
+   every unit a learner opened, so read the list and ask for those files only;
+   fall back to probing when the level is not in the list. */
+let BUNDLE_FILES = null;
+function bundleFilesFor(key) {
+  if (!BUNDLE_FILES) {
+    BUNDLE_FILES = {};
+    for (const lv in AUDIO_SETS) {
+      for (const f of (AUDIO_SETS[lv] && AUDIO_SETS[lv][1]) || []) {
+        const m = /audio\/units\/(.+?-u\d+)(?:-[a-z])?\.b64$/.exec(f);
+        if (m) (BUNDLE_FILES[m[1]] = BUNDLE_FILES[m[1]] || []).push(f);
+      }
+    }
+  }
+  return BUNDLE_FILES[key] || null;
+}
 async function loadUnitBundle(level, n) {
   const key = level + '-u' + String(n).padStart(2, '0');
   if (bundleCache[key] !== undefined) return bundleCache[key];
   const map = {};
-  const urls = ['audio/units/' + key + '.b64'];
-  for (const suf of ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']) urls.push('audio/units/' + key + '-' + suf + '.b64');
+  const listed = bundleFilesFor(key);
+  const urls = listed && listed.length ? listed.slice() : ['audio/units/' + key + '.b64'];
+  if (!listed) for (const suf of ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']) urls.push('audio/units/' + key + '-' + suf + '.b64');
   for (const u of urls) {
     try {
       const r = await fetch(u, { cache: 'no-store' });
