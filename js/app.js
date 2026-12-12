@@ -8,7 +8,9 @@ const toastEl = document.getElementById('toast');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // option text often ends in its own full stop; don't add a second one
 const dot = s => { const t = String(s == null ? '' : s).trim(); return /[.!?…]$/.test(t) ? t : t + '.'; };
-const arDigits = s => String(s == null ? '' : s).replace(/[<>]/g, '').replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+/* digits stay Western everywhere (EngForge and French both use them); this keeps the <> strip
+   that callers relied on and is the single funnel every counter, score and streak passes through */
+const arDigits = s => String(s == null ? '' : s).replace(/[<>]/g, '');
 /* Arabic counted noun: 1 -> its own form, 2 -> the dual, 3-10 -> plural, 0 and 11+ -> singular. */
 function arCount(n, one, two, few, many) {
   n = Number(n) || 0;
@@ -507,7 +509,7 @@ async function viewHome() {
   let totalUnits = 0, doneUnits = 0, totalQ = 0;
   let html = '<div class="card">' +
     '<h2 style="margin-top:0">أهلاً 👋</h2>' +
-    '<p class="sub" style="margin-bottom:0">كورس فرنساوي من الصفر لـ C2، بالعربي، بسبع مستويات و٧٠ وحدة. كل وحدة موقف حقيقي: كلمات، قاعدة، تدريب، وكتابة.</p>' +
+    '<p class="sub" style="margin-bottom:0">كورس فرنساوي من الصفر لـ C2، بالعربي، بسبع مستويات و70 وحدة. كل وحدة موقف حقيقي: كلمات، قاعدة، تدريب، وكتابة.</p>' +
     '</div>';
   const continueId = S.lastUnit;
   if (continueId) {
@@ -554,7 +556,7 @@ async function viewLevel(id) {
     html += '<a class="item' + (unitDone(u.id) ? ' done' : '') + '" href="#/u/' + id + '/' + u.id + '/1">' +
       '<span class="n">' + (unitDone(u.id) ? '✓' : arDigits(u.n)) + '</span>' +
       '<div style="flex:1;min-width:0"><div style="font-weight:600">' + esc(u.titleAr) + '</div>' +
-      '<div class="sub">' + esc(u.titleFr) + ' · ' + arDigits(st) + '/٥ خطوات</div></div></a>';
+      '<div class="sub">' + esc(u.titleFr) + ' · ' + arDigits(st) + '/5 خطوات</div></div></a>';
   }
   html += '</div>';
   appEl.innerHTML = html;
@@ -685,7 +687,7 @@ async function viewPlacement(sub) {
   }
   if (S.placement && sub !== 'redo') { renderPlacementResult(S.placement); return; }
   let h = '<h1>تحديد المستوى</h1><div class="card"><p>اختبار قصير يحدد مستواك ويقولك النقط اللي محتاجة شغل، وكل نقطة وراها وحدات تذاكرها.</p>' +
-    '<p class="sub">الأسئلة بتتوزع على القواعد والمفردات والقراءة والاستماع، وكل نقطة ليها ٣ أسئلة على الأقل عشان الحكم يبقى حقيقي.</p>' +
+    '<p class="sub">الأسئلة بتتوزع على القواعد والمفردات والقراءة والاستماع، وكل نقطة ليها 3 أسئلة على الأقل عشان الحكم يبقى حقيقي.</p>' +
     '<a class="btn" href="#/placement/start">ابدأ الاختبار</a></div>';
   if (S.placement) h += '<a class="btn ghost" href="#/placement/redo">اختبار جديد</a>';
   appEl.innerHTML = h;
@@ -791,7 +793,7 @@ async function viewListening() {
   if (!ui.listening) ui.listening = { phase: 'pick' };
   const st = ui.listening;
   if (st.phase === 'pick') {
-    let h = '<h1>اختبار الاستماع</h1><div class="card"><p>اختار مستوى، وهتسمع ١٠ تسجيلات حقيقية وتجاوب عليها.</p>' +
+    let h = '<h1>اختبار الاستماع</h1><div class="card"><p>اختار مستوى، وهتسمع 10 تسجيلات حقيقية وتجاوب عليها.</p>' +
       '<p class="sub">كل تسجيل بصوت ff_siwis، وتقدر تعيده قد ما تحب.</p></div>';
     levels.forEach(id => {
       const n = all.filter(i => i.level === id).length;

@@ -196,7 +196,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل: بتدوّر على إيه، الإيجار المتوقع، تسأل عن المصاريف، ومن إمتى ساكن في مكانك الحالي.",
+    "promptAr": "اكتب 4 جمل: بتدوّر على إيه، الإيجار المتوقع، تسأل عن المصاريف، ومن إمتى ساكن في مكانك الحالي.",
     "hint": "Je cherche… · Le loyer est de… · Est-ce que… · J'habite ici depuis…",
     "sample": "Je cherche un appartement de deux pièces, meublé. Le loyer est de combien par mois ? Est-ce que les charges sont comprises ? J'habite ici depuis deux ans.",
     "sampleAr": "بدوّر على شقة أوضتين مفروشة. الإيجار الشهري كام؟ المصاريف داخلة؟ ساكن هنا من سنتين."
@@ -396,12 +396,12 @@
       "dans"
      ],
      "a": 1,
-     "ex": "مستمر من ٣ أيام: depuis.",
+     "ex": "مستمر من 3 أيام: depuis.",
      "ltr": true
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل للدكتور: إيه اللي وجعك، من إمتى، أعراض تانية، وتطلب روشتة.",
+    "promptAr": "اكتب 4 جمل للدكتور: إيه اللي وجعك، من إمتى، أعراض تانية، وتطلب روشتة.",
     "hint": "J'ai mal à… depuis… · J'ai de la fièvre… · Est-ce que… · une ordonnance",
     "sample": "Bonjour docteur. J'ai mal à la tête et j'ai mal à la gorge depuis trois jours. J'ai de la fièvre et je tousse. Vous pouvez me faire une ordonnance ?",
     "sampleAr": "صباح الخير يا دكتور. عندي صداع وزوري بيوجعني من تلات أيام. عندي سخونية وبكح. تقدر تكتبلي روشتة؟"
@@ -416,7 +416,7 @@
    "situation": {
     "ar": [
      "في محطة القطر: guichet (شباك التذاكر)، aller simple (ذهاب فقط)، aller-retour (ذهاب وعودة)، voie (رصيف).",
-     "وبتسمع إعلانات زي «Le train part de la voie 7» يعني القطر بيقوم من رصيف ٧."
+     "وبتسمع إعلانات زي «Le train part de la voie 7» يعني القطر بيقوم من رصيف 7."
     ],
     "fr": [
      {
@@ -433,7 +433,7 @@
      },
      {
       "fr": "Le train part de la voie 7.",
-      "ar": "القطر بيقوم من رصيف ٧."
+      "ar": "القطر بيقوم من رصيف 7."
      }
     ]
    },
@@ -606,7 +606,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل في شباك التذاكر: تطلب تذكرة، تسأل عن الميعاد، تسأل عن التغيير، وتشكر.",
+    "promptAr": "اكتب 4 جمل في شباك التذاكر: تطلب تذكرة، تسأل عن الميعاد، تسأل عن التغيير، وتشكر.",
     "hint": "Un aller-retour pour… · à quelle heure… · Est-ce qu'il faut changer ?",
     "sample": "Bonjour, un aller-retour pour Lyon, s'il vous plaît. Le train part à quelle heure ? Est-ce qu'il faut changer ? Merci beaucoup.",
     "sampleAr": "صباح الخير، ذهاب وعودة لليون لو سمحت. القطر بيقوم الساعة كام؟ محتاج أغيّر؟ شكراً جزيلاً."
@@ -816,10 +816,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل في محل هدوم: تطلب حاجة، تسأل عن المقاس، تقول إنها مش على مقاسك، وتسأل عن الاستبدال.",
+    "promptAr": "اكتب 4 جمل في محل هدوم: تطلب حاجة، تسأل عن المقاس، تقول إنها مش على مقاسك، وتسأل عن الاستبدال.",
     "hint": "Je voudrais… · Quelle taille… ? · Ça ne me va pas. · Est-ce que je peux… ?",
     "sample": "Bonjour, je voudrais essayer cette chemise en taille 40. Elle est trop petite, ça ne me va pas. Est-ce que je peux l'échanger ? Merci !",
-    "sampleAr": "صباح الخير، عايز أجرب القميص ده مقاس ٤٠. صغير عليّ، مش على مقاسي. أقدر أستبدله؟ شكراً!"
+    "sampleAr": "صباح الخير، عايز أجرب القميص ده مقاس 40. صغير عليّ، مش على مقاسي. أقدر أستبدله؟ شكراً!"
    }
   },
   {
@@ -1021,10 +1021,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اوصف صاحبك في ٤ جمل: الشكل، السن، الشخصية، ومقارنة بينك وبينه.",
+    "promptAr": "اوصف صاحبك في 4 جمل: الشكل، السن، الشخصية، ومقارنة بينك وبينه.",
     "hint": "Il est… · Il a… ans · Il est… · Il est plus/moins… que moi",
     "sample": "Mon ami Karim est grand et mince. Il a trente ans. Il est très sympa mais un peu timide. Il est plus sérieux que moi.",
-    "sampleAr": "صاحبي كريم طويل ونحيف. عنده ٣٠ سنة. لطيف جداً بس خجول شوية. هو أجد مني."
+    "sampleAr": "صاحبي كريم طويل ونحيف. عنده 30 سنة. لطيف جداً بس خجول شوية. هو أجد مني."
    }
   },
   {
@@ -1229,7 +1229,7 @@
     "promptAr": "اكتب عزومة: تعزم صاحبك على العشا، تقول هو يجيب إيه، وتستنى رده.",
     "hint": "Ça te dit de… ? · Tu es libre… ? · Apporte… · Avec plaisir",
     "sample": "Salut Karim ! Ça te dit de venir dîner samedi chez moi ? Tu es libre à huit heures ? Apporte un dessert, s'il te plaît. À samedi !",
-    "sampleAr": "أهلاً كريم! تحب تيجي تتعشى السبت عندي؟ فاضي الساعة ٨؟ هات معاك حلو لو سمحت. أشوفك السبت!"
+    "sampleAr": "أهلاً كريم! تحب تيجي تتعشى السبت عندي؟ فاضي الساعة 8؟ هات معاك حلو لو سمحت. أشوفك السبت!"
    }
   },
   {
@@ -1427,7 +1427,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل في البنك: عايز تفتح حساب، تسأل عن المصاريف، تسأل عن التحويل، وتقول إن الكارت مش شغال.",
+    "promptAr": "اكتب 4 جمل في البنك: عايز تفتح حساب، تسأل عن المصاريف، تسأل عن التحويل، وتقول إن الكارت مش شغال.",
     "hint": "Je voudrais… · Quels sont… ? · Est-ce que je peux… ? · Ma carte…",
     "sample": "Bonjour, je voudrais ouvrir un compte. Quels sont les frais par mois ? Est-ce que je peux faire un virement depuis mon téléphone ? Et ma carte ne marche pas au distributeur.",
     "sampleAr": "صباح الخير، عايز أفتح حساب. المصاريف الشهرية كام؟ أقدر أعمل تحويل من الموبايل؟ وكمان الكارت بتاعي مش شغال على الماكينة."
@@ -1848,7 +1848,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل عن خططك: حاجة السنة الجاية، حاجة بعد سنتين، وحاجة نفسك فيها.",
+    "promptAr": "اكتب 4 جمل عن خططك: حاجة السنة الجاية، حاجة بعد سنتين، وحاجة نفسك فيها.",
     "hint": "L'année prochaine, je vais… · Dans deux ans, je… · J'espère…",
     "sample": "L'année prochaine, je vais étudier en France. Dans deux ans, je parlerai français couramment. J'espère trouver un bon travail. Peut-être que je déménagerai à Lyon.",
     "sampleAr": "السنة الجاية هدرس في فرنسا. بعد سنتين هتكلم فرنساوي بطلاقة. بتمنى ألاقي شغل كويس. يمكن أتنقل لليون."
@@ -2068,7 +2068,7 @@
     }
    ],
    "writing": {
-    "promptAr": "احكي موقف حصل لك امبارح في ٤ جمل: الجو، المكان، اللي حصل، وإزاي خلص.",
+    "promptAr": "احكي موقف حصل لك امبارح في 4 جمل: الجو، المكان، اللي حصل، وإزاي خلص.",
     "hint": "Il faisait… · J'étais… · Tout à coup… · Ensuite…",
     "sample": "Hier soir, il faisait froid et j'étais fatigué. J'ai rencontré un ami au café. Nous parlions depuis une heure quand, tout à coup, mon téléphone a sonné. Ensuite, je suis rentré à la maison.",
     "sampleAr": "امبارح بالليل كان الجو برد وكنت تعبان. قابلت صاحب في القهوة. كنا بنتكلم من ساعة وفجأة التليفون رن. بعدها رجعت البيت."

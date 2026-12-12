@@ -200,7 +200,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٣ جمل في المطار: تسجّل شنطة، تسأل عن البوابة، وتسأل عن ميعاد الطيارة.",
+    "promptAr": "اكتب 3 جمل في المطار: تسجّل شنطة، تسأل عن البوابة، وتسأل عن ميعاد الطيارة.",
     "hint": "Je voudrais … · Où est … ? · à quelle heure … ?",
     "sample": "Bonjour, je voudrais enregistrer ma valise. Voici mon passeport. Où est la porte d'embarquement ? Le vol est à quelle heure ?",
     "sampleAr": "صباح الخير، عايز أسجّل شنطتي. اتفضل جوازي. فين بوابة الصعود؟ الطيارة الساعة كام؟"
@@ -405,7 +405,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٣ جمل في الاستقبال: عندك حجز، تسأل عن الفطار، وتقول إن الأوضة مش فاضية.",
+    "promptAr": "اكتب 3 جمل في الاستقبال: عندك حجز، تسأل عن الفطار، وتقول إن الأوضة مش فاضية.",
     "hint": "J'ai une réservation… · Le petit-déjeuner… ? · La chambre n'est pas…",
     "sample": "Bonjour, j'ai une réservation au nom de Samy, pour deux nuits. Le petit-déjeuner est à quelle heure ? Je suis désolé, la chambre n'est pas libre.",
     "sampleAr": "صباح الخير، عندي حجز باسم سامي لمدة ليلتين. الفطار الساعة كام؟ آسف، الأوضة مش فاضية."
@@ -653,7 +653,7 @@
      },
      {
       "fr": "Ça fait trente-cinq euros.",
-      "ar": "ده ٣٥ يورو."
+      "ar": "ده 35 يورو."
      },
      {
       "fr": "Vous payez par carte ?",
@@ -704,9 +704,9 @@
     }
    ],
    "grammar": {
-    "titleAr": "الأرقام من ٢٠ لـ ١٠٠ والكميات",
+    "titleAr": "الأرقام من 20 لـ 100 والكميات",
     "titleFr": "Les nombres et les quantités",
-    "bodyAr": "من ٢٠ لـ ٦٩ النظام سهل: vingt et un (٢١)، trente (٣٠)، quarante (٤٠)، cinquante (٥٠)، soixante (٦٠). ومن ٧٠ لـ ٩٩ بيبقى حساب: soixante-dix (٦٠+١٠)، quatre-vingts (٤×٢٠)، quatre-vingt-dix (٤×٢٠+١٠).",
+    "bodyAr": "من 20 لـ 69 النظام سهل: vingt et un (21)، trente (30)، quarante (40)، cinquante (50)، soixante (60). ومن 70 لـ 99 بيبقى حساب: soixante-dix (60+10)، quatre-vingts (4×20)، quatre-vingt-dix (4×20+10).",
     "bodyFr": "20 à 69 : vingt et un, trente, quarante, cinquante, soixante. 70 à 99 : on additionne et on multiplie — soixante-dix (60+10), quatre-vingts (4×20), quatre-vingt-dix (4×20+10).",
     "table": [
      [
@@ -714,38 +714,38 @@
       "بالفرنساوي"
      ],
      [
-      "٢١",
+      "21",
       "vingt et un"
      ],
      [
-      "٣٠",
+      "30",
       "trente"
      ],
      [
-      "٤٠",
+      "40",
       "quarante"
      ],
      [
-      "٥٠",
+      "50",
       "cinquante"
      ],
      [
-      "٧٠",
+      "70",
       "soixante-dix"
      ],
      [
-      "٨٠",
+      "80",
       "quatre-vingts"
      ],
      [
-      "٩٠",
+      "90",
       "quatre-vingt-dix"
      ]
     ],
     "examples": [
      {
       "fr": "Ça fait trente-cinq euros.",
-      "ar": "ده ٣٥ يورو."
+      "ar": "ده 35 يورو."
      },
      {
       "fr": "Un paquet de riz, s'il vous plaît.",
@@ -764,7 +764,7 @@
    "practice": [
     {
      "id": "a1-04-q1",
-     "q": "رقم ٧٠ بالفرنساوي:",
+     "q": "رقم 70 بالفرنساوي:",
      "options": [
       "septante",
       "soixante-dix",
@@ -772,12 +772,12 @@
       "soixante-dixième"
      ],
      "a": 1,
-     "ex": "٧٠ = soixante-dix (٦٠+١٠).",
+     "ex": "70 = soixante-dix (60+10).",
      "ltr": true
     },
     {
      "id": "a1-04-q2",
-     "q": "رقم ٨٠:",
+     "q": "رقم 80:",
      "options": [
       "quatre-vingts",
       "huitante",
@@ -785,7 +785,7 @@
       "quatre-dix"
      ],
      "a": 0,
-     "ex": "٨٠ = quatre-vingts (٤×٢٠).",
+     "ex": "80 = quatre-vingts (4×20).",
      "ltr": true
     },
     {
@@ -842,10 +842,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب طلب شرا: ٣ حاجات بكميات، والسعر، والدفع بالكارت.",
+    "promptAr": "اكتب طلب شرا: 3 حاجات بكميات، والسعر، والدفع بالكارت.",
     "hint": "Je voudrais … de … · Ça fait … euros · par carte",
     "sample": "Je voudrais une bouteille d'eau, un paquet de riz et un kilo de pommes, s'il vous plaît. Ça fait douze euros. Je paye par carte.",
-    "sampleAr": "عايز إزازة مية وباكت رز وكيلو تفاح لو سمحت. ده ١٢ يورو. هدفع بالكارت."
+    "sampleAr": "عايز إزازة مية وباكت رز وكيلو تفاح لو سمحت. ده 12 يورو. هدفع بالكارت."
    }
   },
   {
@@ -862,7 +862,7 @@
     "fr": [
      {
       "fr": "Prenez la ligne 2, direction Nation.",
-      "ar": "خد الخط ٢ اتجاه ناسيون."
+      "ar": "خد الخط 2 اتجاه ناسيون."
      },
      {
       "fr": "Descendez à la station République.",
@@ -955,7 +955,7 @@
     "examples": [
      {
       "fr": "Prenez la ligne 2.",
-      "ar": "خد الخط ٢."
+      "ar": "خد الخط 2."
      },
      {
       "fr": "Descendez à la station République.",
@@ -974,7 +974,7 @@
    "practice": [
     {
      "id": "a1-05-q1",
-     "q": "«خد الخط ٢» = ",
+     "q": "«خد الخط 2» = ",
      "options": [
       "Prenez la ligne 2.",
       "Prends la ligne 2.",
@@ -1055,7 +1055,7 @@
     "promptAr": "اكتب إرشادات لحد عايز يروح وسط البلد بالمترو: خط، محطة نزول، وتغيير.",
     "hint": "Prenez la ligne… · Changez à… · Descendez à…",
     "sample": "Prenez la ligne 4 direction Bagneux. Changez à Châtelet. Descendez à la station Cité. Le centre-ville est près d'ici.",
-    "sampleAr": "خد الخط ٤ اتجاه بانيو. غيّر في شاتليه. انزل في محطة سيتيه. وسط البلد قريب من هنا."
+    "sampleAr": "خد الخط 4 اتجاه بانيو. غيّر في شاتليه. انزل في محطة سيتيه. وسط البلد قريب من هنا."
    }
   },
   {
@@ -1265,7 +1265,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٣ جمل: الجو النهاردة، الجو بكرة، وحاجة هتعملها بناءً عليه.",
+    "promptAr": "اكتب 3 جمل: الجو النهاردة، الجو بكرة، وحاجة هتعملها بناءً عليه.",
     "hint": "Il fait… · Il va… · Je vais…",
     "sample": "Aujourd'hui, il fait beau et il y a du soleil. Demain, il va pleuvoir. Je vais prendre un parapluie.",
     "sampleAr": "النهاردة الجو حلو وفيه شمس. بكرة هتمطر. هاخد شمسية."
@@ -1470,7 +1470,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل عن هواياتك: حاجتين بتحبهم، حاجة مش بتحبها، وحاجة بتعملها في الويك إند.",
+    "promptAr": "اكتب 4 جمل عن هواياتك: حاجتين بتحبهم، حاجة مش بتحبها، وحاجة بتعملها في الويك إند.",
     "hint": "J'aime… · J'adore… · Je n'aime pas… · Le week-end, je…",
     "sample": "J'aime écouter de la musique et j'adore lire le soir. Je n'aime pas le football. Le week-end, je joue au tennis avec mes amis.",
     "sampleAr": "بحب أسمع موسيقى وبحب أقرا بالليل جداً. مش بحب الكورة. في الويك إند بلعب تنس مع أصحابي."
@@ -1490,11 +1490,11 @@
     "fr": [
      {
       "fr": "Je travaille de neuf heures à cinq heures.",
-      "ar": "بشتغل من ٩ لـ ٥."
+      "ar": "بشتغل من 9 لـ 5."
      },
      {
       "fr": "La réunion est à dix heures.",
-      "ar": "الاجتماع الساعة ١٠."
+      "ar": "الاجتماع الساعة 10."
      },
      {
       "fr": "Mon bureau est au troisième étage.",
@@ -1502,7 +1502,7 @@
      },
      {
       "fr": "Je travaille avec une équipe de cinq personnes.",
-      "ar": "بشتغل مع فريق من ٥ أفراد."
+      "ar": "بشتغل مع فريق من 5 أفراد."
      }
     ]
    },
@@ -1574,7 +1574,7 @@
     "examples": [
      {
       "fr": "Je travaille de neuf heures à cinq heures.",
-      "ar": "بشتغل من ٩ لـ ٥."
+      "ar": "بشتغل من 9 لـ 5."
      },
      {
       "fr": "Du lundi au vendredi.",
@@ -1582,18 +1582,18 @@
      },
      {
       "fr": "La réunion commence à dix heures.",
-      "ar": "الاجتماع يبدأ الساعة ١٠."
+      "ar": "الاجتماع يبدأ الساعة 10."
      },
      {
       "fr": "Je travaille avec trois collègues.",
-      "ar": "بشتغل مع ٣ زمايل."
+      "ar": "بشتغل مع 3 زمايل."
      }
     ]
    },
    "practice": [
     {
      "id": "a1-08-q1",
-     "q": "«بشتغل من ٩ لـ ٥» = ",
+     "q": "«بشتغل من 9 لـ 5» = ",
      "options": [
       "Je travaille de neuf heures à cinq heures.",
       "Je travaille à neuf heures de cinq heures.",
@@ -1606,7 +1606,7 @@
     },
     {
      "id": "a1-08-q2",
-     "q": "«الاجتماع الساعة ١٠» = ",
+     "q": "«الاجتماع الساعة 10» = ",
      "options": [
       "La réunion est à dix heures.",
       "La réunion est de dix heures.",
@@ -1671,10 +1671,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٣ جمل عن شغلك: مواعيدك، اجتماعك، وفريقك.",
+    "promptAr": "اكتب 3 جمل عن شغلك: مواعيدك، اجتماعك، وفريقك.",
     "hint": "Je travaille de … à … · La réunion est à … · Mon équipe…",
     "sample": "Je travaille de neuf heures à six heures, du lundi au vendredi. La réunion est à dix heures. Mon équipe a cinq personnes.",
-    "sampleAr": "بشتغل من ٩ لـ ٦، من الاتنين للجمعة. الاجتماع الساعة ١٠. فريقي فيه ٥ أفراد."
+    "sampleAr": "بشتغل من 9 لـ 6، من الاتنين للجمعة. الاجتماع الساعة 10. فريقي فيه 5 أفراد."
    }
   },
   {
@@ -2100,10 +2100,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل عن الويك إند اللي فات: عملت إيه، رحت فين، أكلت إيه، ورقيت امتى.",
+    "promptAr": "اكتب 4 جمل عن الويك إند اللي فات: عملت إيه، رحت فين، أكلت إيه، ورقيت امتى.",
     "hint": "Hier, j'ai… · Je suis allé… · J'ai mangé… · Je suis rentré…",
     "sample": "Hier, j'ai visité le musée du Louvre. J'ai mangé au restaurant avec des amis. Je suis rentré à la maison à dix heures. C'était un bon week-end.",
-    "sampleAr": "امبارح زرت متحف اللوفر. أكلت في مطعم مع أصحابي. رجعت البيت الساعة ١٠. كان ويك إند حلو."
+    "sampleAr": "امبارح زرت متحف اللوفر. أكلت في مطعم مع أصحابي. رجعت البيت الساعة 10. كان ويك إند حلو."
    }
   }
  ]

@@ -165,7 +165,7 @@
     },
     {
      "id": "starter-01-q6",
-     "q": "الساعة ٩ بالليل ودخلت مطعم، تسلم إزاي؟",
+     "q": "الساعة 9 بالليل ودخلت مطعم، تسلم إزاي؟",
      "options": [
       "Bonjour.",
       "Bonsoir.",
@@ -411,13 +411,13 @@
    "goal": "تقول عمرك وتفهم أرقام وتليفونات وأسعار بسيطة.",
    "situation": {
     "ar": [
-     "الأرقام بترجع كل شوية: عمرك، رقم تليفونك، رقم الأوضة، السعر. من ١ لـ ٢٠ تحفظهم بسرعة لأنهم الأساس.",
-     "لما تقول عمرك، الفرنساوي بيستخدم فعل avoir (يملك) مش être: «عندي ٢٨ سنة» مش «أنا ٢٨»."
+     "الأرقام بترجع كل شوية: عمرك، رقم تليفونك، رقم الأوضة، السعر. من 1 لـ 20 تحفظهم بسرعة لأنهم الأساس.",
+     "لما تقول عمرك، الفرنساوي بيستخدم فعل avoir (يملك) مش être: «عندي 28 سنة» مش «أنا 28»."
     ],
     "fr": [
      {
       "fr": "J'ai vingt-huit ans.",
-      "ar": "عندي ٢٨ سنة."
+      "ar": "عندي 28 سنة."
      },
      {
       "fr": "Quel âge as-tu ?",
@@ -425,7 +425,7 @@
      },
      {
       "fr": "Mon numéro, c'est le 06 12 34 56 78.",
-      "ar": "رقم تليفوني هو ٠٦١٢٣٤٥٦٧٨."
+      "ar": "رقم تليفوني هو 0612345678."
      },
      {
       "fr": "Il y a deux chambres.",
@@ -485,62 +485,62 @@
       "بالفرنساوي"
      ],
      [
-      "١",
+      "1",
       "un"
      ],
      [
-      "٢",
+      "2",
       "deux"
      ],
      [
-      "٣",
+      "3",
       "trois"
      ],
      [
-      "٤",
+      "4",
       "quatre"
      ],
      [
-      "٥",
+      "5",
       "cinq"
      ],
      [
-      "٦",
+      "6",
       "six"
      ],
      [
-      "٧",
+      "7",
       "sept"
      ],
      [
-      "٨",
+      "8",
       "huit"
      ],
      [
-      "٩",
+      "9",
       "neuf"
      ],
      [
-      "١٠",
+      "10",
       "dix"
      ],
      [
-      "١١",
+      "11",
       "onze"
      ],
      [
-      "١٢",
+      "12",
       "douze"
      ],
      [
-      "٢٠",
+      "20",
       "vingt"
      ]
     ],
     "examples": [
      {
       "fr": "J'ai vingt-huit ans.",
-      "ar": "عندي ٢٨ سنة."
+      "ar": "عندي 28 سنة."
      },
      {
       "fr": "Tu as quel âge ?",
@@ -548,7 +548,7 @@
      },
      {
       "fr": "Il a trente ans.",
-      "ar": "عنده ٣٠ سنة."
+      "ar": "عنده 30 سنة."
      },
      {
       "fr": "Nous avons deux enfants.",
@@ -559,7 +559,7 @@
    "practice": [
     {
      "id": "starter-03-q1",
-     "q": "«عندي ٢٥ سنة» = ",
+     "q": "«عندي 25 سنة» = ",
      "options": [
       "Je suis 25 ans.",
       "J'ai 25 ans.",
@@ -572,7 +572,7 @@
     },
     {
      "id": "starter-03-q2",
-     "q": "رقم ٧ بالفرنساوي:",
+     "q": "رقم 7 بالفرنساوي:",
      "options": [
       "six",
       "sept",
@@ -580,12 +580,12 @@
       "dix"
      ],
      "a": 1,
-     "ex": "sept = ٧، وستة = six.",
+     "ex": "sept = 7، وستة = six.",
      "ltr": true
     },
     {
      "id": "starter-03-q3",
-     "q": "رقم ١٢:",
+     "q": "رقم 12:",
      "options": [
       "deux",
       "douze",
@@ -593,7 +593,7 @@
       "vingt"
      ],
      "a": 1,
-     "ex": "douze = ١٢.",
+     "ex": "douze = 12.",
      "ltr": true
     },
     {
@@ -640,7 +640,7 @@
     "promptAr": "اكتب عمرك وعدد أفراد عيلتك بالأرقام بالحروف الفرنساوي.",
     "hint": "j'ai ... ans · nous sommes ... personnes",
     "sample": "J'ai vingt-huit ans. Nous sommes cinq personnes dans ma famille. J'ai deux frères.",
-    "sampleAr": "عندي ٢٨ سنة. احنا خمسة في العيلة. عندي أخوين."
+    "sampleAr": "عندي 28 سنة. احنا خمسة في العيلة. عندي أخوين."
    }
   },
   {
@@ -1046,7 +1046,7 @@
     }
    ],
    "writing": {
-    "promptAr": "وصف ٣ حاجات على مكتبك باللون بتاعها.",
+    "promptAr": "وصف 3 حاجات على مكتبك باللون بتاعها.",
     "hint": "C'est un/une … + اللون مطابق",
     "sample": "Sur ma table, il y a un livre rouge et une chaise blanche. Mon stylo est bleu.",
     "sampleAr": "على مكتبي فيه كتاب أحمر وكرسي أبيض. قلمي أزرق."
@@ -1250,7 +1250,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٣ جمل عن عيلتك: عدد أفرادها، اسم واحد منهم، وهم ساكنين فين.",
+    "promptAr": "اكتب 3 جمل عن عيلتك: عدد أفرادها، اسم واحد منهم، وهم ساكنين فين.",
     "hint": "j'ai … · mon/ma … · mes parents habitent à …",
     "sample": "Dans ma famille, nous sommes cinq. J'ai un frère et deux sœurs. Mes parents habitent au Caire.",
     "sampleAr": "احنا خمسة في العيلة. عندي أخ واختين. أهلي ساكنين في القاهرة."
@@ -1265,7 +1265,7 @@
    "situation": {
     "ar": [
      "السؤال عن الوقت ثابت: Quelle heure est-il ? والرد بيبدأ بـ Il est…",
-     "في المواعيد الرسمية زي القطر بنستخدم نظام ٢٤ ساعة: Il est quinze heures = الساعة ٣ بعد الظهر."
+     "في المواعيد الرسمية زي القطر بنستخدم نظام 24 ساعة: Il est quinze heures = الساعة 3 بعد الظهر."
     ],
     "fr": [
      {
@@ -1278,11 +1278,11 @@
      },
      {
       "fr": "Il est midi et demi.",
-      "ar": "الساعة ١٢ ونص."
+      "ar": "الساعة 12 ونص."
      },
      {
       "fr": "Le train est à quinze heures.",
-      "ar": "القطر الساعة ٣ العصر."
+      "ar": "القطر الساعة 3 العصر."
      }
     ]
    },
@@ -1299,12 +1299,12 @@
     },
     {
      "fr": "midi",
-     "ar": "١٢ الضهر",
+     "ar": "12 الضهر",
      "ex": "à midi"
     },
     {
      "fr": "minuit",
-     "ar": "١٢ بالليل",
+     "ar": "12 بالليل",
      "ex": "à minuit"
     },
     {
@@ -1338,42 +1338,42 @@
       "بالفرنساوي"
      ],
      [
-      "٨:٠٠",
+      "8:00",
       "Il est huit heures."
      ],
      [
-      "٨:١٥",
+      "8:15",
       "Il est huit heures et quart."
      ],
      [
-      "٨:٣٠",
+      "8:30",
       "Il est huit heures et demie."
      ],
      [
-      "٨:٤٥",
+      "8:45",
       "Il est neuf heures moins le quart."
      ],
      [
-      "١٢:٠٠ ضهر",
+      "12:00 ضهر",
       "Il est midi."
      ]
     ],
     "examples": [
      {
       "fr": "Il est dix heures.",
-      "ar": "الساعة ١٠."
+      "ar": "الساعة 10."
      },
      {
       "fr": "Il est trois heures et demie.",
-      "ar": "الساعة ٣ ونص."
+      "ar": "الساعة 3 ونص."
      },
      {
       "fr": "Il est midi.",
-      "ar": "الساعة ١٢ الضهر."
+      "ar": "الساعة 12 الضهر."
      },
      {
       "fr": "Le cours est à neuf heures.",
-      "ar": "الدرس الساعة ٩."
+      "ar": "الدرس الساعة 9."
      }
     ]
    },
@@ -1393,7 +1393,7 @@
     },
     {
      "id": "starter-07-q2",
-     "q": "الساعة ١٢ بالليل = ",
+     "q": "الساعة 12 بالليل = ",
      "options": [
       "midi",
       "minuit",
@@ -1401,12 +1401,12 @@
       "douze heures du matin"
      ],
      "a": 1,
-     "ex": "minuit = ١٢ بالليل، وmidi = ١٢ الضهر.",
+     "ex": "minuit = 12 بالليل، وmidi = 12 الضهر.",
      "ltr": true
     },
     {
      "id": "starter-07-q3",
-     "q": "«الساعة ٧ ونص» = ",
+     "q": "«الساعة 7 ونص» = ",
      "options": [
       "Il est sept heures et demie.",
       "Il est sept heures et quart.",
@@ -1445,7 +1445,7 @@
     },
     {
      "id": "starter-07-q6",
-     "q": "«القطر الساعة ٣ العصر» = ",
+     "q": "«القطر الساعة 3 العصر» = ",
      "options": [
       "Le train est à quinze heures.",
       "Le train est quinze heure.",
@@ -1453,7 +1453,7 @@
       "Le train à quinze."
      ],
      "a": 0,
-     "ex": "في المواعيد الرسمية بنستخدم ٢٤ ساعة: quinze heures.",
+     "ex": "في المواعيد الرسمية بنستخدم 24 ساعة: quinze heures.",
      "ltr": true
     }
    ],
@@ -1461,7 +1461,7 @@
     "promptAr": "اكتب موعدك النهاردة: تصحى الساعة كام، وتخرج الساعة كام، وميعاد واحد مهم.",
     "hint": "Je me lève à … · Je sors à … · Le rendez-vous est à …",
     "sample": "Je me lève à sept heures et demie. Je sors à huit heures et quart. Mon rendez-vous est à quinze heures.",
-    "sampleAr": "بصحى ٧ ونص. بخروج ٨ وربع. ميعادي الساعة ٣ العصر."
+    "sampleAr": "بصحى 7 ونص. بخروج 8 وربع. ميعادي الساعة 3 العصر."
    }
   },
   {
@@ -1473,7 +1473,7 @@
    "situation": {
     "ar": [
      "السوق في فرنسا مكان كلام كتير: الكمية، السعر، والذوق. البائع بيقول «voilà» لما يديك الحاجة، وانت بتقول «c'est tout» لما تخلص.",
-     "الأسعار بتتقال باليورو والسنتيم: deux euros cinquante = ٢.٥٠ يورو."
+     "الأسعار بتتقال باليورو والسنتيم: deux euros cinquante = 2.50 يورو."
     ],
     "fr": [
      {
@@ -1561,11 +1561,11 @@
     "examples": [
      {
       "fr": "Je voudrais deux kilos de pommes.",
-      "ar": "عايز ٢ كيلو تفاح."
+      "ar": "عايز 2 كيلو تفاح."
      },
      {
       "fr": "C'est trois euros cinquante.",
-      "ar": "ده ٣.٥٠ يورو."
+      "ar": "ده 3.50 يورو."
      },
      {
       "fr": "Combien de légumes ?",
@@ -1632,7 +1632,7 @@
     },
     {
      "id": "starter-08-q5",
-     "q": "٢.٥٠ يورو تتقال:",
+     "q": "2.50 يورو تتقال:",
      "options": [
       "deux euros cinquante",
       "deux euro cinquante",
@@ -1661,7 +1661,7 @@
     "promptAr": "اكتب طلب شرا من السوق: حاجتين بكميات، وتسأل عن السعر، وتقول كده كفاية.",
     "hint": "Je voudrais … de … · Combien ça coûte ? · C'est tout.",
     "sample": "Bonjour, je voudrais un kilo de tomates et deux kilos de pommes, s'il vous plaît. Combien ça coûte ? C'est tout, merci.",
-    "sampleAr": "صباح الخير، عايز كيلو طماطم و٢ كيلو تفاح لو سمحت. بكام؟ كده كفاية، شكراً."
+    "sampleAr": "صباح الخير، عايز كيلو طماطم و2 كيلو تفاح لو سمحت. بكام؟ كده كفاية، شكراً."
    }
   },
   {
@@ -1678,7 +1678,7 @@
     "fr": [
      {
       "fr": "Je me lève à sept heures.",
-      "ar": "بصحى الساعة ٧."
+      "ar": "بصحى الساعة 7."
      },
      {
       "fr": "Je travaille toute la journée.",
@@ -1686,11 +1686,11 @@
      },
      {
       "fr": "Je rentre à la maison à six heures.",
-      "ar": "برجع البيت الساعة ٦."
+      "ar": "برجع البيت الساعة 6."
      },
      {
       "fr": "Je dors à onze heures.",
-      "ar": "بنام الساعة ١١."
+      "ar": "بنام الساعة 11."
      }
     ]
    },
@@ -1784,7 +1784,7 @@
      },
      {
       "fr": "Nous mangeons à midi.",
-      "ar": "بناكل الساعة ١٢."
+      "ar": "بناكل الساعة 12."
      },
      {
       "fr": "Ils rentrent tard.",
@@ -1877,10 +1877,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل عن يومك: تصحى امتى، تشتغل امتى، تاكل امتى، وتنام امتى.",
+    "promptAr": "اكتب 4 جمل عن يومك: تصحى امتى، تشتغل امتى، تاكل امتى، وتنام امتى.",
     "hint": "Je me lève à … · Je travaille … · Je mange … · Je dors à …",
     "sample": "Je me lève à sept heures. Je travaille de neuf heures à cinq heures. Je mange à une heure. Je dors à onze heures.",
-    "sampleAr": "بصحى ٧. بشتغل من ٩ لـ ٥. باكل الساعة ١. بنام الساعة ١١."
+    "sampleAr": "بصحى 7. بشتغل من 9 لـ 5. باكل الساعة 1. بنام الساعة 11."
    }
   },
   {

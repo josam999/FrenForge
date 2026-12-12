@@ -111,7 +111,7 @@
      },
      {
       "fr": "J'ai appris Python en six mois.",
-      "ar": "اتعلمت بايثون في ٦ شهور."
+      "ar": "اتعلمت بايثون في 6 شهور."
      },
      {
       "fr": "Quand j'étais étudiant, j'habitais au Caire.",
@@ -200,7 +200,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل تعريف بنفسك لمقابلة: خبرتك، مهارتك، ميزة واحدة، ومتى تقدر تبدأ.",
+    "promptAr": "اكتب 4 جمل تعريف بنفسك لمقابلة: خبرتك، مهارتك، ميزة واحدة، ومتى تقدر تبدأ.",
     "hint": "J'ai travaillé… · Je maîtrise… · Je suis… · Je pourrais commencer…",
     "sample": "J'ai travaillé trois ans comme analyste de données dans une entreprise de logistique. Je maîtrise Excel et Python, et je suis rigoureux. J'apprends vite et je travaille bien en équipe. Je pourrais commencer dès le mois prochain.",
     "sampleAr": "اشتغلت تلات سنين محلل بيانات في شركة لوجستيك. بجيد إكسل وبايثون، وأنا منظم. بتعلم بسرعة وبشتغل كويس في فريق. أقدر أبدأ الشهر الجاي."
@@ -610,7 +610,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل عن رأيك في الشغل من البيت: رأيك، حجة، حجة عكسية، وخلاصة.",
+    "promptAr": "اكتب 4 جمل عن رأيك في الشغل من البيت: رأيك، حجة، حجة عكسية، وخلاصة.",
     "hint": "À mon avis… · parce que… · pourtant… · donc…",
     "sample": "À mon avis, le télétravail est une bonne idée parce qu'on gagne du temps. D'une part, on évite les transports. D'autre part, on est parfois isolé. Pourtant, je pense que les avantages sont plus importants, donc je préfère le télétravail.",
     "sampleAr": "في رأيي الشغل من البيت فكرة كويسة لأننا بنوفر وقت. من ناحية بنتجنب المواصلات. ومن ناحية تانية بنبقى معزولين ساعات. بس مع ذلك شايف إن المزايا أهم، فبفضله."
@@ -820,7 +820,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل لصاحب الشقة: المشكلة، من إمتى، المطلوب، والتحذير المهذب.",
+    "promptAr": "اكتب 4 جمل لصاحب الشقة: المشكلة، من إمتى، المطلوب، والتحذير المهذب.",
     "hint": "Je vous informe que… · depuis… · Je vous demande de… · Dans le cas contraire…",
     "sample": "Bonjour Monsieur, Je vous informe que le chauffage ne fonctionne plus depuis une semaine. Je vous demande de faire réparer la chaudière le plus vite possible. Dans le cas contraire, je devrai contacter le syndic. Cordialement.",
     "sampleAr": "صباح الخير يا أستاذ، ببلغك إن التدفئة بطلت تشتغل من أسبوع. بطلب منك تصلّح السخان في أقرب وقت. لو مفيش، هضطر أكلم إدارة العمارة. مع التحية."
@@ -1435,7 +1435,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل في قسم الشرطة: تبلّغ، تقول إيه اللي كان فيها، تقول إنك أوقفت الكارت، وتطلب إيصال.",
+    "promptAr": "اكتب 4 جمل في قسم الشرطة: تبلّغ، تقول إيه اللي كان فيها، تقول إنك أوقفت الكارت، وتطلب إيصال.",
     "hint": "Je voudrais déclarer… · Il contenait… · J'ai fait opposition… · un reçu",
     "sample": "Bonjour, je voudrais déclarer la perte de mon portefeuille. Il contenait ma carte d'identité et ma carte bancaire. J'ai déjà fait opposition sur ma carte. Est-ce que vous pouvez me donner un reçu de déclaration ?",
     "sampleAr": "صباح الخير، عايز أبلّغ عن ضياع محفظتي. كانت فيها بطاقتي الشخصية والبنكية. عملت إيقاف للكارت خلاص. تقدر تديني إيصال بالمحضر؟"
@@ -1463,7 +1463,7 @@
      },
      {
       "fr": "La date limite est le 15 mars.",
-      "ar": "آخر ميعاد ١٥ مارس."
+      "ar": "آخر ميعاد 15 مارس."
      },
      {
       "fr": "Si tu as le bac, tu peux t'inscrire.",
@@ -1597,7 +1597,7 @@
     },
     {
      "id": "b1-08-q4",
-     "q": "«آخر ميعاد ١٥ مارس» = ",
+     "q": "«آخر ميعاد 15 مارس» = ",
      "options": [
       "La date limite est le 15 mars.",
       "La date dernier est 15 mars.",
@@ -1636,7 +1636,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل في شؤون الطلبة: عايز تسجل، تسأل عن الوثائق، تسأل عن آخر ميعاد، وتسأل عن المنحة.",
+    "promptAr": "اكتب 4 جمل في شؤون الطلبة: عايز تسجل، تسأل عن الوثائق، تسأل عن آخر ميعاد، وتسأل عن المنحة.",
     "hint": "Je voudrais m'inscrire… · Quels documents… ? · La date limite… · une bourse",
     "sample": "Bonjour, je voudrais m'inscrire en licence d'économie. Quels documents faut-il fournir ? Quelle est la date limite ? Et si j'ai besoin d'une bourse, où est-ce que je dois déposer le dossier ?",
     "sampleAr": "صباح الخير، عايز أسجل في بكالوريوس اقتصاد. إيه الوثائق المطلوبة؟ آخر ميعاد امتى؟ ولو محتاج منحة، أقدّم الملف فين؟"
@@ -1856,7 +1856,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل عن مشكلة بيئية: المشكلة، السبب، الحل، ورأيك.",
+    "promptAr": "اكتب 4 جمل عن مشكلة بيئية: المشكلة، السبب، الحل، ورأيك.",
     "hint": "Le problème, c'est que… · parce que… · Il faut que… · Je suis convaincu…",
     "sample": "Le problème, c'est que la pollution de l'air augmente dans les villes. C'est en partie parce que trop de gens prennent la voiture. Il faut que nous changions nos habitudes et que nous prenions les transports en commun. Je suis convaincu que c'est possible.",
     "sampleAr": "المشكلة إن تلوث الهوا بيزيد في المدن. ده جزئياً لأن ناس كتير بتاخد العربية. لازم نغيّر عاداتنا وناخد المواصلات العامة. أنا مقتنع إن ده ممكن."
@@ -1876,7 +1876,7 @@
     "fr": [
      {
       "fr": "Je suis né au Caire en 1998.",
-      "ar": "اتولدت في القاهرة سنة ١٩٩٨."
+      "ar": "اتولدت في القاهرة سنة 1998."
      },
      {
       "fr": "J'ai étudié l'économie à l'université.",
@@ -1888,7 +1888,7 @@
      },
      {
       "fr": "Depuis 2023, je travaille comme analyste.",
-      "ar": "من ٢٠٢٣ بشتغل محلل."
+      "ar": "من 2023 بشتغل محلل."
      }
     ]
    },
@@ -1968,7 +1968,7 @@
      },
      {
       "fr": "J'ai obtenu mon diplôme en 2020.",
-      "ar": "خدت شهادتي سنة ٢٠٢٠."
+      "ar": "خدت شهادتي سنة 2020."
      },
      {
       "fr": "Puis j'ai déménagé à Alexandrie.",
@@ -2061,10 +2061,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٥ جمل عن مسيرتك: الولادة، الدراسة، أول شغل، النقل، والوضع الحالي.",
+    "promptAr": "اكتب 5 جمل عن مسيرتك: الولادة، الدراسة، أول شغل، النقل، والوضع الحالي.",
     "hint": "Je suis né… · J'ai étudié… · Ensuite… · Depuis…",
     "sample": "Je suis né au Caire en 1998 et j'ai grandi à Alexandrie. J'ai étudié l'économie à l'université et j'ai obtenu mon diplôme en 2020. Ensuite, j'ai travaillé dans une banque pendant deux ans. Puis j'ai déménagé au Caire. Depuis 2023, je travaille comme analyste de données.",
-    "sampleAr": "اتولدت في القاهرة سنة ١٩٩٨ وكبرت في إسكندرية. درست اقتصاد في الجامعة وخدت شهادتي سنة ٢٠٢٠. بعدها اشتغلت في بنك لمدة سنتين. بعدين اتنقلت القاهرة. من ٢٠٢٣ بشتغل محلل بيانات."
+    "sampleAr": "اتولدت في القاهرة سنة 1998 وكبرت في إسكندرية. درست اقتصاد في الجامعة وخدت شهادتي سنة 2020. بعدها اشتغلت في بنك لمدة سنتين. بعدين اتنقلت القاهرة. من 2023 بشتغل محلل بيانات."
    }
   }
  ]

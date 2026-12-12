@@ -200,7 +200,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل تفاوض: طلبك، مقابل، نقطة خلاف، وعرض مشروط.",
+    "promptAr": "اكتب 4 جمل تفاوض: طلبك، مقابل، نقطة خلاف، وعرض مشروط.",
     "hint": "Nous pourrions… · Je vous propose… · Sur ce point… · Si vous acceptiez…",
     "sample": "Nous pourrions envisager un délai de trois semaines. Je vous propose un compromis : moins de volume pour le même prix. Sur le tarif, nos positions restent éloignées. Si vous acceptiez de revoir le prix à la baisse, nous signerions dès demain.",
     "sampleAr": "ممكن نفكر في موعد تلات أسابيع. أقترح حل وسط: كمية أقل بنفس السعر. في السعر مواقفنا لسه بعيدة. لو وافقت تخفض السعر، كنا هنوقّع بكرة."
@@ -610,7 +610,7 @@
     }
    ],
    "writing": {
-    "promptAr": "انقل ٤ جمل قالها زميلك في اجتماع بصيغة غير مباشرة.",
+    "promptAr": "انقل 4 جمل قالها زميلك في اجتماع بصيغة غير مباشرة.",
     "hint": "Il a dit que… · Elle a expliqué que… · Ils ont demandé si…",
     "sample": "Il a dit qu'il enverrait le rapport le lendemain. Elle a expliqué qu'elle avait déjà prévenu le client. Ils ont demandé si nous étions disponibles vendredi. Il a ajouté qu'il ne pourrait pas assister à la réunion.",
     "sampleAr": "قال إنه هيبعت التقرير تاني يوم. وضّحت إنها بلّغت العميل خلاص. سألوا إذا كنا متاحين الجمعة. ضاف إنه مش هيقدر يحضر الاجتماع."
@@ -815,7 +815,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل تبرز فيها أهم نقطة في موضوع تعرفه.",
+    "promptAr": "اكتب 4 جمل تبرز فيها أهم نقطة في موضوع تعرفه.",
     "hint": "C'est … qui/que · Ce qui compte, c'est… · Ce dont… c'est…",
     "sample": "C'est le manque de temps qui pose problème dans ce projet. Ce que je regrette, c'est le délai trop court. Ce dont nous avons besoin, c'est d'une semaine de plus. Ce qui compte, c'est la qualité du résultat.",
     "sampleAr": "قلة الوقت هي اللي بتعمل مشكلة في المشروع ده. اللي بندم عليه هو الموعد القصير. اللي محتاجينه أسبوع زيادة. اللي يهم هو جودة النتيجة."
@@ -1025,7 +1025,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٣ جمل فيها سخرية مهذبة أو تخفيف، واشرح المقصود.",
+    "promptAr": "اكتب 3 جمل فيها سخرية مهذبة أو تخفيف، واشرح المقصود.",
     "hint": "litote / euphémisme / antiphrase",
     "sample": "Disons que la réunion n'était pas la plus utile de l'année. Ce n'est pas faux de dire que le budget est serré. Bravo, quel exploit : trois semaines de retard !",
     "sampleAr": "خلينا نقول إن الاجتماع مكانش أنفع اجتماع في السنة. مش غلط نقول إن الميزانية مضغوطة. برافو، إنجاز عظيم: تلات أسابيع تأخير!"
@@ -1230,7 +1230,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٥ جمل مقال: استهلال، إشكالية، نقطتين، وخلاصة تفتح سؤال.",
+    "promptAr": "اكتب 5 جمل مقال: استهلال، إشكالية، نقطتين، وخلاصة تفتح سؤال.",
     "hint": "accroche · problématique · non seulement… mais encore · en définitive · reste à savoir",
     "sample": "Le télétravail s'est installé durablement dans les entreprises françaises. La question mérite d'être posée : est-il vraiment plus efficace ? Non seulement les salariés gagnent du temps, mais encore la charge de travail augmente parfois. En définitive, le modèle actuel montre ses limites. Reste à savoir si les entreprises accepteront de le réformer.",
     "sampleAr": "الشغل من البيت استقر في الشركات الفرنسية. السؤال يستحق الطرح: هو فعلاً أكتر فاعلية؟ مش بس الموظفين بيوفروا وقت، كمان عبء الشغل بيزيد ساعات. في المحصلة النموذج الحالي بيبان عليه قصوره. يفضل نعرف إذا كانت الشركات هتوافق تصلحه."
@@ -1435,7 +1435,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل نقد علمي: ما تقوله البيانات، ما لا تقوله، تحفظك، والخلاصة.",
+    "promptAr": "اكتب 4 جمل نقد علمي: ما تقوله البيانات، ما لا تقوله، تحفظك، والخلاصة.",
     "hint": "Les données suggèrent… · Elles ne prouvent pas… · Il convient de…",
     "sample": "Les données suggèrent une corrélation entre le télétravail et la productivité. Elles ne prouvent pas pour autant une causalité directe. L'échantillon reste réduit et présente un biais méthodologique. Il convient donc de nuancer cette conclusion.",
     "sampleAr": "البيانات بتشير لارتباط بين الشغل من البيت والإنتاجية. لكنها مش بتثبت سببية مباشرة. العينة صغيرة وفيها تحيّز منهجي. فلازم نوازن الاستنتاج."
@@ -1841,7 +1841,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٣ جمل تستخدم فيها تعبيرات مجازية فرنسية في سياق شغل.",
+    "promptAr": "اكتب 3 جمل تستخدم فيها تعبيرات مجازية فرنسية في سياق شغل.",
     "hint": "coûter les yeux de la tête · casser les pieds · talon d'Achille",
     "sample": "Ce logiciel coûte les yeux de la tête, mais il fait le travail. Mon collègue m'a cassé les pieds avec ses questions pendant la réunion. Le vrai talon d'Achille du projet, c'est le délai.",
     "sampleAr": "البرنامج ده غالي جداً، بس بيشتغل. زميلي ضايقني بأسئلته طول الاجتماع. نقطة الضعف الحقيقية في المشروع هي الموعد."
@@ -2042,7 +2042,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل خطاب إقناع: فكرتك، اعتراض متوقع، ردك، وخلاصة.",
+    "promptAr": "اكتب 4 جمل خطاب إقناع: فكرتك، اعتراض متوقع، ردك، وخلاصة.",
     "hint": "Vous me direz que… · J'y répondrai que… · Certes… mais… · En résumé…",
     "sample": "Je propose de réduire le nombre de réunions hebdomadaires. Vous me direz que cela nuit à la coordination ; j'y répondrai que la coordination passe aussi par l'écrit. Certes, le changement demande un effort initial, mais le gain de temps est immédiat. En résumé, trois arguments plaident en faveur de cette solution.",
     "sampleAr": "أقترح تقليل الاجتماعات الأسبوعية. هتقولي ده بيأثر على التنسيق؛ هرد إن التنسيق بيمشي بالكتابة كمان. صحيح التغيير محتاج مجهود في الأول، بس توفير الوقت فوري. باختصار، تلات حجج بتدعم الحل ده."

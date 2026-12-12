@@ -15,7 +15,7 @@
     "fr": [
      {
       "fr": "Selon un récent sondage, 60 % des Français sont inquiets.",
-      "ar": "حسب استطلاع حديث، ٦٠٪ من الفرنساويين قلقانين."
+      "ar": "حسب استطلاع حديث، 60٪ من الفرنساويين قلقانين."
      },
      {
       "fr": "D'après cet article, la situation s'améliore.",
@@ -200,7 +200,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل تعليق على خبر: الخبر بمصدره، رأيك، الرأي المقابل، وخلاصة.",
+    "promptAr": "اكتب 4 جمل تعليق على خبر: الخبر بمصدره، رأيك، الرأي المقابل، وخلاصة.",
     "hint": "Selon… · À mon avis… · En revanche… · donc…",
     "sample": "Selon un récent sondage, la moitié des jeunes veulent travailler à l'étranger. À mon avis, c'est une conséquence du manque d'opportunités. En revanche, beaucoup reviennent après quelques années. Il paraît donc que la situation n'est pas définitive.",
     "sampleAr": "حسب استطلاع حديث، نص الشباب عايزين يشتغلوا بره. في رأيي ده نتيجة قلة الفرص. في المقابل كتير بيرجعوا بعد كام سنة. فبيبان إن الوضع مش نهائي."
@@ -304,7 +304,7 @@
     "examples": [
      {
       "fr": "Ce poste a été créé en 2024.",
-      "ar": "الوظيفة دي اتفتحت سنة ٢٠٢٤."
+      "ar": "الوظيفة دي اتفتحت سنة 2024."
      },
      {
       "fr": "Je suis motivé par ce projet.",
@@ -401,7 +401,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل من خطاب دافع: سبب الكتابة، مهارتك بمثال، توافقك مع الوظيفة، وطلب مقابلة.",
+    "promptAr": "اكتب 4 جمل من خطاب دافع: سبب الكتابة، مهارتك بمثال، توافقك مع الوظيفة، وطلب مقابلة.",
     "hint": "Votre annonce… · J'ai développé… · Ce poste correspond… · Je serais ravi…",
     "sample": "Madame, Monsieur, Votre annonce pour le poste d'analyste a retenu mon attention. J'ai développé des compétences en gestion de projet pendant trois ans. Ce poste correspond à mon projet professionnel. Je serais ravi de vous exposer mes motivations lors d'un entretien.",
     "sampleAr": "سيدتي، سيدي، إعلانكم لوظيفة المحلل جذب انتباهي. طوّرت مهارات إدارة مشروعات على مدى تلات سنين. الوظيفة متوافقة مع مشروعي المهني. هكون سعيد أعرض دوافعي في مقابلة."
@@ -509,7 +509,7 @@
     "examples": [
      {
       "fr": "Le contrat doit être signé avant le 1er janvier.",
-      "ar": "العقد لازم يتوقّع قبل ١ يناير."
+      "ar": "العقد لازم يتوقّع قبل 1 يناير."
      },
      {
       "fr": "Les parties s'engagent à respecter les délais.",
@@ -606,7 +606,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل تلخّص عقد إيجار: المدة، التجديد، الإلغاء، ومن يدفع المصاريف.",
+    "promptAr": "اكتب 4 جمل تلخّص عقد إيجار: المدة، التجديد، الإلغاء، ومن يدفع المصاريف.",
     "hint": "Le contrat est conclu pour… · Il est renouvelable… · préavis… · à la charge de…",
     "sample": "Le contrat est conclu pour une durée d'un an. Il est renouvelable par tacite reconduction. Chaque partie peut résilier avec un préavis de deux mois. Sauf accord contraire, les réparations sont à la charge du propriétaire.",
     "sampleAr": "العقد لمدة سنة. بيتجدد تلقائياً. أي طرف يقدر يلغي بإخطار شهرين. إلا لو فيه اتفاق عكسي، الإصلاحات على صاحب المكان."
@@ -687,7 +687,7 @@
    "grammar": {
     "titleAr": "المضارع المنفي وحروف الجر",
     "titleFr": "La négation et les prépositions",
-    "bodyAr": "النفي في الرسمي: ne … pas / jamais / rien / aucun. وحروف الجر المهمة: couvert par (مغطى بـ)، remboursé à 70 % (بيترجع ٧٠٪)، avec/sans ordonnance.",
+    "bodyAr": "النفي في الرسمي: ne … pas / jamais / rien / aucun. وحروف الجر المهمة: couvert par (مغطى بـ)، remboursé à 70 % (بيترجع 70٪)، avec/sans ordonnance.",
     "bodyFr": "Négation : ne … pas / jamais / rien / aucun. Prépositions : couvert par, remboursé à, avec / sans ordonnance.",
     "table": [
      [
@@ -700,7 +700,7 @@
      ],
      [
       "remboursé à 70 %",
-      "بيترجع ٧٠٪"
+      "بيترجع 70٪"
      ],
      [
       "sans ordonnance",
@@ -714,7 +714,7 @@
     "examples": [
      {
       "fr": "Cette analyse est remboursée à 70 %.",
-      "ar": "التحليل ده بيترجع ٧٠٪."
+      "ar": "التحليل ده بيترجع 70٪."
      },
      {
       "fr": "Je ne suis pas couvert pour les soins dentaires.",
@@ -746,7 +746,7 @@
     },
     {
      "id": "b2-04-q2",
-     "q": "«بيترجع ٧٠٪» = ",
+     "q": "«بيترجع 70٪» = ",
      "options": [
       "remboursé à 70 %",
       "remboursé de 70 %",
@@ -811,7 +811,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل لصندوق التأمين: إنك مغطى، تسأل عن استرداد تحليل، تقول إن عندك تأمين تكميلي، وتسأل عن الوثائق.",
+    "promptAr": "اكتب 4 جمل لصندوق التأمين: إنك مغطى، تسأل عن استرداد تحليل، تقول إن عندك تأمين تكميلي، وتسأل عن الوثائق.",
     "hint": "Je suis couvert… · Est-ce que… remboursé ? · J'ai une mutuelle… · Quels documents… ?",
     "sample": "Bonjour, je suis couvert par l'Assurance maladie depuis janvier. Est-ce que cette analyse de sang est remboursée ? J'ai une mutuelle qui complète le remboursement. Quels documents est-ce que je dois envoyer à la caisse ?",
     "sampleAr": "صباح الخير، أنا مغطى بالتأمين الصحي من يناير. التحليل ده بيترجع؟ عندي تأمين تكميلي بيكمل التعويض. إيه الوثائق اللي لازم أبعتها للتأمين؟"
@@ -1016,7 +1016,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٥ جمل نقاش: المشكلة، حجتك، اعتراض، ردك عليه، وخلاصة.",
+    "promptAr": "اكتب 5 جمل نقاش: المشكلة، حجتك، اعتراض، ردك عليه، وخلاصة.",
     "hint": "D'abord… · De plus… · Certes… mais… · Cela dit… · En conclusion…",
     "sample": "D'abord, les villes sont de plus en plus polluées. De plus, les transports en commun sont insuffisants. Certes, construire un métro coûte cher, mais c'est un investissement utile. Cela dit, tout le monde n'a pas les mêmes moyens. En conclusion, il faut commencer par les lignes les plus fréquentées.",
     "sampleAr": "أولاً، المدن بتتلوث أكتر. وكمان المواصلات العامة مش كفاية. صحيح إن بناء مترو غالي، بس ده استثمار مفيد. بس مع ذلك مش كل الناس عندها نفس الإمكانيات. في الختام، لازم نبدأ بالخطوط الأكتر استخداماً."
@@ -1221,7 +1221,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل عن أثر التكنولوجيا: تغيير، توقع، خطر، ونصيحة.",
+    "promptAr": "اكتب 4 جمل عن أثر التكنولوجيا: تغيير، توقع، خطر، ونصيحة.",
     "hint": "L'IA va transformer… · À l'avenir… · Cela risque de… · Il faudrait…",
     "sample": "L'intelligence artificielle va transformer beaucoup de métiers. À l'avenir, on travaillera peut-être moins mais autrement. Cela risque de créer de nouvelles inégalités entre les salariés. Il faudrait donc former tout le monde dès maintenant.",
     "sampleAr": "الذكاء الاصطناعي هيغيّر مهن كتير. في المستقبل يمكن نشتغل أقل بس بطريقة تانية. ده ممكن يخلق فوارق جديدة بين الموظفين. فلازم ندرّب الكل من دلوقتي."
@@ -1426,7 +1426,7 @@
     }
    ],
    "writing": {
-    "promptAr": "لخّص في ٤ جمل نصاً قرأته: الفكرة، حجة، نبرة الكاتب، ورأيك.",
+    "promptAr": "لخّص في 4 جمل نصاً قرأته: الفكرة، حجة، نبرة الكاتب، ورأيك.",
     "hint": "L'auteur soutient que… · Il met en évidence… · Le ton est… · À mon avis…",
     "sample": "L'auteur soutient que les jeunes lisent moins qu'avant. Il met en évidence le rôle des écrans dans ce changement. Le ton du texte est plutôt pessimiste. À mon avis, la lecture n'a pas disparu, elle a changé de forme.",
     "sampleAr": "الكاتب بيقول إن الشباب بيقروا أقل من قبل. بيبرز دور الشاشات في التغيير ده. نبرة النص متشائمة شوية. في رأيي القراية ماختفتش، غيرت شكلها."
@@ -1631,7 +1631,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل في مكتب شركة الطيران: المشكلة، المطلوب، سؤالك عن التعويض، والخطوة الجاية.",
+    "promptAr": "اكتب 4 جمل في مكتب شركة الطيران: المشكلة، المطلوب، سؤالك عن التعويض، والخطوة الجاية.",
     "hint": "Mon vol a été annulé… · Je souhaiterais… · Ai-je droit à… ? · Sinon, je…",
     "sample": "Bonjour, mon vol a été annulé sans préavis hier soir. Je souhaiterais être réacheminé sur le prochain vol disponible. Ai-je droit à une indemnisation ? Dans le cas contraire, je déposerai une réclamation écrite.",
     "sampleAr": "صباح الخير، رحلتي اتلغت من غير إخطار امبارح بالليل. أرغب في إعادة توجيهي على أول رحلة متاحة. عندي حق في تعويض؟ لو مفيش، هقدّم شكوى مكتوبة."
@@ -1836,7 +1836,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل في اجتماع مشروع: موعد التسليم، مهمتك، خطر، وما يجب اعتماده.",
+    "promptAr": "اكتب 4 جمل في اجتماع مشروع: موعد التسليم، مهمتك، خطر، وما يجب اعتماده.",
     "hint": "On se cale sur… · Je m'occupe de… · Il y a un risque… · Il faudrait…",
     "sample": "On se cale sur une livraison vendredi prochain. Je m'occupe de la partie technique et du planning. Il y a un risque de retard à cause des tests. Il faudrait valider le budget avant lundi.",
     "sampleAr": "نتفق على تسليم الجمعة الجاي. أنا هتولى الجزء التقني والخطة الزمنية. فيه خطر تأخير بسبب الاختبارات. لازم نعتمد الميزانية قبل الاتنين."
@@ -1856,7 +1856,7 @@
     "fr": [
      {
       "fr": "Je soussigné Youssef Samy, né le 10 avril 1998,",
-      "ar": "أنا الموقّع أدناه يوسف سامي، المولود في ١٠ أبريل ١٩٩٨،"
+      "ar": "أنا الموقّع أدناه يوسف سامي، المولود في 10 أبريل 1998،"
      },
      {
       "fr": "ai l'honneur de solliciter un titre de séjour.",
@@ -2041,10 +2041,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل من رسالة إدارية: تعريف نفسك، الطلب، المرفقات، والختام.",
+    "promptAr": "اكتب 4 جمل من رسالة إدارية: تعريف نفسك، الطلب، المرفقات، والختام.",
     "hint": "Je soussigné… · J'ai l'honneur de… · Vous trouverez ci-joint… · Je vous prie d'agréer…",
     "sample": "Je soussigné Youssef Samy, né le 10 avril 1998, ai l'honneur de solliciter un rendez-vous pour le renouvellement de mon titre de séjour. Vous trouverez ci-joint les pièces demandées. Je vous prie de bien vouloir m'indiquer la démarche à suivre. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
-    "sampleAr": "أنا الموقّع أدناه يوسف سامي، المولود في ١٠ أبريل ١٩٩٨، لي الشرف أطلب موعد لتجديد إقامتي. هتلاقي مرفق المستندات المطلوبة. أرجو توضيح الإجراء المطلوب. أرجو قبول فائق الاحترام."
+    "sampleAr": "أنا الموقّع أدناه يوسف سامي، المولود في 10 أبريل 1998، لي الشرف أطلب موعد لتجديد إقامتي. هتلاقي مرفق المستندات المطلوبة. أرجو توضيح الإجراء المطلوب. أرجو قبول فائق الاحترام."
    }
   }
  ]

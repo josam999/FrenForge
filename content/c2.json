@@ -196,7 +196,7 @@
     }
    ],
    "writing": {
-    "promptAr": "حلّل خطاباً قصيراً في ٤ جمل: البنية، أداتان بلاغيتان، وأثرهما.",
+    "promptAr": "حلّل خطاباً قصيراً في 4 جمل: البنية، أداتان بلاغيتان، وأثرهما.",
     "hint": "exorde · anaphore / métaphore · péroraison · l'adhésion",
     "sample": "Le discours s'ouvre par un exorde qui interpelle directement l'auditoire. L'orateur recourt ensuite à une anaphore pour marteler son idée centrale. La métaphore filée rend l'abstrait sensible. La péroraison, brève et solennelle, emporte l'adhésion.",
     "sampleAr": "الخطاب بيبدأ بمقدمة بتخاطب المستمعين مباشرة. بعدها بيستخدم تكرار افتتاحي لترسيخ فكرته. الاستعارة الممتدة بتخلي المجرد محسوس. الخاتمة القصيرة المهيبة بتكسب التأييد."
@@ -397,7 +397,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل نقد لنص: وصف الأسلوب، اقتباس، تفسير، وحكم مدعوم.",
+    "promptAr": "اكتب 4 جمل نقد لنص: وصف الأسلوب، اقتباس، تفسير، وحكم مدعوم.",
     "hint": "Le texte se caractérise par… · On note que… · Cela suggère… · L'auteur cherche à…",
     "sample": "Le texte se caractérise par des phrases nominales et un rythme haché. On note que le narrateur ne livre jamais ses sentiments. Cela suggère une volonté de distance. L'auteur cherche à laisser au lecteur le soin de conclure.",
     "sampleAr": "النص بيتميز بجمل اسمية وإيقاع متقطع. نلاحظ إن الراوي مابيديش مشاعره أبداً. ده بيوحي برغبة في المسافة. المؤلف بيحاول يترك للقارئ مهمة الاستنتاج."
@@ -602,7 +602,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل في قضية أخلاقية: الطرح، تمييز، موقف فلسفي، وحكم متحفظ.",
+    "promptAr": "اكتب 4 جمل في قضية أخلاقية: الطرح، تمييز، موقف فلسفي، وحكم متحفظ.",
     "hint": "La question n'est pas de… mais de… · Une approche… · On ne saurait…",
     "sample": "La question n'est pas de savoir si cette pratique est légale, mais si elle est juste. Une approche utilitariste maximiserait le bien-être total, au prix de minorités. Or l'intention compte autant que la conséquence. On ne saurait donc trancher sans examiner le cas particulier.",
     "sampleAr": "السؤال مش إذا كان التصرف ده قانوني، لكن إذا كان عادل. المقاربة النفعية هتعظّم الرفاهية الكلية على حساب أقليات. لكن النية مهمة زي النتيجة. فمش ينفع نحكم من غير فحص الحالة بعينها."
@@ -803,7 +803,7 @@
     }
    ],
    "writing": {
-    "promptAr": "حلّل خطاباً سياسياً في ٤ جمل: البنية، أداة إقناع، ثغرة، وخلاصة.",
+    "promptAr": "حلّل خطاباً سياسياً في 4 جمل: البنية، أداة إقناع، ثغرة، وخلاصة.",
     "hint": "L'orateur construit… · Le pathos… · La promesse reste… · En définitive…",
     "sample": "L'orateur construit un « nous » inclusif dès les premières phrases. Le pathos domine, avec des images de menace et de protection. La promesse centrale reste dépourvue de gage concret. En définitive, le discours persuade plus qu'il ne démontre.",
     "sampleAr": "الخطيب بيبني «احنا» جامعة من أول جمل. العاطفة مسيطرة بصور التهديد والحماية. الوعد الأساسي خالي من ضمان ملموس. في المحصلة، الخطاب بيقنع أكتر ما بيثبت."
@@ -823,7 +823,7 @@
     "fr": [
      {
       "fr": "Le modèle prédit une hausse de 2 °C à l'horizon 2050.",
-      "ar": "النموذج بيتوقع ارتفاع ٢ درجة بحلول ٢٠٥٠."
+      "ar": "النموذج بيتوقع ارتفاع 2 درجة بحلول 2050."
      },
      {
       "fr": "Ces résultats valent sous certaines conditions.",
@@ -939,7 +939,7 @@
     },
     {
      "id": "c2-05-q2",
-     "q": "«بحلول ٢٠٥٠» =",
+     "q": "«بحلول 2050» =",
      "options": [
       "à l'horizon 2050",
       "à l'horizon de 2050",
@@ -1004,10 +1004,10 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل شرح علمي: النتيجة، الظروف، الحدود، والاستنتاج المتحفظ.",
+    "promptAr": "اكتب 4 جمل شرح علمي: النتيجة، الظروف، الحدود، والاستنتاج المتحفظ.",
     "hint": "Le modèle prédit… · Ces résultats valent… · L'incertitude… · Cela suggère…",
     "sample": "Le modèle prédit une hausse de 2 °C à l'horizon 2050. Ces résultats valent sous certaines conditions, notamment une baisse des émissions. L'incertitude reste importante sur les précipitations. Cela suggère une tendance, non une certitude.",
-    "sampleAr": "النموذج بيتوقع ارتفاع ٢ درجة بحلول ٢٠٥٠. النتائج دي صالحة في شروط معينة، أهمها انخفاض الانبعاثات. عدم اليقين مازال كبير في الأمطار. ده بيشير لاتجاه، مش ليقين."
+    "sampleAr": "النموذج بيتوقع ارتفاع 2 درجة بحلول 2050. النتائج دي صالحة في شروط معينة، أهمها انخفاض الانبعاثات. عدم اليقين مازال كبير في الأمطار. ده بيشير لاتجاه، مش ليقين."
    }
   },
   {
@@ -1209,7 +1209,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اشرح ٤ بنود قانونية بأثرها العملي.",
+    "promptAr": "اشرح 4 بنود قانونية بأثرها العملي.",
     "hint": "Nonobstant… · Sous réserve de… · En cas de…",
     "sample": "Nonobstant toute clause contraire, le locataire doit prévenir le propriétaire. Sous réserve de son accord, les travaux peuvent commencer. En cas de litige, le tribunal du lieu du bien est compétent. Cette clause ne saurait être interprétée comme une renonciation.",
     "sampleAr": "بصرف النظر عن أي بند مخالف، المستأجر لازم يبلّغ المالك. رهناً بموافقته، الأعمال تبدأ. في حالة نزاع، محكمة مكان العقار مختصة. البند ده مش يتفسر كتنازل."
@@ -1414,7 +1414,7 @@
     }
    ],
    "writing": {
-    "promptAr": "حلّل عنواناً ومقالاً في ٤ جمل: التوجيه، المصدر، صيغة الشك، وحكمك.",
+    "promptAr": "حلّل عنواناً ومقالاً في 4 جمل: التوجيه، المصدر، صيغة الشك، وحكمك.",
     "hint": "Le titre oriente… · La source… · Le conditionnel… · En définitive…",
     "sample": "Le titre oriente la lecture par un adjectif chargé. La source, non nommée, affaiblit la crédibilité de l'ensemble. L'emploi du conditionnel signale une information non confirmée. En définitive, l'article mêle information et commentaire.",
     "sampleAr": "العنوان بيوجّه القراية بصفة محمّلة. المصدر غير المسمى بيضعف مصداقية النص. صيغة الشرط بتدل على معلومة غير مؤكدة. في المحصلة، المقال بيخلط الخبر بالتعليق."
@@ -1615,7 +1615,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٤ جمل وصف مشهد بأسلوب أدبي، من غير كليشيهات.",
+    "promptAr": "اكتب 4 جمل وصف مشهد بأسلوب أدبي، من غير كليشيهات.",
     "hint": "image · rythme · verbe plutôt que nom",
     "sample": "La ville s'éteignait par plaques, comme une lampe qu'on oublie. Il ne restait que le bruit des pas et l'odeur du pain. Le silence, alors, n'était pas vide : il était plein. Elle parlait peu, mais chaque mot pesait.",
     "sampleAr": "المدينة كانت بتنطفي حتة حتة، زي لمبة بننساها. مفضلش غير صوت الخطاوي وريحة العيش. السكوت وقتها مكانش فاضي: كان مليان. كانت بتتكلم قليل، بس كل كلمة لها وزن."
@@ -1820,7 +1820,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اشرح ٣ فروق دقيقة بين كلمات متقاربة مع أمثلة.",
+    "promptAr": "اشرح 3 فروق دقيقة بين كلمات متقاربة مع أمثلة.",
     "hint": "éventuel / possible · efficient / efficace · davantage / plus",
     "sample": "« Éventuel » suppose une condition, alors que « possible » est plus large. « Efficient » insiste sur le rendement, « efficace » sur le résultat obtenu. « Davantage » appartient à un registre plus soutenu que « plus ». Traduire, c'est donc choisir et renoncer.",
     "sampleAr": "«éventuel» بتفترض شرط، أما «possible» فأوسع. «efficient» على المردود، «efficace» على النتيجة. «davantage» أرقى من «plus». فالترجمة اختيار وتنازل."
@@ -2029,7 +2029,7 @@
     }
    ],
    "writing": {
-    "promptAr": "اكتب ٥ جمل خطاب عام: افتتاح، واقع، اقتراح، التزام، وخاتمة.",
+    "promptAr": "اكتب 5 جمل خطاب عام: افتتاح، واقع، اقتراح، التزام، وخاتمة.",
     "hint": "ouverture · constat · proposition · engagement · chute",
     "sample": "Nous sommes réunis ce soir pour une raison simple : notre quartier change plus vite que nos services. Ce que nous proposons n'est ni facile ni magique. Nous proposons trois mesures concrètes, financées et vérifiables. Le courage, aujourd'hui, c'est de choisir le long terme. Ce que nous ferons, nous le ferons ensemble.",
     "sampleAr": "مجتمعين الليلة لسبب بسيط: حيّنا بيتغير أسرع من خدماتنا. اللي بنقترحه مش سهل ولا سحري. بنقترح تلات إجراءات ملموسة، ممولة وقابلة للتحقق. الشجاعة النهاردة إننا نختار المدى الطويل. اللي هنعمله، هنعمله مع بعض."
