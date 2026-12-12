@@ -655,6 +655,9 @@ async function viewPlacement(sub) {
     try { await startPlacement(); } catch (e) { appEl.innerHTML = '<h1>تحديد المستوى</h1><div class="card">الاختبار مش جاهز على السيرفر لسه. جرّب تاني بعد شوية.</div>'; appEl.classList.add('short'); }
     return;
   }
+  if (sub !== 'redo' && loadPlacementRun()) {
+    try { await startPlacement(); return; } catch (e) {}
+  }
   if (S.placement && sub !== 'redo') { renderPlacementResult(S.placement); return; }
   let h = '<h1>تحديد المستوى</h1><div class="card"><p>اختبار قصير يحدد مستواك ويقولك النقط اللي محتاجة شغل، وكل نقطة وراها وحدات تذاكرها.</p>' +
     '<p class="sub">الأسئلة بتتوزع على القواعد والمفردات والقراءة والاستماع، وكل نقطة ليها ٣ أسئلة على الأقل عشان الحكم يبقى حقيقي.</p>' +
@@ -664,10 +667,27 @@ async function viewPlacement(sub) {
   appEl.classList.add('short');
 }
 let PQ = null;
+/* The test is 5-10 minutes of work held only in memory, so a refresh or a phone
+   call that kills the tab used to throw it away and start over. Keep the run in
+   sessionStorage and pick it up where it stopped. */
+const PLACE_RUN_KEY = 'frenforge.placementrun.v1';
+function savePlacementRun() {
+  try {
+    if (ui.placement && ui.placement.answers && Object.keys(ui.placement.answers).length) sessionStorage.setItem(PLACE_RUN_KEY, JSON.stringify(ui.placement));
+    else sessionStorage.removeItem(PLACE_RUN_KEY);
+  } catch (e) {}
+}
+function loadPlacementRun() {
+  try {
+    const r = JSON.parse(sessionStorage.getItem(PLACE_RUN_KEY) || 'null');
+    return r && typeof r.qi === 'number' && r.answers ? r : null;
+  } catch (e) { return null; }
+}
 async function startPlacement() {
   if (!PQ) PQ = await getJSON('content/placement.json');
   await attachExtraAudio((PQ.questions || []).filter(q => q.audio).map(q => q.audio));
-  ui.placement = { qi: 0, answers: {} };
+  ui.placement = loadPlacementRun() || { qi: 0, answers: {} };
+  savePlacementRun();
   renderPlacementQuestion();
 }
 function renderPlacementQuestion() {
@@ -864,11 +884,11 @@ document.addEventListener('click', async e => {
 
   if (act === 'popt') {
     const st = ui.placement; if (!st || st.answers[st.qi] != null) return;
-    st.answers[st.qi] = +b.getAttribute('data-i'); renderPlacementQuestion(); return;
+    st.answers[st.qi] = +b.getAttribute('data-i'); savePlacementRun(); renderPlacementQuestion(); return;
   }
   if (act === 'pnext') {
     const st = ui.placement;
-    if (st.qi + 1 < PQ.questions.length) { st.qi++; renderPlacementQuestion(); } else { await finishPlacement(); }
+    if (st.qi + 1 < PQ.questions.length) { st.qi++; savePlacementRun(); renderPlacementQuestion(); } else { await finishPlacement(); }
     return;
   }
   if (act === 'lopt') {
