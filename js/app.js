@@ -81,13 +81,17 @@ function sanitizeState(raw) {
   d.v = 1;
   return d;
 }
+let stateUnreadable = false;
 let S = loadState();
 let lastDraftUnit = null;
 function loadState() {
+  const text = (function () { try { return localStorage.getItem(NS); } catch (e) { return null; } })();
   try {
-    const raw = JSON.parse(localStorage.getItem(NS));
+    const raw = JSON.parse(text);
     if (raw && raw.v === 1) return sanitizeState(raw);
-  } catch (e) {}
+  } catch (e) { if (text) stateUnreadable = true; }
+  if (text && !stateUnreadable) stateUnreadable = true;
+  if (stateUnreadable) { try { localStorage.setItem(NS + '.unreadable', text); } catch (e) {} }
   return defaultState();
 }
 let saveWarned = false;
@@ -492,6 +496,7 @@ function labelOptions(root) {
 
 window.addEventListener('hashchange', render);
 new MutationObserver(function () { labelOptions(appEl); }).observe(appEl, { childList: true, subtree: true });
+if (stateUnreadable) setTimeout(function () { toast('تقدمك المحفوظ مقروء غلط، فبدأنا من الأول. النص القديم محفوظ في المتصفح.'); }, 400);
 backBtn.addEventListener('click', () => history.length > 1 ? history.back() : (location.hash = '#/'));
 
 /* ---------------- views ---------------- */
