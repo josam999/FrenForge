@@ -1580,15 +1580,15 @@
    "practice": [
     {
      "id": "starter-08-q1",
-     "q": "تسأل عن السعر:",
+     "q": "تسأل البائع لو عنده تفاح:",
      "options": [
-      "Combien ça coûte ?",
-      "Où est-ce ?",
-      "Qui est-ce ?",
-      "Quelle heure est-il ?"
+      "Vous avez des pommes ?",
+      "Vous êtes des pommes ?",
+      "Combien de pommes ?",
+      "Où sont les pommes ?"
      ],
      "a": 0,
-     "ex": "combien ça coûte = بكام.",
+     "ex": "vous avez = عندك، des pommes = تفاح. (السؤال عن السعر في starter-03.)",
      "ltr": true
     },
     {
