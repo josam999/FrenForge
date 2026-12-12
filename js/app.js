@@ -988,7 +988,7 @@ document.addEventListener('change', async e => {
       const j = JSON.parse(await f.text());
       if (!j || j.v !== 1) throw new Error('ملف مش بتاع FrenForge');
       S = sanitizeState(j); saveState(); toast('اتستورد التقدم ✅'); location.hash = '#/';
-    } catch (err) { toast('الملف مش صالح'); }
+    } catch (err) { toast('الملف مش صالح: لازم يكون ملف JSON بأرقام لاتينية زي 0-9'); }
   }
 });
 
