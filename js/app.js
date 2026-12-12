@@ -8,16 +8,17 @@ const toastEl = document.getElementById('toast');
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // option text often ends in its own full stop; don't add a second one
 const dot = s => { const t = String(s == null ? '' : s).trim(); return /[.!?…]$/.test(t) ? t : t + '.'; };
-/* digits stay Western everywhere (EngForge and French both use them); this keeps the <> strip
-   that callers relied on and is the single funnel every counter, score and streak passes through */
-const arDigits = s => String(s == null ? '' : s).replace(/[<>]/g, '');
+/* Every number the app paints goes through here, and digits stay Western everywhere (EngForge
+   and French both do the same). It keeps the <> strip that callers relied on, so it is a
+   sanitiser for interpolated text, not a digit converter - the name says what it does. */
+const num = s => String(s == null ? '' : s).replace(/[<>]/g, '');
 /* Arabic counted noun: 1 -> its own form, 2 -> the dual, 3-10 -> plural, 0 and 11+ -> singular. */
 function arCount(n, one, two, few, many) {
   n = Number(n) || 0;
   if (n === 1) return one;
   if (n === 2) return two;
-  if (n >= 3 && n <= 10) return arDigits(n) + ' ' + few;
-  return arDigits(n) + ' ' + many;
+  if (n >= 3 && n <= 10) return num(n) + ' ' + few;
+  return num(n) + ' ' + many;
 }
 const arReview = n => arCount(n, 'سؤال واحد مستني', 'سؤالين مستنيين', 'أسئلة مستنية', 'سؤال مستني');
 const arDays = n => arCount(n, 'يوم واحد', 'يومين', 'أيام', 'يوم');
@@ -154,8 +155,8 @@ window.addEventListener('storage', (e) => {
   paintBadges();
 });
 function paintBadges() {
-  document.getElementById('xpBadge').textContent = arDigits(S.xp) + ' XP';
-  document.getElementById('streakBadge').textContent = '🔥 ' + arDigits(S.streak);
+  document.getElementById('xpBadge').textContent = num(S.xp) + ' XP';
+  document.getElementById('streakBadge').textContent = '🔥 ' + num(S.streak);
 }
 function addXp(n) {
   S.xp += n;
@@ -354,7 +355,7 @@ async function downloadLevelAudio(level, bar, label) {
     } catch (e) { fails++; if (isQuotaError(e)) quota = true; }
     done++;
     if (bar) bar.style.width = Math.round(done / total * 100) + '%';
-    if (label) label.textContent = arDigits(done) + ' من ' + arDigits(total) + ' ملف · ' + arDigits((bytes / 1048576).toFixed(1)) + ' م.ب';
+    if (label) label.textContent = num(done) + ' من ' + num(total) + ' ملف · ' + num((bytes / 1048576).toFixed(1)) + ' م.ب';
     if (quota) break; // no point hammering a full device with the rest of the level
   }
   return { fails, quota };
@@ -385,9 +386,9 @@ async function audioCard() {
     const mb = (AUDIO_SETS[id][0] / 1048576).toFixed(1);
     const nm = (LEVEL_INFO[id] && LEVEL_INFO[id].ar) || id;
     let state, right;
-    if (st.full) { state = 'متشال بالكامل · ' + arDigits(mb) + ' م.ب'; right = '<span class="chip good">موجود</span> <button class="btn ghost" data-act="audiodel" data-lv="' + esc(id) + '">امسح</button>'; }
-    else if (st.have) { state = 'جزء منه موجود (' + arDigits(st.have) + ' من ' + arDigits(st.total) + ') · ' + arDigits(mb) + ' م.ب'; right = '<button class="btn ghost" data-act="audiodl" data-lv="' + esc(id) + '">كمّل</button>'; }
-    else { state = arDigits(mb) + ' م.ب'; right = '<button class="btn ghost" data-act="audiodl" data-lv="' + esc(id) + '">نزّل</button>'; }
+    if (st.full) { state = 'متشال بالكامل · ' + num(mb) + ' م.ب'; right = '<span class="chip good">موجود</span> <button class="btn ghost" data-act="audiodel" data-lv="' + esc(id) + '">امسح</button>'; }
+    else if (st.have) { state = 'جزء منه موجود (' + num(st.have) + ' من ' + num(st.total) + ') · ' + num(mb) + ' م.ب'; right = '<button class="btn ghost" data-act="audiodl" data-lv="' + esc(id) + '">كمّل</button>'; }
+    else { state = num(mb) + ' م.ب'; right = '<button class="btn ghost" data-act="audiodl" data-lv="' + esc(id) + '">نزّل</button>'; }
     rows.push('<div class="row between" style="gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)">' +
       '<div style="min-width:0"><div style="font-weight:700">' + esc(nm) + '</div><div class="sub">' + state + '</div></div>' +
       '<div style="flex:0 0 auto">' + right + '</div></div>');
@@ -545,7 +546,7 @@ async function viewHome() {
       '<span class="meta"><span class="nm">' + esc(L.titleAr) + '</span>' +
       '<span class="bl">' + esc(L.blurb) + '</span>' +
       '<span class="lc-foot"><span class="bar"><i style="width:' + pct + '%"></i></span>' +
-      '<span class="lc-pct">' + arDigits(pct) + '٪</span></span></span></a>';
+      '<span class="lc-pct">' + num(pct) + '٪</span></span></span></a>';
   }
   html += '</div>';
   html += '<h2>أدوات</h2><div class="grid">' +
@@ -568,9 +569,9 @@ async function viewLevel(id) {
   for (const u of c.units) {
     const f = unitFlags(u.id), st = f.filter(Boolean).length;
     html += '<a class="item' + (unitDone(u.id) ? ' done' : '') + '" href="#/u/' + id + '/' + u.id + '/1">' +
-      '<span class="n">' + (unitDone(u.id) ? '✓' : arDigits(u.n)) + '</span>' +
+      '<span class="n">' + (unitDone(u.id) ? '✓' : num(u.n)) + '</span>' +
       '<div style="flex:1;min-width:0"><div style="font-weight:600">' + esc(u.titleAr) + '</div>' +
-      '<div class="sub">' + esc(u.titleFr) + ' · ' + arDigits(st) + '/5 خطوات</div></div></a>';
+      '<div class="sub">' + esc(u.titleFr) + ' · ' + num(st) + '/5 خطوات</div></div></a>';
   }
   html += '</div>';
   appEl.innerHTML = html;
@@ -657,7 +658,7 @@ function stepPractice(u, qi) {
   if (!qs.length) return '<div class="card">مفيش أسئلة في الوحدة دي.</div>';
   const q = qs[qi];
   const answered = ui.picked[qi];
-  let h = '<div class="card"><div class="sub mb">سؤال ' + arDigits(qi + 1) + ' من ' + arDigits(qs.length) + '</div>';
+  let h = '<div class="card"><div class="sub mb">سؤال ' + num(qi + 1) + ' من ' + num(qs.length) + '</div>';
   h += '<div style="font-weight:600;margin-bottom:10px">' + esc(q.q) + '</div>';
   if (q.qFr) h += '<div class="fr mb" style="font-size:16px">' + esc(q.qFr) + '</div>';
   q.options.forEach((o, i) => {
@@ -734,7 +735,7 @@ async function startPlacement() {
 function renderPlacementQuestion() {
   const st = ui.placement, qs = PQ.questions, q = qs[st.qi];
   const answered = st.answers[st.qi];
-  let h = '<div class="sub mb">سؤال ' + arDigits(st.qi + 1) + ' من ' + arDigits(qs.length) + '</div>';
+  let h = '<div class="sub mb">سؤال ' + num(st.qi + 1) + ' من ' + num(qs.length) + '</div>';
   h += '<div class="card"><div class="tag">' + esc(areaLabel(q.area)) + '</div><div style="font-weight:600;margin:8px 0 10px">' + esc(q.q) + '</div>';
   if (q.qFr) h += '<div class="fr mb">' + esc(q.qFr) + '</div>';
   if (q.audio) h += '<div class="mb">' + spk(q.audio) + ' <span class="sub">اسمع ثم اختار</span></div>';
@@ -779,11 +780,11 @@ function renderPlacementResult(res) {
   const weak = res.areas.filter(a => a.weak), thin = res.areas.filter(a => !a.conclusive), strong = res.areas.filter(a => a.conclusive && a.right === a.total);
   let h = '<div class="verdict"><div class="sub">مستواك</div><div class="lv">' + esc(info.ar) + '</div>' +
     '<p style="margin:6px 0 0">' + esc(info.note) + '</p>' +
-    '<div class="sub" style="margin-top:6px">' + arDigits(res.right) + ' من ' + arDigits(res.total) + ' صح</div></div>';
+    '<div class="sub" style="margin-top:6px">' + num(res.right) + ' من ' + num(res.total) + ' صح</div></div>';
   h += '<h2>نقاط تحتاج شغل</h2>';
   if (!weak.length) h += '<div class="card">مفيش نقطة ضعف واضحة في الاختبار ده. جرّب مستوى أعلى.</div>';
   weak.forEach(a => {
-    h += '<div class="card"><div class="row between"><div style="font-weight:700">' + esc(a.ar) + '</div><div class="sub">' + arDigits(a.right) + ' من ' + arDigits(a.total) + '</div></div>' +
+    h += '<div class="card"><div class="row between"><div style="font-weight:700">' + esc(a.ar) + '</div><div class="sub">' + num(a.right) + ' من ' + num(a.total) + '</div></div>' +
       '<div class="chips mt">' + (a.units || []).map(u => '<a class="chip" href="#/u/' + u.level + '/' + u.unit + '/1">' + esc(u.label) + '</a>').join('') + '</div></div>';
   });
   if (strong.length) h += '<h2>قوي فيها</h2><div class="card"><div class="chips">' + strong.map(a => '<span class="chip good">' + esc(a.ar) + '</span>').join('') + '</div></div>';
@@ -812,7 +813,7 @@ async function viewListening() {
     levels.forEach(id => {
       const n = all.filter(i => i.level === id).length;
       const nm = (LEVEL_INFO[id] && LEVEL_INFO[id].ar) || id;
-      h += '<button class="item" style="width:100%;text-align:start" data-act="lvpick" data-lv="' + esc(id) + '"><span class="n">🎧</span><div><div>' + esc(nm) + '</div><div class="sub">' + arDigits(n) + ' أسئلة</div></div></button>';
+      h += '<button class="item" style="width:100%;text-align:start" data-act="lvpick" data-lv="' + esc(id) + '"><span class="n">🎧</span><div><div>' + esc(nm) + '</div><div class="sub">' + num(n) + ' أسئلة</div></div></button>';
     });
     appEl.innerHTML = h; appEl.classList.add('short');
     return;
@@ -821,7 +822,7 @@ async function viewListening() {
     const right = st.items.filter((q, i) => st.picked[i] === q.a).length, total = st.items.length;
     const good = right / total >= 0.7;
     appEl.innerHTML = '<h1>اختبار الاستماع</h1><div class="verdict"><div class="sub">' + esc((LEVEL_INFO[st.level] || {}).ar || st.level) + '</div>' +
-      '<div class="lv">' + arDigits(right) + ' من ' + arDigits(total) + '</div><p style="margin:6px 0 0">' + (good ? 'ودنك كويسة على المستوى ده.' : 'محتاج تسمع أكتر في المستوى ده.') + '</p></div>' +
+      '<div class="lv">' + num(right) + ' من ' + num(total) + '</div><p style="margin:6px 0 0">' + (good ? 'ودنك كويسة على المستوى ده.' : 'محتاج تسمع أكتر في المستوى ده.') + '</p></div>' +
       '<div class="mt"><button class="btn" data-act="lvpick" data-lv="' + esc(st.level) + '">جرّب تاني</button></div>' +
       '<div class="mt"><button class="btn ghost" data-act="lpick">اختار مستوى تاني</button></div>';
     appEl.classList.add('short');
@@ -830,7 +831,7 @@ async function viewListening() {
   await attachExtraAudio(st.items.map(i => i.audio), st.level);
   const q = st.items[st.qi];
   const answered = st.picked[st.qi];
-  let h = '<h1>اختبار الاستماع</h1><div class="sub mb">' + esc((LEVEL_INFO[st.level] || {}).ar || '') + ' · سؤال ' + arDigits(st.qi + 1) + ' من ' + arDigits(st.items.length) + '</div>';
+  let h = '<h1>اختبار الاستماع</h1><div class="sub mb">' + esc((LEVEL_INFO[st.level] || {}).ar || '') + ' · سؤال ' + num(st.qi + 1) + ' من ' + num(st.items.length) + '</div>';
   h += '<div class="card"><div class="row mb">' + spk(q.audio) + '<span class="sub">اسمع التسجيل واختار</span></div>' +
     '<div style="font-weight:600;margin-bottom:10px">' + esc(q.q) + '</div>';
   q.options.forEach((o, i) => {
@@ -880,7 +881,7 @@ async function viewSettings() {
     [0.8, 0.9, 1, 1.1].map(r => '<button class="chip' + (S.settings.rate === r ? ' good' : '') + '" data-act="rate" data-r="' + r + '">' + r + '×</button>').join('') + '</div></div>';
   h += installCard();
   h += await audioCard();
-  h += '<div class="card"><h3>التقدم</h3><p class="sub">' + arDigits(S.xp) + ' XP · سلسلة ' + arDays(S.streak) + ' · ' + arCount(S.review.length, 'سؤال واحد للمراجعة', 'سؤالين للمراجعة', 'أسئلة للمراجعة', 'سؤال للمراجعة') + '</p>' +
+  h += '<div class="card"><h3>التقدم</h3><p class="sub">' + num(S.xp) + ' XP · سلسلة ' + arDays(S.streak) + ' · ' + arCount(S.review.length, 'سؤال واحد للمراجعة', 'سؤالين للمراجعة', 'أسئلة للمراجعة', 'سؤال للمراجعة') + '</p>' +
     '<div class="grid"><button class="btn ghost" data-act="export">تصدير التقدم</button>' +
     '<button class="btn ghost" data-act="import">استيراد التقدم</button></div>' +
     '<input type="file" id="importFile" accept="application/json" hidden></div>';
