@@ -89,7 +89,49 @@ function loadState() {
   } catch (e) {}
   return defaultState();
 }
-function saveState() { try { localStorage.setItem(NS, JSON.stringify(S)); } catch (e) {} paintBadges(); }
+let saveWarned = false;
+function saveState() {
+  try { localStorage.setItem(NS, JSON.stringify(S)); }
+  catch (e) {
+    if (!saveWarned) { saveWarned = true; toast('مش قادر يحفظ تقدمك على الجهاز ده: المساحة مليانة أو التخزين مقفول.'); }
+  }
+  paintBadges();
+}
+
+/* A second tab holds its own copy of S and writes the whole thing back on the next
+   answer, so the tab that writes last erases the other one's work: steps un-tick,
+   XP goes backwards and drafts disappear. Merge what arrives instead, and write the
+   merge only when it actually added something, so two tabs cannot bounce writes. */
+function mergeState(raw) {
+  const r = sanitizeState(raw);
+  S.xp = Math.max(S.xp || 0, r.xp || 0);
+  if (!S.lastDay || (r.lastDay && r.lastDay > S.lastDay)) { S.lastDay = r.lastDay; S.streak = Math.max(S.streak || 0, r.streak || 0); }
+  else if (S.lastDay === r.lastDay) S.streak = Math.max(S.streak || 0, r.streak || 0);
+  Object.keys(r.progress || {}).forEach((id) => {
+    const mine = unitFlags(id), theirs = r.progress[id] || [];
+    for (let i = 0; i < 5; i++) if (theirs[i]) mine[i] = true;
+  });
+  const seen = new Set(S.review.map((x) => x.qid));
+  (r.review || []).forEach((x) => { if (x && !seen.has(x.qid)) { S.review.push(x); seen.add(x.qid); } });
+  S.review = S.review.slice(0, 2000);
+  Object.keys(r.drafts || {}).forEach((id) => {
+    const mine = S.drafts[id] || '', theirs = r.drafts[id] || '';
+    if (theirs.length > mine.length) S.drafts[id] = theirs;
+  });
+  Object.keys(r).forEach((k) => { if (k.indexOf('_done_') === 0 && r[k]) S[k] = 1; });
+  if (r.placement && (!S.placement || (r.placement.date || 0) > (S.placement.date || 0))) S.placement = r.placement;
+  if (r.settings) S.settings = Object.assign({}, S.settings, r.settings);
+  if (r.lastUnit && !S.lastUnit) S.lastUnit = r.lastUnit;
+}
+window.addEventListener('storage', (e) => {
+  if (e.key !== NS || !e.newValue) return;
+  let raw;
+  try { raw = JSON.parse(e.newValue); } catch (err) { return; }
+  mergeState(raw);
+  const merged = JSON.stringify(S);
+  if (merged !== e.newValue) { try { localStorage.setItem(NS, merged); } catch (err) { saveWarned = true; } }
+  paintBadges();
+});
 function paintBadges() {
   document.getElementById('xpBadge').textContent = arDigits(S.xp) + ' XP';
   document.getElementById('streakBadge').textContent = '🔥 ' + arDigits(S.streak);
