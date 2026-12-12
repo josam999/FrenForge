@@ -331,3 +331,14 @@ img,svg,video{max-width:100%;height:auto}
 @media(max-width:330px){
   .lvl .bl{white-space:normal}
 }
+
+/* ---------- desktop: a wide screen gets a wide page ----------
+   The mobile safety rule below sets .app to 100% at every width, so on a laptop
+   the level rows stretched the full 1440 and stacked one under the other.
+   Width and arrangement only: no colour, type or component changes. */
+@media (min-width:1100px){
+  .app{max-width:1180px}
+  .grid:has(> .lvl){grid-template-columns:1fr 1fr}
+  .grid:has(> .item){grid-template-columns:repeat(3,1fr)}
+  .tabbar{max-width:1180px;margin-inline:auto}
+}
