@@ -8,8 +8,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#070c15",
-  "theme_color": "#070c15",
+  "background_color": "#f4f7fc",
+  "theme_color": "#f4f7fc",
   "description": "كورس فرنساوي كامل بالعربي من الصفر لـ C2، بشرح عربي وتسجيل صوتي.",
   "icons": [
     {

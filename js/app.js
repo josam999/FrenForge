@@ -36,7 +36,7 @@ function saveBar(m) {
   let n = document.getElementById('saveWarn');
   if (!n) {
     n = document.createElement('div'); n.id = 'saveWarn';
-    n.style.cssText = 'position:fixed;inset-inline:12px;top:calc(8px + env(safe-area-inset-top));z-index:99;background:#7f1d1d;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.35)';
+    n.style.cssText = 'position:fixed;inset-inline:12px;top:calc(8px + env(safe-area-inset-top));z-index:99;background:#b42318;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.35)';
     document.body.appendChild(n);
   }
   n.textContent = m;
@@ -528,7 +528,7 @@ if (stateUnreadable) setTimeout(function () { toast('تقدمك المحفوظ �
 backBtn.addEventListener('click', () => history.length > 1 ? history.back() : (location.hash = '#/'));
 
 /* ---------------- views ---------------- */
-const LEVEL_COLORS = { starter: '#93c5fd', a1: '#60a5fa', a2: '#34d399', b1: '#f8b84e', b2: '#fb923c', c1: '#f472b6', c2: '#a78bfa' };
+const LEVEL_COLORS = { starter: '#1457c0', a1: '#0f3f86', a2: '#1457c0', b1: '#0f3f86', b2: '#0b2f66', c1: '#08203f', c2: '#1457c0' };
 
 async function viewHome() {
   const levels = await loadLevels();
@@ -553,7 +553,7 @@ async function viewHome() {
     totalQ += units.reduce((n, u) => n + (u.practice ? u.practice.length : 0), 0);
     const pct = units.length ? Math.round(done / units.length * 100) : 0;
     html += '<a class="lvl" href="#/l/' + L.id + '">' +
-      '<span class="dot" style="background:' + (LEVEL_COLORS[L.id] || '#93c5fd') + ';color:#0b1220">' + esc(L.cefr) + '</span>' +
+      '<span class="dot" style="background:' + (LEVEL_COLORS[L.id] || '#1457c0') + ';color:#ffffff">' + esc(L.cefr) + '</span>' +
       '<span class="meta"><span class="nm">' + esc(L.titleAr) + '</span>' +
       '<span class="bl">' + esc(L.blurb) + '</span>' +
       '<span class="lc-foot"><span class="bar"><i style="width:' + pct + '%"></i></span>' +
@@ -656,7 +656,7 @@ function stepVocab(u) {
   let h = '<div class="card"><h2 style="font-size:17px">كلمات الوحدة</h2>' + (u.vocab || []).map(v =>
     '<div class="voc">' + spk(v.fr) + '<div class="w"><div class="fr">' + esc(v.fr) + '</div>' +
     (arOn() ? '<div class="ar">' + esc(v.ar) + '</div>' : '') +
-    (v.ex ? '<div class="fr" style="font-size:14px;font-weight:500;color:#cfd9ee;margin-top:2px">' + esc(v.ex) + '</div>' : '') +
+    (v.ex ? '<div class="fr" style="font-size:14px;font-weight:500;color:#dbe8ff;margin-top:2px">' + esc(v.ex) + '</div>' : '') +
     '</div></div>').join('') + transBtn() + '</div>';
   h += '<a class="btn" href="#/u/' + u._level + '/' + u.id + '/3">القاعدة</a>';
   return h;
@@ -665,12 +665,12 @@ function stepGrammar(u) {
   const g = u.grammar || {};
   let h = '<div class="card"><div class="tag">' + esc(g.titleFr || '') + '</div><h2 style="font-size:17px">' + esc(g.titleAr || '') + '</h2>';
   if (g.bodyAr) h += '<p>' + esc(g.bodyAr) + '</p>';
-  if (g.bodyFr) h += '<p class="fr" style="font-size:15px;font-weight:500;color:#cfd9ee">' + esc(g.bodyFr) + '</p>';
+  if (g.bodyFr) h += '<p class="fr" style="font-size:15px;font-weight:500;color:#dbe8ff">' + esc(g.bodyFr) + '</p>';
   h += '</div>';
   if (g.examples && g.examples.length) h += '<div class="card"><h2 style="font-size:17px">أمثلة</h2>' + g.examples.map(frLine).join('') + '</div>';
   if (g.table) {
     h += '<div class="card"><table style="width:100%;border-collapse:collapse">' + g.table.map(r =>
-      '<tr>' + r.map((c, i) => '<td style="padding:6px;border-bottom:1px solid #232d46;' + (i === 0 ? 'color:var(--dim);font-size:13px' : '') + '">' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table></div>';
+      '<tr>' + r.map((c, i) => '<td style="padding:6px;border-bottom:1px solid #dde6f4;' + (i === 0 ? 'color:var(--dim);font-size:13px' : '') + '">' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table></div>';
   }
   h += '<a class="btn" href="#/u/' + u._level + '/' + u.id + '/4">تدريب</a>';
   return h;
