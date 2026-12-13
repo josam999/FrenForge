@@ -1,4 +1,4 @@
-const CACHE = 'frenforge-v61';
+const CACHE = 'frenforge-v62';
 const AUDIO_CACHE = 'frenforge-audio-v1';
 const CORE = ['./', 'index.html', 'about.html', 'css/app.css', 'fonts/cairo-arabic.woff2', 'fonts/cairo-latin.woff2', 'js/app.js', 'manifest.webmanifest',
   'content/levels.json', 'content/starter.json', 'content/a1.json', 'content/a2.json', 'content/b1.json',
@@ -10,9 +10,11 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== AUDIO_CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
-// Audio index files and course content must never be served stale: a stale manifest points at
-// old paths, and a stale lesson file would keep an old question set on a phone that never reloads.
-function isFresh(pathname) { return /\/(audio\/index(\.json$|\/)|content\/)/.test(pathname); }
+// Audio index files, course content, and the app's own code must never be served stale: a stale
+// manifest points at old paths, a stale lesson file would keep an old question set on a phone that
+// never reloads, and a cache-first app.js kept a returning visitor on the old build until the cache
+// name was bumped by hand.
+function isFresh(pathname) { return /\/(audio\/index(\.json$|\/)|content\/|js\/|css\/)/.test(pathname); }
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
