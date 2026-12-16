@@ -105,11 +105,10 @@ jobs:
       - id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
         continue-on-error: true
-      - name: Retry the deployment if another one was in flight
-        if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
 
+      # The APK must land even if the site deployment above stumbled.
       - name: Publish the APK into the repository
+        if: always()
         run: |
           set -e
           git config user.name "forge-bot"
